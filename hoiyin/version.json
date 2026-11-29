@@ -1,12 +1,12 @@
 {
-  "versionCode": 2,
-  "androidVersionCode": 2002,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "androidVersionCode": 2003,
+  "versionName": "1.2.0",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin/hoiyin-arm64.apk",
-  "sha256": "136bdd93952a8d3bf3ec6226b134bde1ffe92b588df7e098a7c803a785bdff58",
-  "releasedAt": "2026-11-30T00:37:11+08:00",
+  "sha256": "cdb74f32a944012a13d0e25978c968107d1b282c88cfcb446a505fa41321b528",
+  "releasedAt": "2026-11-30T01:14:05+08:00",
   "notes": {
-    "zh-HK": "新增應用內更新：可以喺設定撳「檢查更新」同「立即更新」。下載後會核對檔案，再用系統安裝程式安裝。官方購票仍然用系統瀏覽器打開。",
-    "en": "In-app updates: check for a new version in Settings and tap Update now. The download is verified, then the system installer opens. Official ticket links still open in a real browser."
+    "zh-HK": "開演 1.2.0：官方購票掣會優先打開活動專頁或官方公布頁，唔再一味開售票網首頁。已加入旅發局 PartnerNet 搵到嘅啟德體育園節目，紅館同啟德會顯示官方宣傳照片（冇相就用官方場地備用圖）。設定可以自訂提前提醒分鐘，節目頁亦可以自選開售同開場提醒時間。去「設定」撳「檢查更新」。",
+    "en": "Hoi Yin 1.2.0: the official ticket button opens an event-specific or announcement page when one is published, not just a shop homepage. Kai Tak Sports Park listings from official HKTB PartnerNet are in the feed. Coliseum and Kai Tak screens show official promotional photos, with a clean official-venue fallback if none exists. You can set a custom lead time and pick per-event reminder times. Use Settings → Check for update."
   }
 }
