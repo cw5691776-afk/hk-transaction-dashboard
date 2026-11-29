@@ -1,12 +1,12 @@
 {
-  "versionCode": 7,
-  "androidVersionCode": 2007,
-  "versionName": "1.2.4",
+  "versionCode": 8,
+  "androidVersionCode": 2008,
+  "versionName": "1.2.5",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin/hoiyin-arm64.apk",
-  "sha256": "a711c4a46a0872051cdb3df83d6c776cb39ec0e3509c6118bceb9708fc0e1e48",
-  "releasedAt": "2026-11-30T02:38:49+08:00",
+  "sha256": "f4af84abbddaafb22bc8b09e522278add280a03da9bae825b7faabd4fe1f062d",
+  "releasedAt": "2026-11-30T03:03:22+08:00",
   "notes": {
-    "zh-HK": "開演 1.2.4：自訂開售／開場提醒改為 App 內日期時間選擇（唔再依賴系統日期對話框）。節目頁同場地頁左上角改為清楚可見嘅返回箭咀。請到「設定」→「檢查更新」。",
-    "en": "Hoi Yin 1.2.4: custom reminder times use an in-app date and time sheet instead of the system picker. Event and venue pages have a visible back chevron. Use Settings → Check for update."
+    "zh-HK": "開演 1.2.5：自訂開售／開場提醒改為全頁日期時間選擇（唔再落到畫面底部）。設定同其他分頁唔再出現一大片灰色。節目頁新增「官方購票途徑」，有已核實官方購票連結就一鍵打開；未有深層連結就打開官方節目頁，唔會估 URL。請直接安裝呢個 APK（或到「設定」→「檢查更新」）。",
+    "en": "Hoi Yin 1.2.5: custom reminder times open a full-screen date and time page (not a bottom sheet). Settings and other tabs no longer show a large gray slab. Event pages add Official ticketing channels — one button per verified official ticket URL, or the official event page if a deep link is not yet verified. Install this APK, or use Settings → Check for update."
   }
 }
