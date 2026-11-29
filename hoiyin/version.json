@@ -1,12 +1,12 @@
 {
-  "versionCode": 3,
-  "androidVersionCode": 2003,
-  "versionName": "1.2.0",
+  "versionCode": 4,
+  "androidVersionCode": 2004,
+  "versionName": "1.2.1",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin/hoiyin-arm64.apk",
-  "sha256": "cdb74f32a944012a13d0e25978c968107d1b282c88cfcb446a505fa41321b528",
-  "releasedAt": "2026-11-30T01:14:05+08:00",
+  "sha256": "346b825542d7648db72a7b1f333af456020a38dbb2388bdc7f7e46aadc90816b",
+  "releasedAt": "2026-11-30T01:43:56+08:00",
   "notes": {
-    "zh-HK": "開演 1.2.0：官方購票掣會優先打開活動專頁或官方公布頁，唔再一味開售票網首頁。已加入旅發局 PartnerNet 搵到嘅啟德體育園節目，紅館同啟德會顯示官方宣傳照片（冇相就用官方場地備用圖）。設定可以自訂提前提醒分鐘，節目頁亦可以自選開售同開場提醒時間。去「設定」撳「檢查更新」。",
-    "en": "Hoi Yin 1.2.0: the official ticket button opens an event-specific or announcement page when one is published, not just a shop homepage. Kai Tak Sports Park listings from official HKTB PartnerNet are in the feed. Coliseum and Kai Tak screens show official promotional photos, with a clean official-venue fallback if none exists. You can set a custom lead time and pick per-event reminder times. Use Settings → Check for update."
+    "zh-HK": "開演 1.2.1：修正打開 App 後底部多一行灰色、分頁掣被遮嘅問題；撳自訂提醒時間而家會打開日期同時間選擇；搜尋「容祖兒演唱會」會搵到啟德場次，節目名稱已同官方活動頁對齊。紅館張家輝宣傳照只在城市售票網，官方公告 PDF 冇圖，App 唔會去爬售票網。請到「設定」撳「檢查更新」。",
+    "en": "Hoi Yin 1.2.1: fixes the extra grey bar and hidden tab bar after opening the app; custom reminder time pickers now open; searching 容祖兒演唱會 finds the Kai Tak Joey Yung shows, with the official event-page title. Nick Cheung’s promo art lives only on URBTIX, not in official LCSD PDFs, and the app does not scrape ticketing sites. Use Settings → Check for update."
   }
 }
