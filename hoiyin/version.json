@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "androidVersionCode": 2006,
-  "versionName": "1.2.3",
+  "versionCode": 7,
+  "androidVersionCode": 2007,
+  "versionName": "1.2.4",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin/hoiyin-arm64.apk",
-  "sha256": "d460de86be400394c16ab64789a1df06f97bfee29061c4f5e24edfb64d9e291e",
-  "releasedAt": "2026-11-30T02:19:23+08:00",
+  "sha256": "a711c4a46a0872051cdb3df83d6c776cb39ec0e3509c6118bceb9708fc0e1e48",
+  "releasedAt": "2026-11-30T02:38:49+08:00",
   "notes": {
-    "zh-HK": "開演 1.2.3：重新做咗底部分頁（唔再用 Material 3 NavigationBar），場地／搜尋／追蹤／設定會有清楚圖示同文字，並固定留喺系統手勢列上方。主頁右上角有設定齒輪，主頁同設定頁會顯示版本 1.2.3。請用傾偈入面嘅安裝檔覆蓋安裝。",
-    "en": "Hoi Yin 1.2.3: replaces the Material 3 NavigationBar with a custom labeled tab bar kept above the system gesture area, adds a top-right Settings gear, and shows version 1.2.3 on Home and Settings. Please cover-install the chat APK."
+    "zh-HK": "開演 1.2.4：自訂開售／開場提醒改為 App 內日期時間選擇（唔再依賴系統日期對話框）。節目頁同場地頁左上角改為清楚可見嘅返回箭咀。請到「設定」→「檢查更新」。",
+    "en": "Hoi Yin 1.2.4: custom reminder times use an in-app date and time sheet instead of the system picker. Event and venue pages have a visible back chevron. Use Settings → Check for update."
   }
 }
