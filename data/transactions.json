@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-28T23:11:32+00:00",
+  "generatedAt": "2026-11-29T23:11:31+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -62,14 +62,14 @@
   "sources": {
     "centaline": {
       "status": "ok",
-      "records": 970,
+      "records": 968,
       "latestDate": "2026-11-27",
       "errors": []
     },
     "hse28": {
       "status": "ok",
       "records": 149,
-      "latestDate": "2026-11-24",
+      "latestDate": "2026-11-27",
       "errors": []
     },
     "midland": {
@@ -80,6 +80,36 @@
     }
   },
   "records": [
+    {
+      "estateId": "metro-town",
+      "estate": "都會軒",
+      "district": "紅磡",
+      "phase": null,
+      "date": "2026-11-27",
+      "block": "2",
+      "floor": "21",
+      "unit": "15",
+      "address": "2座 21樓 15室",
+      "priceHKD": 9280000,
+      "saleableAreaSqft": 496,
+      "saleableHkdPerSqft": 18710,
+      "grossAreaSqft": 663,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "268700",
+        "NO2026111126111101010038"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/都會軒-3053/history/blockno-2/unitid-268700",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E7%B4%85%E7%A3%A1%E7%AB%99-%E9%83%BD%E6%9C%83%E8%BB%92-NO2026111126111101010038"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse",
+        "美聯 Midland"
+      ]
+    },
     {
       "estateId": "metro-city",
       "estate": "新都城",
@@ -446,32 +476,6 @@
       ],
       "sourceUrls": [
         "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E8%97%8D%E7%94%B0-%E5%BA%B7%E8%8F%AF%E8%8B%91-NO2026111226111201180155"
-      ],
-      "hasDiscrepancy": false,
-      "sources": [
-        "美聯 Midland"
-      ]
-    },
-    {
-      "estateId": "metro-town",
-      "estate": "都會軒",
-      "district": "紅磡",
-      "date": "2026-11-10",
-      "block": "2",
-      "floor": "21",
-      "unit": "15",
-      "address": "都會軒 2座 21 15",
-      "priceHKD": 9280000,
-      "saleableAreaSqft": 496,
-      "saleableHkdPerSqft": 18710,
-      "grossAreaSqft": 663,
-      "transactionKind": "registry",
-      "source": "美聯 Midland",
-      "providerIds": [
-        "NO2026111126111101010038"
-      ],
-      "sourceUrls": [
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E7%B4%85%E7%A3%A1%E7%AB%99-%E9%83%BD%E6%9C%83%E8%BB%92-NO2026111126111101010038"
       ],
       "hasDiscrepancy": false,
       "sources": [
@@ -27545,9 +27549,9 @@
     }
   ],
   "estateCounts": {
+    "metro-town": 85,
     "metro-city": 511,
     "tak-bo-garden": 114,
-    "metro-town": 85,
     "hong-wah-court": 116,
     "sun-sing-centre": 57,
     "the-holborn": 105
