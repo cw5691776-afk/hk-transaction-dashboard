@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T03:02:52+08:00",
+  "generatedAt": "2026-11-30T03:19:35+08:00",
   "timezone": "Asia/Hong_Kong",
   "generator": "hoiyin-updater",
   "baseline": false,
@@ -31332,8 +31332,8 @@
         "en": "Presented by Star Talent Limited"
       },
       "summary": {
-        "zh-HK": "加場兩場。開售時間來自香港體育館官方公布：2026年11月30日（星期一）上午10時起於城市售票網公開發售。票價 $1280, $880, $580。官方購票連結只有城市售票網首頁，亦可用 URBTIX App 或電話 3166 1288。售票首天每人每次限購最多 4 張。唔代表即時餘票。",
-        "en": "Two additional performances. On-sale time is from the official Hong Kong Coliseum announcement: public sale through URBTIX from 30 November 2026 (Monday) at 10am. Prices $1280, $880, $580. The official ticket link is the URBTIX homepage only; the URBTIX app and telephone booking 3166 1288 are also listed. Maximum 4 tickets per purchase per person on the first day. This is not a live stock check."
+        "zh-HK": "加場兩場（2027年2月9至10日）。開售時間來自香港體育館官方公布：2026年11月30日（星期一）上午10時起於城市售票網公開發售。票價 $1280, $880, $580。官方購票頁為城市售票網節目頁 https://www.urbtix.hk/event-detail/16015/（由使用者提供嘅官方連結）。官方公布 PDF 仍可喺節目頁打開。售票首天每人每次限購最多 4 張。唔代表即時餘票。",
+        "en": "Two additional performances (9–10 February 2027). On-sale time is from the official Hong Kong Coliseum announcement: public sale through URBTIX from 30 November 2026 (Monday) at 10am. Prices $1280, $880, $580. The official ticketing page is the URBTIX event page https://www.urbtix.hk/event-detail/16015/ (a user-provided official URL). The official announcement PDF remains available on the event page. Maximum 4 tickets per purchase per person on the first day. This is not a live stock check."
       },
       "venue": {
         "id": "lcsd-venue:1117413",
@@ -31372,7 +31372,7 @@
           "en": "$1280, $880, $580"
         }
       },
-      "ticketUrl": "https://www.urbtix.hk/",
+      "ticketUrl": "https://www.urbtix.hk/event-detail/16015/",
       "detailUrl": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Announcement_HU27CKF_tc2.pdf",
       "vendor": "urbtix",
       "status": "scheduled",
@@ -31392,7 +31392,21 @@
         "recordId": "nick-cheung-chachafai-2027-additional",
         "homepage": "",
         "dataset": "manual-events"
-      }
+      },
+      "ticketChannels": [
+        {
+          "id": "urbtix",
+          "name": {
+            "zh-HK": "城市售票網",
+            "en": "URBTIX"
+          },
+          "url": "https://www.urbtix.hk/event-detail/16015/",
+          "note": {
+            "zh-HK": "官方城市售票網節目頁（加場，2027年2月9至10日）。",
+            "en": "Official URBTIX event page for the additional performances (9–10 February 2027)."
+          }
+        }
+      ]
     },
     {
       "id": "lcsd:189614",
