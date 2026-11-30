@@ -1,12 +1,12 @@
 {
-  "versionCode": 9,
-  "androidVersionCode": 2009,
-  "versionName": "1.3.0",
+  "versionCode": 10,
+  "androidVersionCode": 2010,
+  "versionName": "1.3.1",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin/hoiyin-arm64.apk",
-  "sha256": "c118e74911c8e0a214d1aea1e4c90c1a16c3b2416e3c0897b5069c08c22872e0",
-  "releasedAt": "2026-11-30T03:55:54+08:00",
+  "sha256": "4e59a535970fdcaf81ec98ad079af44e36107f27fd00668b94bf23b51e107866",
+  "releasedAt": "2026-11-30T11:05:08+08:00",
   "notes": {
-    "zh-HK": "開演 1.3.0：場地首頁新增「今日／即將開售」同「今日演出」；節目頁可用官方開售時間、提前 15 分鐘／1 小時／1 日嘅提醒預設（可多選），自訂時間仍然用全頁選擇。列表會顯示今日開售、即將開售、開售中、已售罄。可以加入行事曆（要你確認）同分享官方連結。背景會喺有網絡時刷新節目表，新紅館／啟德演唱會同已追蹤節目開售會通知（預設開）。小米／HyperOS 有機會為慳電而暫停背景工作；節目頁設定嘅提醒會更穩。請到「設定」→「檢查更新」安裝。",
-    "en": "Hoi Yin 1.3.0: the Venues home now has Today / upcoming on-sale and Today’s shows. Event pages add official on-sale reminder presets (official time, 15 minutes, 1 hour, 1 day before; multi-select) and keep the full-screen custom picker. Cards show on-sale badges. You can add a show or on-sale time to your calendar (you confirm the insert) and share the official link. The app periodically refreshes the feed and can notify you about new Coliseum / Kai Tak concerts and upcoming on-sales for followed events (on by default). Xiaomi / HyperOS may pause background work to save battery; reminders set on the event page are more reliable. Install from Settings → Check for update."
+    "zh-HK": "開演 1.3.1：「今日演出」同「今日發售」而家可以篩選場地，單選一個、揀幾個或者全選都得，選擇會記住。兩個欄都改成一樣大細嘅橫向卡片；今日發售仍然包括未來 7 日即將開售。請到「設定」→「檢查更新」安裝。",
+    "en": "Hoi Yin 1.3.1: On stage today and On sale today & soon can be filtered by venue — pick one, several, or all, and the choice is saved. Both rows now use the same horizontal cards; upcoming on-sales still cover the next 7 days. Install from Settings → Check for update."
   }
 }
