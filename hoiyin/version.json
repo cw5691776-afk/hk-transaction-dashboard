@@ -1,12 +1,12 @@
 {
-  "versionCode": 17,
-  "androidVersionCode": 2017,
-  "versionName": "1.3.8",
+  "versionCode": 18,
+  "androidVersionCode": 2018,
+  "versionName": "1.3.9",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin/hoiyin-arm64.apk",
-  "sha256": "7cc08a2a5ad9bb7a9ed49dfa817cff2ea5b71d83fa1662d1634ef1a7b660d669",
-  "releasedAt": "2026-11-30T18:51:56+08:00",
+  "sha256": "74e21e0bc4821f7efd75df144c87bd9655663b5538398a7d16dac62b847376f1",
+  "releasedAt": "2026-11-30T19:17:13+08:00",
   "notes": {
-    "zh-HK": "開演 1.3.8：紅館節目嘅售票安排改由康文署／香港體育館官方公布 PDF 解析，包括登記抽籤、中籤結果同中籤人士購票時段，唔再只顯示單一開售日。湯令山會標示 12 月 2 日登記抽籤（12 月 17 日係中籤人士購票，唔係公開發售）。劉德華唔會再顯示成普通「開售中」，登記同中籤購票時段完咗會顯示「登記已截止」。城市售票網如果讀唔到真實公開頁（例如 HTTP 202），會沿用官方公布，唔會自行標成售罄。場地頁封面相片下嘅攝影者／授權字句已移去「設定」，相片本身不變。應用程式更新請到「設定」→「檢查更新」。",
-    "en": "Hoi Yin 1.3.8: Hong Kong Coliseum sale arrangements are now parsed from official LCSD / Coliseum announcement PDFs — registration, ballot results, and winner purchase windows, not a single on-sale date. Gareth.T highlights 2 December registration (17 December is the winner purchase window, not a public sale). Andy Lau no longer looks like an ordinary on-sale show; after registration and winner windows have ended, the badge is Registration closed. If a public URBTIX page cannot be read (for example HTTP 202), the app keeps the official announcement and does not invent sold out. Photographer and licence credit for venue cover photos has moved to Settings; the photos themselves are unchanged. App updates stay on Settings → Check for update."
+    "zh-HK": "開演 1.3.9：紅館節目頁如果已有已核實嘅城市售票網節目專頁（例如劉德華、張家輝加場），最顯眼嘅按鈕會打開嗰個官方購票／節目頁，標成「前往城市售票網官方頁」。康文署／香港體育館官方公布改做第二個按鈕「前往康文署官方公布」。如果暫時只有城市售票網首頁（例如湯令山、張家輝原場），唔會自行編造節目頁編號，會清楚標示暫時未有已核實嘅專屬購票頁，官方公布仍然保留。售票安排資料同 1.3.8 一樣。應用程式更新請到「設定」→「檢查更新」。",
+    "en": "Hoi Yin 1.3.9: On Hong Kong Coliseum event pages, when a verified official URBTIX event-detail page is already in the feed (for example Andy Lau, Nick Cheung additional shows), the primary button opens that purchase or programme page, labelled Open official URBTIX page. The official LCSD / Hong Kong Coliseum announcement stays as a secondary button. If only the URBTIX homepage is listed (for example Gareth.T and the original Nick Cheung programme), the app does not invent an event-detail ID, and it clearly states that there is not yet a verified dedicated purchase page. Sale arrangement information from 1.3.8 is unchanged. App updates stay on Settings → Check for update."
   }
 }
