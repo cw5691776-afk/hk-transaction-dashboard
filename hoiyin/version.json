@@ -1,12 +1,12 @@
 {
-  "versionCode": 13,
-  "androidVersionCode": 2013,
-  "versionName": "1.3.4",
+  "versionCode": 14,
+  "androidVersionCode": 2014,
+  "versionName": "1.3.5",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin/hoiyin-arm64.apk",
-  "sha256": "be9dd0b130691d32ea05f712fd33951bef1a160479286f868d7a740e217a2430",
-  "releasedAt": "2026-11-30T14:47:23+08:00",
+  "sha256": "973207295735f5db6b9ec370070195f044fe3d17e9cc9085d3ee8a2b6ca28b4f",
+  "releasedAt": "2026-11-30T15:32:10+08:00",
   "notes": {
-    "zh-HK": "開演 1.3.4：節目頁新增「售票安排」，會列出快達票官方活動頁公開可見嘅發售時段同狀態（包括「正在發售」）。啟德同其他已有快達票連結嘅節目，之後場刊更新都會自動刷新呢啲資料。資料只來自公開頁面，開演唔會登入你嘅快達票帳戶。請到「設定」→「檢查更新」安裝。",
-    "en": "Hoi Yin 1.3.4: The event page now lists the publicly visible on-sale arrangement from the official HK Ticketing event page, including “On sale now”. Later feed refreshes keep this up to date for Kai Tak shows and other events that already have a verified HK Ticketing link. The app does not sign in to your ticketing account. Install from Settings → Check for update."
+    "zh-HK": "開演 1.3.5：紅磡體育館同啟德嘅節目，如果已經開售、正在發售或已售罄，「售票安排」同「官方購票途徑」會顯示喺場次下面，方便即刻睇購票資料；未開售或未知幾時發售就維持原來位置。啟德體育園同紅磡體育館場地頁嘅演唱會／體育／其他表演同「追蹤呢個場地」改放喺場地相片上面，下面有更多位置睇演出。打開 App 或返回場刊主頁會自動更新場刊，唔使每次去設定撳「儲存並更新」；下拉亦可手動更新。應用程式更新仍然要到「設定」→「檢查更新」。",
+    "en": "Hoi Yin 1.3.5: On Coliseum and Kai Tak event pages, if a show is on sale or sold out, the on-sale arrangement and official ticket channels now sit under the session list; upcoming or unknown sale times stay in the previous place. On the Kai Tak and Hong Kong Coliseum venue pages, category chips and Follow this venue sit on the venue photo so more of the event list is visible. The programme feed refreshes when you open the app or return to the hub, so you usually do not need Settings → Save and refresh. Pull to refresh still works. App updates stay on Settings → Check for update."
   }
 }
