@@ -1,12 +1,12 @@
 {
-  "versionCode": 11,
-  "androidVersionCode": 2011,
-  "versionName": "1.3.2",
+  "versionCode": 12,
+  "androidVersionCode": 2012,
+  "versionName": "1.3.3",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin/hoiyin-arm64.apk",
-  "sha256": "f7e4afd2de91839784b51e05912fc0fdc506d506a6b87671e928ce17f66cad9a",
-  "releasedAt": "2026-11-30T12:50:27+08:00",
+  "sha256": "2ea65198d0b168e5b8ee852c8ad14e4797d8d56152f02f751d4ec5562421e41a",
+  "releasedAt": "2026-11-30T13:29:50+08:00",
   "notes": {
-    "zh-HK": "開演 1.3.2：「今日演出」同「今日發售」嘅卡片而家會用演出／活動相片做背景，冇相就用素色底，字仍然清楚。App 入面所有「紅館」字眼都改成「紅磡體育館」（節目官方場地名稱唔會改）。請到「設定」→「檢查更新」安裝。",
-    "en": "Hoi Yin 1.3.2: On stage today and On sale today & soon cards now use the event or performer photo as the background, with a clean fallback when there is no photo. All in-app “紅館” labels now say “紅磡體育館” (official venue names in the feed are unchanged). Install from Settings → Check for update."
+    "zh-HK": "開演 1.3.3：修正節目頁（包括容祖兒 AURA）拉唔動嘅問題，而家可以向下拉睇晒提醒、行事曆、分享、追蹤同購票按鈕。已核實嘅官方發售平台會顯示為按鈕（例如部分啟德節目嘅快達票、Trip.com、Klook）；官方只列咗平台名但未有獨立購票網址嘅節目（例如容祖兒、張杰、郭富城、鄭秀文，以及七人欖球賽、WTT）唔會亂估連結，請用官方節目頁。請到「設定」→「檢查更新」安裝。",
+    "en": "Hoi Yin 1.3.3: The event page (including Joey Yung AURA) can now be scrolled so reminders, calendar, share, follow, and ticket actions stay reachable. Verified official sale-platform links appear as buttons (for example HK Ticketing, Trip.com, or Klook on some Kai Tak shows). Where a platform is named but no unique purchase URL is published (Joey Yung, Jason Zhang, Aaron Kwok, Sammi Cheng, HK Sevens, and WTT), the app does not guess a checkout link — use the official event page. Install from Settings → Check for update."
   }
 }
