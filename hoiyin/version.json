@@ -1,12 +1,12 @@
 {
-  "versionCode": 16,
-  "androidVersionCode": 2016,
-  "versionName": "1.3.7",
+  "versionCode": 17,
+  "androidVersionCode": 2017,
+  "versionName": "1.3.8",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin/hoiyin-arm64.apk",
-  "sha256": "0a3f3adf5df153b6aaf6ceceead6c87e958ab876acc1f9f21cefc16b94f1627c",
-  "releasedAt": "2026-11-30T17:10:34+08:00",
+  "sha256": "7cc08a2a5ad9bb7a9ed49dfa817cff2ea5b71d83fa1662d1634ef1a7b660d669",
+  "releasedAt": "2026-11-30T18:51:56+08:00",
   "notes": {
-    "zh-HK": "開演 1.3.7：若官方開售日係今日（香港時區），嗰場會留喺首頁「今日發售」，即使已經開售；例如張家輝加場今日開售後仍然會出現，較早開售嘅原場就唔會。紅磡體育館同啟德體育園會預設追蹤，有官方新場刊、售票或登記更新會通知（可喺場地頁取消）；背景通知屬盡力而為，尤其小米／HyperOS 唔保證一定收到。設定可以揀深色、淺色，同舞台紅、午夜紫、霓虹青三種演唱會風格主題，選擇會記住。售票安排按鈕會按來源顯示，例如康文署官方 PDF 會寫「前往康文署官方公布」，唔再一律寫快達票。紅磡同啟德場地頁換上已授權嘅 Wikimedia Commons 相片，並標明攝影者同授權。應用程式更新請到「設定」→「檢查更新」。",
-    "en": "Hoi Yin 1.3.7: If the official on-sale date is today in Hong Kong, the show stays in Today’s sales even after it has gone on sale (for example the additional Nick Cheung dates); earlier on-sale dates such as the original shows do not. Hong Kong Coliseum and Kai Tak Sports Park are followed by default, with alerts for official new listings and sale or registration updates (you can unfollow on the venue page). Background alerts are best-effort and not guaranteed on Xiaomi / HyperOS. Settings now include dark, light, and three concert colour themes (stage red, midnight violet, neon teal), and the choice is remembered. On-sale arrangement buttons follow the official source — an LCSD announcement says Open official LCSD announcement, not a hard-coded HK Ticketing label. The Coliseum and Kai Tak venue pages use licensed Wikimedia Commons photos with photographer and licence credit. App updates stay on Settings → Check for update."
+    "zh-HK": "開演 1.3.8：紅館節目嘅售票安排改由康文署／香港體育館官方公布 PDF 解析，包括登記抽籤、中籤結果同中籤人士購票時段，唔再只顯示單一開售日。湯令山會標示 12 月 2 日登記抽籤（12 月 17 日係中籤人士購票，唔係公開發售）。劉德華唔會再顯示成普通「開售中」，登記同中籤購票時段完咗會顯示「登記已截止」。城市售票網如果讀唔到真實公開頁（例如 HTTP 202），會沿用官方公布，唔會自行標成售罄。場地頁封面相片下嘅攝影者／授權字句已移去「設定」，相片本身不變。應用程式更新請到「設定」→「檢查更新」。",
+    "en": "Hoi Yin 1.3.8: Hong Kong Coliseum sale arrangements are now parsed from official LCSD / Coliseum announcement PDFs — registration, ballot results, and winner purchase windows, not a single on-sale date. Gareth.T highlights 2 December registration (17 December is the winner purchase window, not a public sale). Andy Lau no longer looks like an ordinary on-sale show; after registration and winner windows have ended, the badge is Registration closed. If a public URBTIX page cannot be read (for example HTTP 202), the app keeps the official announcement and does not invent sold out. Photographer and licence credit for venue cover photos has moved to Settings; the photos themselves are unchanged. App updates stay on Settings → Check for update."
   }
 }
