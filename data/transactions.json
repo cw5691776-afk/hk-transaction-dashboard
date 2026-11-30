@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-29T23:11:31+00:00",
+  "generatedAt": "2026-11-30T23:11:32+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -62,24 +62,79 @@
   "sources": {
     "centaline": {
       "status": "ok",
-      "records": 968,
-      "latestDate": "2026-11-27",
+      "records": 967,
+      "latestDate": "2026-11-30",
       "errors": []
     },
     "hse28": {
       "status": "ok",
-      "records": 149,
-      "latestDate": "2026-11-27",
+      "records": 148,
+      "latestDate": "2026-11-30",
       "errors": []
     },
     "midland": {
       "status": "ok",
       "records": 60,
-      "latestDate": "2026-11-24",
+      "latestDate": "2026-11-26",
       "errors": []
     }
   },
   "records": [
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "2期",
+      "date": "2026-11-30",
+      "block": "10",
+      "floor": null,
+      "unit": "C",
+      "address": "10座 中層 C室",
+      "priceHKD": 5700000.0,
+      "saleableAreaSqft": 363,
+      "saleableHkdPerSqft": 15702,
+      "grossAreaSqft": 516,
+      "transactionKind": "market",
+      "source": "中原 Centadata",
+      "providerIds": [
+        "EPD202611S0393"
+      ],
+      "sourceUrls": [
+        "https://hk.centanet.com/findproperty/transaction-detail/新都城-2期_EPD202611S0393"
+      ],
+      "buildingCode": "10座",
+      "hasDiscrepancy": false,
+      "sources": [
+        "中原 Centadata"
+      ]
+    },
+    {
+      "estateId": "hong-wah-court",
+      "estate": "康華苑",
+      "district": "藍田",
+      "phase": null,
+      "date": "2026-11-30",
+      "block": null,
+      "floor": "5",
+      "unit": "11",
+      "address": "5樓 11室",
+      "priceHKD": 3600000,
+      "saleableAreaSqft": 423,
+      "saleableHkdPerSqft": 8511,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "402464"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/康華苑-2011/history/blockno-1/unitid-402464"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
     {
       "estateId": "metro-town",
       "estate": "都會軒",
@@ -98,11 +153,13 @@
       "source": "28Hse",
       "providerIds": [
         "268700",
-        "NO2026111126111101010038"
+        "NO2026111126111101010038",
+        "NO2026112726112701990016"
       ],
       "sourceUrls": [
         "https://www.28hse.com/estate/detail/都會軒-3053/history/blockno-2/unitid-268700",
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E7%B4%85%E7%A3%A1%E7%AB%99-%E9%83%BD%E6%9C%83%E8%BB%92-NO2026111126111101010038"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E7%B4%85%E7%A3%A1%E7%AB%99-%E9%83%BD%E6%9C%83%E8%BB%92-NO2026111126111101010038",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E7%B4%85%E7%A3%A1%E7%AB%99-%E9%83%BD%E6%9C%83%E8%BB%92-NO2026112726112701990016"
       ],
       "hasDiscrepancy": false,
       "sources": [
@@ -27549,10 +27606,10 @@
     }
   ],
   "estateCounts": {
+    "metro-city": 512,
+    "hong-wah-court": 117,
     "metro-town": 85,
-    "metro-city": 511,
     "tak-bo-garden": 114,
-    "hong-wah-court": 116,
     "sun-sing-centre": 57,
     "the-holborn": 105
   },
