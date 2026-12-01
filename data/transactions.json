@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-30T23:11:32+00:00",
+  "generatedAt": "2026-12-01T23:11:33+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -75,7 +75,7 @@
     "midland": {
       "status": "ok",
       "records": 60,
-      "latestDate": "2026-11-26",
+      "latestDate": "2026-11-29",
       "errors": []
     }
   },
@@ -136,6 +136,60 @@
       ]
     },
     {
+      "estateId": "hong-wah-court",
+      "estate": "康華苑",
+      "district": "藍田",
+      "phase": null,
+      "date": "2026-11-29",
+      "block": "A",
+      "floor": "4",
+      "unit": "11",
+      "address": "康華苑 A座 (宏康閣) 4 11",
+      "priceHKD": 3600000,
+      "saleableAreaSqft": 423,
+      "saleableHkdPerSqft": 8511,
+      "grossAreaSqft": 575,
+      "transactionKind": "registry",
+      "source": "美聯 Midland",
+      "providerIds": [
+        "NO2026113026113001910047"
+      ],
+      "sourceUrls": [
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E8%97%8D%E7%94%B0-%E5%BA%B7%E8%8F%AF%E8%8B%91-NO2026113026113001910047"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "美聯 Midland"
+      ]
+    },
+    {
+      "estateId": "sun-sing-centre",
+      "estate": "新成中心",
+      "district": "西灣河",
+      "phase": null,
+      "date": "2026-11-29",
+      "block": "B",
+      "floor": "12",
+      "unit": "B6",
+      "address": "新成中心 B座 12 B6",
+      "priceHKD": 3580000,
+      "saleableAreaSqft": 297,
+      "saleableHkdPerSqft": 12050,
+      "grossAreaSqft": 356,
+      "transactionKind": "registry",
+      "source": "美聯 Midland",
+      "providerIds": [
+        "NO2026113026113001450014"
+      ],
+      "sourceUrls": [
+        "https://www.midland.com.hk/zh-hk/transaction/%E6%B8%AF%E5%B3%B6-%E8%A5%BF%E7%81%A3%E6%B2%B3-%E6%96%B0%E6%88%90%E4%B8%AD%E5%BF%83-NO2026113026113001450014"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "美聯 Midland"
+      ]
+    },
+    {
       "estateId": "metro-town",
       "estate": "都會軒",
       "district": "紅磡",
@@ -154,17 +208,20 @@
       "providerIds": [
         "268700",
         "NO2026111126111101010038",
-        "NO2026112726112701990016"
+        "NO2026112726112701990016",
+        "26112701990016"
       ],
       "sourceUrls": [
         "https://www.28hse.com/estate/detail/都會軒-3053/history/blockno-2/unitid-268700",
         "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E7%B4%85%E7%A3%A1%E7%AB%99-%E9%83%BD%E6%9C%83%E8%BB%92-NO2026111126111101010038",
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E7%B4%85%E7%A3%A1%E7%AB%99-%E9%83%BD%E6%9C%83%E8%BB%92-NO2026112726112701990016"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E7%B4%85%E7%A3%A1%E7%AB%99-%E9%83%BD%E6%9C%83%E8%BB%92-NO2026112726112701990016",
+        "https://hk.centanet.com/findproperty/transaction-detail/都會軒_26112701990016"
       ],
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -27607,10 +27664,10 @@
   ],
   "estateCounts": {
     "metro-city": 512,
-    "hong-wah-court": 117,
+    "hong-wah-court": 118,
+    "sun-sing-centre": 58,
     "metro-town": 85,
     "tak-bo-garden": 114,
-    "sun-sing-centre": 57,
     "the-holborn": 105
   },
   "updateErrors": []
