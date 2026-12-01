@@ -1,12 +1,12 @@
 {
-  "versionCode": 24,
-  "androidVersionCode": 2024,
-  "versionName": "1.3.15",
+  "versionCode": 25,
+  "androidVersionCode": 2025,
+  "versionName": "1.3.16",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin/hoiyin-arm64.apk",
-  "sha256": "fd56dd299ab8993c74bd131631a76ef7ea6937cf63c1af43fedfbea0089b965d",
-  "releasedAt": "2026-12-01T21:14:48+08:00",
+  "sha256": "fe5d4cb98a578da307b36111c0b3055777148c53e722be8a7adbae3eb8a36265",
+  "releasedAt": "2026-12-02T01:17:22+08:00",
   "notes": {
-    "zh-HK": "開演 1.3.15：主頁喺「最新開售」上面加咗「最新消息」，只顯示紅磡體育館同啟德體育園喺今日或過去 3 日首次記錄嘅新公佈演出或售票更新。冇新消息就會隱藏呢一欄。應用程式更新請到「設定」→「檢查更新」。",
-    "en": "Hoi Yin 1.3.15: The home page adds Latest news above Latest on-sales. It only shows official new announcements or ticket updates at the Coliseum and Kai Tak Sports Park that were first recorded today or in the previous 3 days. The section is hidden when empty. App updates stay on Settings → Check for update."
+    "zh-HK": "開演 1.3.16：設定頁「允許提醒」而家會顯示權限狀態；已允許會顯示「已允許提醒」。如果系統冇再彈出權限對話框，會打開呢個 App 嘅系統通知設定，方便你喺 HyperOS 手動開啟。主畫面圖示改為奶油底 HY 標誌。應用程式更新請到「設定」→「檢查更新」。",
+    "en": "Hoi Yin 1.3.16: Settings now shows whether reminders are already allowed. If the system permission dialog does not appear, the app opens its system notification settings so you can enable them on HyperOS. The home-screen icon is now the cream HY mark. App updates stay on Settings → Check for update."
   }
 }
