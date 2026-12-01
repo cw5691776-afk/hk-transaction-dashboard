@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T00:00:48.422310+08:00",
+  "generatedAt": "2026-12-02T03:01:22.773728+08:00",
   "timezone": "Asia/Hong_Kong",
   "generator": "hoiyin-updater",
-  "baseline": true,
+  "baseline": false,
   "attribution": [
     {
       "name": "Leisure and Cultural Services Department — Cultural Programmes",
@@ -19,12 +19,12 @@
   "sources": [
     {
       "id": "lcsd",
-      "status": "ok",
-      "detail": "康樂及文化事務署文化節目開放數據（data.gov.hk）。",
-      "fetched": 818,
+      "status": "stale",
+      "detail": "今次讀取失敗，場刊暫時沿用上次成功的資料。康文署 XML 格式變咗，解析失敗。",
+      "fetched": 0,
       "kept": 522,
-      "error": null,
-      "fetchedAt": "2026-12-02T00:00:48.422310+08:00"
+      "error": "no element found: line 494, column 10",
+      "fetchedAt": "2026-12-02T03:01:22.773728+08:00"
     },
     {
       "id": "kktix",
@@ -33,7 +33,7 @@
       "fetched": 3,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-02T00:00:48.422310+08:00"
+      "fetchedAt": "2026-12-02T03:01:22.773728+08:00"
     },
     {
       "id": "manual",
@@ -42,7 +42,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-02T00:00:48.422310+08:00"
+      "fetchedAt": "2026-12-02T03:01:22.773728+08:00"
     },
     {
       "id": "jsonld",
@@ -51,7 +51,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-02T00:00:48.422310+08:00"
+      "fetchedAt": "2026-12-02T03:01:22.773728+08:00"
     },
     {
       "id": "hktb",
@@ -60,7 +60,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-02T00:00:48.422310+08:00"
+      "fetchedAt": "2026-12-02T03:01:22.773728+08:00"
     },
     {
       "id": "cityline",
@@ -69,7 +69,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-02T00:00:48.422310+08:00"
+      "fetchedAt": "2026-12-02T03:01:22.773728+08:00"
     },
     {
       "id": "hkticketing",
@@ -78,7 +78,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-02T00:00:48.422310+08:00"
+      "fetchedAt": "2026-12-02T03:01:22.773728+08:00"
     },
     {
       "id": "ticketflap",
@@ -87,7 +87,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-02T00:00:48.422310+08:00"
+      "fetchedAt": "2026-12-02T03:01:22.773728+08:00"
     },
     {
       "id": "urbtix",
@@ -96,7 +96,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-02T00:00:48.422310+08:00"
+      "fetchedAt": "2026-12-02T03:01:22.773728+08:00"
     },
     {
       "id": "westk",
@@ -105,7 +105,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-02T00:00:48.422310+08:00"
+      "fetchedAt": "2026-12-02T03:01:22.773728+08:00"
     }
   ],
   "events": [
@@ -6148,11 +6148,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15755/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15755/"
         }
       ]
     },
@@ -8032,11 +8032,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15686/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15686/"
         }
       ]
     },
@@ -8278,11 +8278,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15662/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15662/"
         }
       ]
     },
@@ -8582,11 +8582,11 @@
             "zh-HK": "Cityline",
             "en": "Cityline"
           },
-          "url": "https://cultural.cityline.com/tc/2026/goshkmusicaldreams.html",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://cultural.cityline.com/tc/2026/goshkmusicaldreams.html"
         }
       ]
     },
@@ -8881,11 +8881,11 @@
             "zh-HK": "藝伙 art-mate",
             "en": "art-mate"
           },
-          "url": "https://www.art-mate.net/doc/101362?name=%E6%BC%94%E5%87%BA%E3%80%90%E9%A6%99%E6%B8%AF%E6%AF%94%E8%88%9E+2026%E3%80%91",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.art-mate.net/doc/101362?name=%E6%BC%94%E5%87%BA%E3%80%90%E9%A6%99%E6%B8%AF%E6%AF%94%E8%88%9E+2026%E3%80%91"
         }
       ]
     },
@@ -10427,11 +10427,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15798/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15798/"
         }
       ]
     },
@@ -10572,11 +10572,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15651/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15651/"
         }
       ]
     },
@@ -10662,11 +10662,11 @@
             "zh-HK": "Cityline",
             "en": "Cityline"
           },
-          "url": "https://cultural.cityline.com/tc/2026/gosarena.html",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://cultural.cityline.com/tc/2026/gosarena.html"
         }
       ]
     },
@@ -10747,11 +10747,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15711/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15711/"
         }
       ]
     },
@@ -10890,11 +10890,11 @@
             "zh-HK": "藝伙 art-mate",
             "en": "art-mate"
           },
-          "url": "https://www.art-mate.net/doc/101185?name=Game+ON%21+AJ+DUO%21",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.art-mate.net/doc/101185?name=Game+ON%21+AJ+DUO%21"
         }
       ]
     },
@@ -12393,11 +12393,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15798/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15798/"
         }
       ]
     },
@@ -12750,11 +12750,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15903/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15903/"
         }
       ]
     },
@@ -13150,11 +13150,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/14795/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/14795/"
         }
       ]
     },
@@ -13492,11 +13492,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15798/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15798/"
         }
       ]
     },
@@ -14164,11 +14164,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15879/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15879/"
         }
       ]
     },
@@ -14443,11 +14443,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15879/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15879/"
         }
       ]
     },
@@ -14528,11 +14528,11 @@
             "zh-HK": "Cityline",
             "en": "Cityline"
           },
-          "url": "https://cultural.cityline.com/tc/2026/takeflighttogether.html",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://cultural.cityline.com/tc/2026/takeflighttogether.html"
         }
       ]
     },
@@ -14996,11 +14996,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15802/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15802/"
         }
       ]
     },
@@ -16321,11 +16321,11 @@
             "zh-HK": "藝伙 art-mate",
             "en": "art-mate"
           },
-          "url": "https://art-mate.net/doc/100622",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://art-mate.net/doc/100622"
         }
       ]
     },
@@ -16878,11 +16878,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15949/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15949/"
         }
       ]
     },
@@ -18206,11 +18206,11 @@
             "zh-HK": "Cityline",
             "en": "Cityline"
           },
-          "url": "https://cultural.cityline.com/tc/2026/gospeonypavilion70.html",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://cultural.cityline.com/tc/2026/gospeonypavilion70.html"
         }
       ]
     },
@@ -18566,11 +18566,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15818/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15818/"
         }
       ]
     },
@@ -18959,11 +18959,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15818/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15818/"
         }
       ]
     },
@@ -19180,11 +19180,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15553/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15553/"
         }
       ]
     },
@@ -19272,11 +19272,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15748/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15748/"
         }
       ]
     },
@@ -19372,11 +19372,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15026/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15026/"
         }
       ]
     },
@@ -19457,11 +19457,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15818/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15818/"
         }
       ]
     },
@@ -19627,11 +19627,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15666/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15666/"
         }
       ],
       "saleArrangements": [
@@ -19716,7 +19716,7 @@
           "id": "lcsd-lcsd:188468-4"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-02T00:00:48.422310+08:00",
+      "saleArrangementUpdatedAt": "2026-12-02T03:01:22.773728+08:00",
       "saleArrangementSource": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Ballot_Announcement_HU26ANDY_tc.pdf"
     },
     {
@@ -20045,11 +20045,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15797/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15797/"
         }
       ]
     },
@@ -20594,11 +20594,11 @@
             "zh-HK": "藝伙 art-mate",
             "en": "art-mate"
           },
-          "url": "https://www.art-mate.net/tc/doc/101556",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.art-mate.net/tc/doc/101556"
         }
       ]
     },
@@ -20939,11 +20939,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15797/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15797/"
         }
       ]
     },
@@ -21150,11 +21150,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15797/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15797/"
         }
       ]
     },
@@ -21482,11 +21482,11 @@
             "zh-HK": "藝伙 art-mate",
             "en": "art-mate"
           },
-          "url": "https://www.art-mate.net/tc/doc/102338",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.art-mate.net/tc/doc/102338"
         }
       ]
     },
@@ -22155,11 +22155,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15027/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15027/"
         }
       ]
     },
@@ -22896,11 +22896,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15901/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15901/"
         }
       ]
     },
@@ -25791,11 +25791,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15028/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15028/"
         }
       ]
     },
@@ -27271,11 +27271,11 @@
             "zh-HK": "藝伙 art-mate",
             "en": "art-mate"
           },
-          "url": "https://www.art-mate.net/doc/99833",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.art-mate.net/doc/99833"
         }
       ]
     },
@@ -29650,11 +29650,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15029/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15029/"
         }
       ]
     },
@@ -30365,11 +30365,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15882/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15882/"
         }
       ]
     },
@@ -30811,11 +30811,11 @@
             "zh-HK": "藝伙 art-mate",
             "en": "art-mate"
           },
-          "url": "https://art-mate.net/tc/doc/102020",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://art-mate.net/tc/doc/102020"
         }
       ]
     },
@@ -31757,11 +31757,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15961/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15961/"
         }
       ]
     },
@@ -32738,11 +32738,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15834/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15834/"
         }
       ]
     },
@@ -32893,11 +32893,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15943/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15943/"
         }
       ]
     },
@@ -33323,11 +33323,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15030/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15030/"
         }
       ]
     },
@@ -33711,11 +33711,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15856/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15856/"
         }
       ]
     },
@@ -33904,11 +33904,11 @@
             "zh-HK": "Cityline",
             "en": "Cityline"
           },
-          "url": "https://shows.cityline.com/tc/2027/hongryeon.html",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://shows.cityline.com/tc/2027/hongryeon.html"
         }
       ]
     },
@@ -35191,7 +35191,7 @@
           "id": "lcsd-lcsd:190535-3"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-02T00:00:48.422310+08:00",
+      "saleArrangementUpdatedAt": "2026-12-02T03:01:22.773728+08:00",
       "saleArrangementSource": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Announcement_HU27GT_tc.pdf"
     },
     {
@@ -35409,11 +35409,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15502/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15502/"
         }
       ]
     },
@@ -36974,11 +36974,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15042/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15042/"
         }
       ]
     },
@@ -37893,11 +37893,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15031/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15031/"
         }
       ]
     },
@@ -38563,11 +38563,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15032/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15032/"
         }
       ]
     },
@@ -38693,11 +38693,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15921/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15921/"
         }
       ]
     },
@@ -38778,11 +38778,11 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15033/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15033/"
         }
       ]
     },
@@ -38926,17 +38926,1651 @@
             "zh-HK": "城市電腦售票網 URBTIX",
             "en": "URBTIX"
           },
-          "url": "https://www.urbtix.hk/event-detail/15038/",
           "note": {
             "zh-HK": "",
             "en": ""
-          }
+          },
+          "url": "https://www.urbtix.hk/event-detail/15038/"
         }
       ]
     }
   ],
-  "changes": [],
-  "recentChanges": [],
+  "changes": [
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185482",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：青少年兒童粵劇班",
+        "en": "No longer in the public feed: Cantonese Opera Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185458",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：粵劇基本功及身段訓練班",
+        "en": "No longer in the public feed: Cantonese Opera Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185452",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：粵劇訓練班",
+        "en": "No longer in the public feed: Cantonese Opera Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185469",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：粵劇戲曲培訓班",
+        "en": "No longer in the public feed: Cantonese Operatic Songs Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185493",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：粵曲訓練課程",
+        "en": "No longer in the public feed: Cantonese Operatic Songs Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185472",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：中國舞班",
+        "en": "No longer in the public feed: Chinese Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185476",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185477",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185521",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185475",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185501",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185522",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185511",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185512",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185508",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185461",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185509",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185462",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185500",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185515",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185517",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185516",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185518",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185519",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185520",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185460",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185499",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185505",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185473",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185463",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185478",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185480",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185479",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185464",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185502",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185523",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185530",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185531",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185532",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185533",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185534",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185524",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185525",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185526",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185527",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185528",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185537",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185535",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185536",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185504",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：木蘭舞蹈 2027",
+        "en": "No longer in the public feed: Programme of Muk-lan Mutual Help Group"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185497",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
+        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185498",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
+        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185496",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
+        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185494",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
+        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185456",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185483",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185484",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185466",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185467",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185506",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185507",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185510",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185513",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185514",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185465",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:188550",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：《乒乓男兒》",
+        "en": "No longer in the public feed: \"Ping Pong\""
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:189421",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：唱出我們的時光故事~日與夜",
+        "en": "No longer in the public feed: Oldies Concert"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:190404",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：芭蕾舞練習",
+        "en": "No longer in the public feed: Ballet Practice"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    }
+  ],
+  "recentChanges": [
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185482",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：青少年兒童粵劇班",
+        "en": "No longer in the public feed: Cantonese Opera Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185458",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：粵劇基本功及身段訓練班",
+        "en": "No longer in the public feed: Cantonese Opera Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185452",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：粵劇訓練班",
+        "en": "No longer in the public feed: Cantonese Opera Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185469",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：粵劇戲曲培訓班",
+        "en": "No longer in the public feed: Cantonese Operatic Songs Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185493",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：粵曲訓練課程",
+        "en": "No longer in the public feed: Cantonese Operatic Songs Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185472",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：中國舞班",
+        "en": "No longer in the public feed: Chinese Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185476",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185477",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185521",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185475",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185501",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185522",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185511",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185512",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185508",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185461",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185509",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185462",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185500",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185515",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185517",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185516",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185518",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185519",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185520",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185460",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185499",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185505",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185473",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185463",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185478",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185480",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185479",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185464",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185502",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185523",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185530",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185531",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185532",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185533",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185534",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185524",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185525",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185526",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185527",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185528",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185537",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185535",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185536",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185504",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：木蘭舞蹈 2027",
+        "en": "No longer in the public feed: Programme of Muk-lan Mutual Help Group"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185497",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
+        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185498",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
+        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185496",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
+        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185494",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
+        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185456",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185483",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185484",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185466",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185467",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185506",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185507",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185510",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185513",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185514",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185465",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:188550",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：《乒乓男兒》",
+        "en": "No longer in the public feed: \"Ping Pong\""
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:189421",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：唱出我們的時光故事~日與夜",
+        "en": "No longer in the public feed: Oldies Concert"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:190404",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：芭蕾舞練習",
+        "en": "No longer in the public feed: Ballet Practice"
+      },
+      "detectedAt": "2026-12-02T03:01:22.773728+08:00"
+    }
+  ],
   "latestNews": [],
   "notifications": [
     {
