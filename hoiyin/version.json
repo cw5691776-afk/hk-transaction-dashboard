@@ -1,12 +1,12 @@
 {
-  "versionCode": 25,
-  "androidVersionCode": 2025,
-  "versionName": "1.3.16",
+  "versionCode": 26,
+  "androidVersionCode": 2026,
+  "versionName": "1.3.17",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin/hoiyin-arm64.apk",
-  "sha256": "fe5d4cb98a578da307b36111c0b3055777148c53e722be8a7adbae3eb8a36265",
-  "releasedAt": "2026-12-02T01:17:22+08:00",
+  "sha256": "b1aa1ecc6fc9569ce5b761ca49351e4c14cd00137ec4cb1b84db5aa716f10151",
+  "releasedAt": "2026-12-02T15:28:52+08:00",
   "notes": {
-    "zh-HK": "開演 1.3.16：設定頁「允許提醒」而家會顯示權限狀態；已允許會顯示「已允許提醒」。如果系統冇再彈出權限對話框，會打開呢個 App 嘅系統通知設定，方便你喺 HyperOS 手動開啟。主畫面圖示改為奶油底 HY 標誌。應用程式更新請到「設定」→「檢查更新」。",
-    "en": "Hoi Yin 1.3.16: Settings now shows whether reminders are already allowed. If the system permission dialog does not appear, the app opens its system notification settings so you can enable them on HyperOS. The home-screen icon is now the cream HY mark. App updates stay on Settings → Check for update."
+    "zh-HK": "開演 1.3.17：主畫面 HY 圖示改為適中尺寸，奶油底同標誌不變。通知小圖示、應用內頂欄同提醒功能都冇改。應用程式更新請到「設定」→「檢查更新」。",
+    "en": "Hoi Yin 1.3.17: The home-screen HY mark is now the mid size you picked. The cream background and the mark itself are unchanged, as are the notification icon, in-app top bar, and reminder behaviour. App updates stay on Settings → Check for update."
   }
 }
