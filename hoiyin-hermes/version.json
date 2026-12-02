@@ -1,12 +1,12 @@
 {
-  "versionCode": 26,
-  "androidVersionCode": 2026,
-  "versionName": "1.3.17",
+  "versionCode": 27,
+  "androidVersionCode": 2027,
+  "versionName": "1.3.18",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin-hermes/hoiyin-hermes-arm64.apk",
-  "sha256": "f8aec282394c46f4f91f7009dc5f0893db6deaf364a5af02529f1d5c60e207d3",
-  "releasedAt": "2026-12-01T23:45:00+08:00",
+  "sha256": "565a841dab1da0a14a035fdf2cdf093d23e9937a2394d1fa54e52c735fa1addc",
+  "releasedAt": "2026-12-02T11:30:00+08:00",
   "notes": {
-    "zh-HK": "開演Hermes 1.3.17：紅磡體育館每個場刊嘅紅免按鈕會自動配對去嗰場演出自己嘅城市售票網售票頁（梁詠琪、劉德華、張家輝）。今次亦修好咗應用程式內更新：呢個版本會讀自己嘅更新清單（/hoiyin-hermes/），唔會再讀另一個 app 嘅。之後只要有新版本，就可以喺「設定」→「檢查更新」入面直接下載安裝。",
-    "en": "Hoi Yin Hermes 1.3.17: The red ticket button on every Hong Kong Coliseum programme now opens that show's own URBTIX sales page (Gigi Leung, Andy Lau, Nick Cheung). This release also fixes in-app updates: the app now reads its own manifest (/hoiyin-hermes/) instead of the other app's, so future versions can be downloaded and installed from Settings → Check for update."
+    "zh-HK": "開演Hermes 1.3.18：個 app 而家讀自己嘅場刊（/hoiyin-hermes/），所以紅磡體育館嘅紅免按鈕會自動開啟嗰場演出自己嘅城市售票網售票頁。呢個版本亦改用自己嘅更新清單，之後有新版本就可以喺「設定」→「檢查更新」入面直接下載安裝。",
+    "en": "Hoi Yin Hermes 1.3.18: the app now reads its own feed (/hoiyin-hermes/), so the red ticket button on every Hong Kong Coliseum programme opens that show's own URBTIX sales page. This release also uses its own update manifest, so future versions can be downloaded and installed from Settings → Check for update."
   }
 }
