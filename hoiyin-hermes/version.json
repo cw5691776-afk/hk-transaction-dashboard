@@ -1,12 +1,12 @@
 {
-  "versionCode": 28,
-  "androidVersionCode": 2028,
-  "versionName": "1.3.19",
+  "versionCode": 29,
+  "androidVersionCode": 2029,
+  "versionName": "1.3.20",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin-hermes/hoiyin-hermes-arm64.apk",
-  "sha256": "9879b99402c5d2f222bdc297461db4b7c23b7861d846400f2d93799be20193b2",
-  "releasedAt": "2026-12-02T19:00:00+08:00",
+  "sha256": "0de4dc0a7a533bd73d07a0fb93ec65ae2c1d34a5ad3793dc61bfad1caea06deb",
+  "releasedAt": "2026-12-02T23:50:15+08:00",
   "notes": {
-    "zh-HK": "開演Hermes 1.3.19：啟德體育園嘅節目而家會出現喇。更新器會開一次真實瀏覽器攞通行證，再直接讀啟德官方網站嘅資料，所以場次、場地、官方分類、快達票連結同海報都係官方嗰個，唔使估。已經演完嘅節目唔會再喺列表出現；紅磡體育館同啟德體育園嘅場地頁右上角有「已結束節目」可以再睇返。每個節目亦會話明係邊幾個資料來源同埋有冇交叉核對過。冇圖片嘅節目會用主辦方自己官方海報。",
-    "en": "Hoi Yin Hermes 1.3.19: Kai Tak Sports Park's programmes now appear. The updater opens a real browser once to pass the site's check, then reads the park's own site directly, so the dates, venue, official category, ticket link and poster are the park's own rather than a guess. Shows that have already been performed no longer sit in the list; the Hong Kong Coliseum and Kai Tak Sports Park pages gained a Finished shows entry so they can still be found. Each programme now says which sources mentioned it and whether it was cross-checked. A programme with no picture is given the organiser's own poster."
+    "zh-HK": "開演Hermes 1.3.20：啟德嘅售票狀況而家會自己顯示。售罄嘅節目（例如容祖兒、BTS）會講明已售罄，唔會再扮仲有票賣；票價會照啟德自己官方描述寫嘅價錢顯示，包括門票價錢少過一百蚊嗰啲；七人欖球賽就會顯示而家係登記抽籤，連登記連結同開放日期一齊畀你。另外啟德官方分類係演唱會嘅三個節目（Stray Kids、Charlie Puth、Bruno Mars）而家會出現喺演唱會果頁。",
+    "en": "Hoi Yin Hermes 1.3.20: Kai Tak's ticket status now shows itself. A programme that has sold out (such as Joey Yung and BTS) says so instead of looking as though tickets are still going; the price shown is the one the park's own description gives, including where a ticket costs less than a hundred dollars; the rugby sevens is shown as a ballot registration, with the registration link and the date it opens. The three programmes the park calls concerts (Stray Kids, Charlie Puth, Bruno Mars) now sit with the concerts."
   }
 }
