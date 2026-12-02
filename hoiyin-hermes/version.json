@@ -1,12 +1,12 @@
 {
-  "versionCode": 27,
-  "androidVersionCode": 2027,
-  "versionName": "1.3.18",
+  "versionCode": 28,
+  "androidVersionCode": 2028,
+  "versionName": "1.3.19",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin-hermes/hoiyin-hermes-arm64.apk",
-  "sha256": "565a841dab1da0a14a035fdf2cdf093d23e9937a2394d1fa54e52c735fa1addc",
-  "releasedAt": "2026-12-02T11:30:00+08:00",
+  "sha256": "9879b99402c5d2f222bdc297461db4b7c23b7861d846400f2d93799be20193b2",
+  "releasedAt": "2026-12-02T19:00:00+08:00",
   "notes": {
-    "zh-HK": "開演Hermes 1.3.18：個 app 而家讀自己嘅場刊（/hoiyin-hermes/），所以紅磡體育館嘅紅免按鈕會自動開啟嗰場演出自己嘅城市售票網售票頁。呢個版本亦改用自己嘅更新清單，之後有新版本就可以喺「設定」→「檢查更新」入面直接下載安裝。",
-    "en": "Hoi Yin Hermes 1.3.18: the app now reads its own feed (/hoiyin-hermes/), so the red ticket button on every Hong Kong Coliseum programme opens that show's own URBTIX sales page. This release also uses its own update manifest, so future versions can be downloaded and installed from Settings → Check for update."
+    "zh-HK": "開演Hermes 1.3.19：啟德體育園嘅節目而家會出現喇。更新器會開一次真實瀏覽器攞通行證，再直接讀啟德官方網站嘅資料，所以場次、場地、官方分類、快達票連結同海報都係官方嗰個，唔使估。已經演完嘅節目唔會再喺列表出現；紅磡體育館同啟德體育園嘅場地頁右上角有「已結束節目」可以再睇返。每個節目亦會話明係邊幾個資料來源同埋有冇交叉核對過。冇圖片嘅節目會用主辦方自己官方海報。",
+    "en": "Hoi Yin Hermes 1.3.19: Kai Tak Sports Park's programmes now appear. The updater opens a real browser once to pass the site's check, then reads the park's own site directly, so the dates, venue, official category, ticket link and poster are the park's own rather than a guess. Shows that have already been performed no longer sit in the list; the Hong Kong Coliseum and Kai Tak Sports Park pages gained a Finished shows entry so they can still be found. Each programme now says which sources mentioned it and whether it was cross-checked. A programme with no picture is given the organiser's own poster."
   }
 }
