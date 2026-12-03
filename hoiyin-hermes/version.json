@@ -1,12 +1,12 @@
 {
-  "versionCode": 30,
-  "androidVersionCode": 2030,
-  "versionName": "1.3.21",
+  "versionCode": 31,
+  "androidVersionCode": 2031,
+  "versionName": "1.3.22",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin-hermes/hoiyin-hermes-arm64.apk",
-  "sha256": "83c61de56cc307f9bc8fd81fff365b01bc6d6f92b634841a26401752e2f21fbb",
-  "releasedAt": "2026-12-03T05:36:00+08:00",
+  "sha256": "1151e6635e4adeb15b2a300d21b1c87aa0be2d788513505a37de96841ea2f95b",
+  "releasedAt": "2026-12-03T11:15:00+08:00",
   "notes": {
-    "zh-HK": "開演Hermes 1.3.21：張家輝《大娛樂騷》加場搞掂啦。紅館五場（2027年2月6至10日）而家全部喺同一個節目度顯示，每場都係自己嘅開演時間（2月7日夜晚9點半，其餘夜晚8點15分）。原場同加場分開兩個城市售票網售票頁，撳「城市售票網（加場）」就係直接去加場嗰兩場嘅購票頁。節目狀態亦都照主辦方公布更新做已售罄——主辦方30號宣布加場當日售罄，五場一齊賣晒，所以唔會再扮仲有票。康文署官方開放資料同加場公告都確認咗加場日期、場地同票價。",
-    "en": "Hoi Yin Hermes 1.3.21: the 張家輝 additional shows are done. All five Coliseum shows (6–10 February 2027) now sit under one programme, each with its own start time (9:30pm on 7 February, 8:15pm for the rest). The original run and the additional shows have their own separate URBTIX ticket pages — tap “URBTIX (additional shows)” to go straight to the 9–10 February sales page. The programme's status now follows the organiser's own announcement and reads as sold out: the organiser said the additional shows sold out on the day they went on sale, so all five shows are gone. LCSD's own open data and the additional-shows announcement both confirm the dates, venue and ticket prices."
+    "zh-HK": "開演Hermes 1.3.22：修好「一直叫你更新」嘅問題。之前發佈嘅版本，個安裝包入面嘅版本編號同清單寫嘅唔一樣，所以 app 永遠覺得仲有新版。依家安裝包同清單用同一個編號，裝咗最新版本就唔會再叫你更新。版本編號亦都會分清楚手機用嘅處理器版本，唔會再亂比較。",
+    "en": "Hoi Yin Hermes 1.3.22: the app no longer keeps asking you to update. The published build carried a different version code from the one in the manifest, so the app always thought a newer build was waiting. The build and the manifest now carry the same code, and the code also tells the app which processor build it is, so two builds are never compared wrongly."
   }
 }
