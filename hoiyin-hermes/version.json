@@ -1,12 +1,12 @@
 {
-  "versionCode": 31,
-  "androidVersionCode": 2031,
-  "versionName": "1.3.22",
+  "versionCode": 32,
+  "androidVersionCode": 2032,
+  "versionName": "1.3.23",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin-hermes/hoiyin-hermes-arm64.apk",
-  "sha256": "1151e6635e4adeb15b2a300d21b1c87aa0be2d788513505a37de96841ea2f95b",
-  "releasedAt": "2026-12-03T11:15:00+08:00",
+  "sha256": "1631ba8582c90c511352b9208e6cf2576414c13fcb61ea3b56c2bef4fce1d5d6",
+  "releasedAt": "2026-12-03T14:20:00+08:00",
   "notes": {
-    "zh-HK": "開演Hermes 1.3.22：修好「一直叫你更新」嘅問題。之前發佈嘅版本，個安裝包入面嘅版本編號同清單寫嘅唔一樣，所以 app 永遠覺得仲有新版。依家安裝包同清單用同一個編號，裝咗最新版本就唔會再叫你更新。版本編號亦都會分清楚手機用嘅處理器版本，唔會再亂比較。",
-    "en": "Hoi Yin Hermes 1.3.22: the app no longer keeps asking you to update. The published build carried a different version code from the one in the manifest, so the app always thought a newer build was waiting. The build and the manifest now carry the same code, and the code also tells the app which processor build it is, so two builds are never compared wrongly."
+    "zh-HK": "開演Hermes 1.3.23：啟德嘅售票安排終於睇得全。以前淨係讀到「登記抽籤」，而家公園寫嘅每一個階段都讀到——優先預售、公開發售、第二階段，每一行都帶自己嘅連結同狀態。所以七人欖球賽今日上午10點開始嘅公開發售，app 而家顯示「正在發售」，撳落去就係購票頁；2027年2月19日嘅單日門票顯示「即將發售」。紅館劉德華同湯令山嘅相換返官方海報（之前係演唱會現場相，冇字冇日期），而且以後每次更新都會自動同主辦方個頁比對，唔啱就換返。售罄亦都會自動由官方公告同主辦方官方公布睇出嚟，唔使人手改。",
+    "en": "Hoi Yin Hermes 1.3.23: the Kai Tak sale arrangements are finally all shown. Only the ballot registration used to be read; now every stage the park writes is read — priority pre-sale, public sale, second stage — each with its own link and status. So the public sale of the Hong Kong Sevens, which opened at 10am today, now reads as on sale and takes you to the ticket page, and the single-day tickets on 19 February 2027 read as coming up. The Coliseum pictures for 劉德華 and 湯令山 are the official posters again (they were concert photographs with no name, dates or venue), and every update now checks them against the organiser's own page and puts the right one back. A sold-out show is now read from official announcements and the organiser's own announcements, with no hand-editing."
   }
 }
