@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-04T23:11:29+00:00",
+  "generatedAt": "2026-12-05T23:11:33+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -62,7 +62,7 @@
   "sources": {
     "centaline": {
       "status": "ok",
-      "records": 962,
+      "records": 966,
       "latestDate": "2026-11-30",
       "errors": []
     },
@@ -98,16 +98,19 @@
       "source": "28Hse",
       "providerIds": [
         "15561",
-        "I20261100465"
+        "I20261100465",
+        "26120300250017"
       ],
       "sourceUrls": [
         "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-3/blockno-21/unitid-15561",
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-I20261100465"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-I20261100465",
+        "https://hk.centanet.com/findproperty/transaction-detail/新都城-3期-都會豪庭_26120300250017"
       ],
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -128,16 +131,19 @@
       "source": "28Hse",
       "providerIds": [
         "13303",
-        "NO2026120326120300330184"
+        "NO2026120326120300330184",
+        "26120300330184"
       ],
       "sourceUrls": [
         "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-14/unitid-13303",
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026120326120300330184"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026120326120300330184",
+        "https://hk.centanet.com/findproperty/transaction-detail/新都城-2期_26120300330184"
       ],
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
