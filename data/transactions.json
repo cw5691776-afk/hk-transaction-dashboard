@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T23:11:33+00:00",
+  "generatedAt": "2026-12-06T23:11:20+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -62,14 +62,14 @@
   "sources": {
     "centaline": {
       "status": "ok",
-      "records": 966,
+      "records": 965,
       "latestDate": "2026-11-30",
       "errors": []
     },
     "hse28": {
       "status": "ok",
       "records": 148,
-      "latestDate": "2026-12-03",
+      "latestDate": "2026-12-04",
       "errors": []
     },
     "midland": {
@@ -80,6 +80,60 @@
     }
   },
   "records": [
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "2期",
+      "date": "2026-12-04",
+      "block": "7",
+      "floor": "13",
+      "unit": "B",
+      "address": "7座 13樓 B室",
+      "priceHKD": 5750000,
+      "saleableAreaSqft": 363,
+      "saleableHkdPerSqft": 15840,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "13036"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-13/unitid-13036"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "2期",
+      "date": "2026-12-04",
+      "block": "10",
+      "floor": "16",
+      "unit": "C",
+      "address": "10座 16樓 C室",
+      "priceHKD": 5700000,
+      "saleableAreaSqft": 363,
+      "saleableHkdPerSqft": 15702,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "13925"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-16/unitid-13925"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
     {
       "estateId": "metro-city",
       "estate": "新都城",
@@ -1762,6 +1816,7 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
+        "美聯 Midland",
         "中原 Centadata"
       ]
     },
@@ -1793,7 +1848,6 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
         "中原 Centadata"
       ]
     },
@@ -27786,7 +27840,7 @@
     }
   ],
   "estateCounts": {
-    "metro-city": 515,
+    "metro-city": 517,
     "hong-wah-court": 118,
     "sun-sing-centre": 59,
     "metro-town": 85,
