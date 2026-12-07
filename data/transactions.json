@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T23:11:20+00:00",
+  "generatedAt": "2026-12-07T23:11:29+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -75,7 +75,7 @@
     "midland": {
       "status": "ok",
       "records": 60,
-      "latestDate": "2026-12-02",
+      "latestDate": "2026-12-03",
       "errors": []
     }
   },
@@ -93,18 +93,21 @@
       "priceHKD": 5750000,
       "saleableAreaSqft": 363,
       "saleableHkdPerSqft": 15840,
-      "grossAreaSqft": null,
+      "grossAreaSqft": 515,
       "transactionKind": "registry",
       "source": "28Hse",
       "providerIds": [
-        "13036"
+        "13036",
+        "NO2026120426120402090292"
       ],
       "sourceUrls": [
-        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-13/unitid-13036"
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-13/unitid-13036",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026120426120402090292"
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "美聯 Midland"
       ]
     },
     {
@@ -120,18 +123,21 @@
       "priceHKD": 5700000,
       "saleableAreaSqft": 363,
       "saleableHkdPerSqft": 15702,
-      "grossAreaSqft": null,
+      "grossAreaSqft": 516,
       "transactionKind": "registry",
       "source": "28Hse",
       "providerIds": [
-        "13925"
+        "13925",
+        "NO2026120426120401090277"
       ],
       "sourceUrls": [
-        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-16/unitid-13925"
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-16/unitid-13925",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026120426120401090277"
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "美聯 Midland"
       ]
     },
     {
@@ -1183,7 +1189,6 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
         "中原 Centadata"
       ],
       "phase": "2期"
@@ -1249,7 +1254,6 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
         "中原 Centadata"
       ],
       "phase": "2期"
@@ -1816,7 +1820,6 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
         "中原 Centadata"
       ]
     },
@@ -1848,6 +1851,7 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
+        "美聯 Midland",
         "中原 Centadata"
       ]
     },
