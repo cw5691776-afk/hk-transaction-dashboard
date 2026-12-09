@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T23:11:29+00:00",
+  "generatedAt": "2026-12-09T23:11:31+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -62,14 +62,14 @@
   "sources": {
     "centaline": {
       "status": "ok",
-      "records": 966,
+      "records": 967,
       "latestDate": "2026-11-30",
       "errors": []
     },
     "hse28": {
       "status": "ok",
-      "records": 148,
-      "latestDate": "2026-12-04",
+      "records": 149,
+      "latestDate": "2026-12-09",
       "errors": []
     },
     "midland": {
@@ -80,6 +80,33 @@
     }
   },
   "records": [
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "1期",
+      "date": "2026-12-09",
+      "block": "6",
+      "floor": "22",
+      "unit": "A",
+      "address": "6座 22樓 A室",
+      "priceHKD": 6800000,
+      "saleableAreaSqft": 526,
+      "saleableHkdPerSqft": 12928,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "10835"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-1/blockno-6/unitid-10835"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
     {
       "estateId": "sun-sing-centre",
       "estate": "新成中心",
@@ -289,6 +316,34 @@
         "https://hk.centanet.com/findproperty/transaction-detail/新都城-2期_EPD202611S0393"
       ],
       "buildingCode": "10座",
+      "hasDiscrepancy": false,
+      "sources": [
+        "中原 Centadata"
+      ]
+    },
+    {
+      "estateId": "sun-sing-centre",
+      "estate": "新成中心",
+      "district": "西灣河",
+      "phase": null,
+      "date": "2026-11-30",
+      "block": "C",
+      "floor": "19",
+      "unit": "2",
+      "address": "C座 19樓 2室",
+      "priceHKD": 3680000.0,
+      "saleableAreaSqft": 294,
+      "saleableHkdPerSqft": 12517,
+      "grossAreaSqft": 353,
+      "transactionKind": "registry",
+      "source": "中原 Centadata",
+      "providerIds": [
+        "26120700740170"
+      ],
+      "sourceUrls": [
+        "https://hk.centanet.com/findproperty/transaction-detail/新成中心_26120700740170"
+      ],
+      "buildingCode": null,
       "hasDiscrepancy": false,
       "sources": [
         "中原 Centadata"
@@ -1222,7 +1277,6 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
         "中原 Centadata"
       ],
       "phase": "2期"
@@ -1255,6 +1309,7 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
+        "美聯 Midland",
         "中原 Centadata"
       ],
       "phase": "2期"
@@ -27877,8 +27932,8 @@
     }
   ],
   "estateCounts": {
-    "sun-sing-centre": 60,
-    "metro-city": 517,
+    "metro-city": 518,
+    "sun-sing-centre": 61,
     "hong-wah-court": 118,
     "metro-town": 85,
     "tak-bo-garden": 114,
