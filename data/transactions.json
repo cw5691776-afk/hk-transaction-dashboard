@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T23:11:31+00:00",
+  "generatedAt": "2026-12-10T23:11:27+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -68,18 +68,45 @@
     },
     "hse28": {
       "status": "ok",
-      "records": 149,
-      "latestDate": "2026-12-09",
+      "records": 150,
+      "latestDate": "2026-12-10",
       "errors": []
     },
     "midland": {
       "status": "ok",
       "records": 60,
-      "latestDate": "2026-12-06",
+      "latestDate": "2026-12-08",
       "errors": []
     }
   },
   "records": [
+    {
+      "estateId": "metro-town",
+      "estate": "都會軒",
+      "district": "紅磡",
+      "phase": null,
+      "date": "2026-12-10",
+      "block": "1",
+      "floor": "22",
+      "unit": "9",
+      "address": "1座 22樓 9室",
+      "priceHKD": 8300000,
+      "saleableAreaSqft": 477,
+      "saleableHkdPerSqft": 17400,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "268335"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/都會軒-3053/history/blockno-1/unitid-268335"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
     {
       "estateId": "metro-city",
       "estate": "新都城",
@@ -93,18 +120,21 @@
       "priceHKD": 6800000,
       "saleableAreaSqft": 526,
       "saleableHkdPerSqft": 12928,
-      "grossAreaSqft": null,
+      "grossAreaSqft": 720,
       "transactionKind": "registry",
       "source": "28Hse",
       "providerIds": [
-        "10835"
+        "10835",
+        "NO2026120926120901400020"
       ],
       "sourceUrls": [
-        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-1/blockno-6/unitid-10835"
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-1/blockno-6/unitid-10835",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026120926120901400020"
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "美聯 Midland"
       ]
     },
     {
@@ -1309,7 +1339,6 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
         "中原 Centadata"
       ],
       "phase": "2期"
@@ -27932,10 +27961,10 @@
     }
   ],
   "estateCounts": {
+    "metro-town": 86,
     "metro-city": 518,
     "sun-sing-centre": 61,
     "hong-wah-court": 118,
-    "metro-town": 85,
     "tak-bo-garden": 114,
     "the-holborn": 105
   },
