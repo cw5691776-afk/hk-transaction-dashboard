@@ -1,12 +1,12 @@
 {
-  "versionCode": 33,
-  "androidVersionCode": 2033,
-  "versionName": "1.3.24",
+  "versionCode": 34,
+  "androidVersionCode": 2034,
+  "versionName": "1.3.25",
   "apkUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin-hermes/hoiyin-hermes-arm64.apk",
-  "sha256": "6dc010aa94f498bac318e0c7a19f4b601423334cc12ee559d0e39c10390302c1",
-  "releasedAt": "2026-12-11T20:26:13+08:00",
+  "sha256": "ede5c85100c8fbc42fc837088fbe3c90d119799ebddce19b5c88ec1a371f14b3",
+  "releasedAt": "2026-12-11T20:54:52+08:00",
   "notes": {
-    "zh-HK": "開演Hermes 1.3.24：紅館林子祥嘅購票掣而家係城市售票網（URBTIX），因為今日開賣嘅官方渠道就係佢；主辦方栢圖同 Klook 優先預售分開列，唔會再撳錯去主辦方個總目錄。啟德世界乒乓球總決賽終於有齊五日，12月9至13日，每日開賽時間都照官方寫嘅（9至11日下晝12點，12同13日上晝11點）。「已結束節目」而家真係有嘢睇：來源一做完個節目就會收埋佢，所以更新器會留低個節目本身，最近30日演出咗嘅節目連日期同購票連結一齊喺每個場館嘅「已結束節目」度顯示。",
-    "en": "Hoi Yin Hermes 1.3.24: the Coliseum button for 林子祥 is now URBTIX, because that is the channel the official sale opens on today; the organiser 栢圖 and the Klook priority pre-sale are listed separately, so the button no longer goes to the organiser's catalogue. The Kai Tak World Table Tennis final now has all five days, 9 to 13 December, each with the hour the park writes (12:00 on the 9th to the 11th, 11:00 on the 12th and the 13th). The finished programmes are shown at last: the source drops a programme once it is over, so the updater keeps the programme itself, and the shows of the last 30 days are listed under the finished programmes of their venue with their dates and their ticket link."
+    "zh-HK": "開演Hermes 1.3.25：修好場館頁面個數字唔啱。場館下面嗰排掣上面寫住幾多個節目，但啱啱好做完嘅節目應該收埋咗唔再顯示，於是計數器仲數埋咗佢，令個數字細過下面嘅行數（例如啟德寫住 9 個但得 8 行）。而家計數器同列表用同一批節目，數字一定啱。",
+    "en": "開演Hermes 1.3.25: the venue page's count is right now. The tabs and the venue's line said how many programmes there were, but a programme that has already been performed is kept out of the list, so the count was one more than the rows below it (Kai Tak said 9 and showed 8). The count and the list now use the same programmes, so the number always matches."
   }
 }
