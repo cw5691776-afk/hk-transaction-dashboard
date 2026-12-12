@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T23:11:21+00:00",
+  "generatedAt": "2026-12-12T23:11:24+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -98,16 +98,19 @@
       "source": "28Hse",
       "providerIds": [
         "268335",
-        "NO2026121026121001300028"
+        "NO2026121026121001300028",
+        "26121001300028"
       ],
       "sourceUrls": [
         "https://www.28hse.com/estate/detail/都會軒-3053/history/blockno-1/unitid-268335",
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E7%B4%85%E7%A3%A1%E7%AB%99-%E9%83%BD%E6%9C%83%E8%BB%92-NO2026121026121001300028"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E7%B4%85%E7%A3%A1%E7%AB%99-%E9%83%BD%E6%9C%83%E8%BB%92-NO2026121026121001300028",
+        "https://hk.centanet.com/findproperty/transaction-detail/都會軒_26121001300028"
       ],
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
