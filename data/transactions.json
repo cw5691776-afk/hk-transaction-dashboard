@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-12T23:11:24+00:00",
+  "generatedAt": "2026-12-13T23:11:21+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -68,8 +68,8 @@
     },
     "hse28": {
       "status": "ok",
-      "records": 149,
-      "latestDate": "2026-12-10",
+      "records": 151,
+      "latestDate": "2026-12-11",
       "errors": []
     },
     "midland": {
@@ -80,6 +80,60 @@
     }
   },
   "records": [
+    {
+      "estateId": "tak-bo-garden",
+      "estate": "得寶花園",
+      "district": "九龍灣",
+      "phase": null,
+      "date": "2026-12-11",
+      "block": "B",
+      "floor": "21",
+      "unit": "B4",
+      "address": "B座 21樓 B4室",
+      "priceHKD": 3550000,
+      "saleableAreaSqft": 254,
+      "saleableHkdPerSqft": 13976,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "94237"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/得寶花園-2083/history/blockno-2/unitid-94237"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
+    {
+      "estateId": "tak-bo-garden",
+      "estate": "得寶花園",
+      "district": "九龍灣",
+      "phase": null,
+      "date": "2026-12-11",
+      "block": "G",
+      "floor": "8",
+      "unit": "G4",
+      "address": "G座 8樓 G4室",
+      "priceHKD": 3500000,
+      "saleableAreaSqft": 253,
+      "saleableHkdPerSqft": 13834,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "95573"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/得寶花園-2083/history/blockno-7/unitid-95573"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
     {
       "estateId": "metro-town",
       "estate": "都會軒",
@@ -27997,11 +28051,11 @@
     }
   ],
   "estateCounts": {
+    "tak-bo-garden": 116,
     "metro-town": 86,
     "metro-city": 519,
     "sun-sing-centre": 61,
     "hong-wah-court": 118,
-    "tak-bo-garden": 114,
     "the-holborn": 105
   },
   "updateErrors": []
