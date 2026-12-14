@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-13T23:11:21+00:00",
+  "generatedAt": "2026-12-14T23:11:25+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -62,7 +62,7 @@
   "sources": {
     "centaline": {
       "status": "ok",
-      "records": 969,
+      "records": 966,
       "latestDate": "2026-12-10",
       "errors": []
     },
@@ -75,7 +75,7 @@
     "midland": {
       "status": "ok",
       "records": 60,
-      "latestDate": "2026-12-09",
+      "latestDate": "2026-12-10",
       "errors": []
     }
   },
@@ -93,18 +93,21 @@
       "priceHKD": 3550000,
       "saleableAreaSqft": 254,
       "saleableHkdPerSqft": 13976,
-      "grossAreaSqft": null,
+      "grossAreaSqft": 334,
       "transactionKind": "registry",
       "source": "28Hse",
       "providerIds": [
-        "94237"
+        "94237",
+        "NO2026121126121102100050"
       ],
       "sourceUrls": [
-        "https://www.28hse.com/estate/detail/得寶花園-2083/history/blockno-2/unitid-94237"
+        "https://www.28hse.com/estate/detail/得寶花園-2083/history/blockno-2/unitid-94237",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E4%B9%9D%E9%BE%8D%E7%81%A3-%E5%BE%97%E5%AF%B6%E8%8A%B1%E5%9C%92-NO2026121126121102100050"
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "美聯 Midland"
       ]
     },
     {
@@ -120,18 +123,21 @@
       "priceHKD": 3500000,
       "saleableAreaSqft": 253,
       "saleableHkdPerSqft": 13834,
-      "grossAreaSqft": null,
+      "grossAreaSqft": 343,
       "transactionKind": "registry",
       "source": "28Hse",
       "providerIds": [
-        "95573"
+        "95573",
+        "NO2026121126121100230202"
       ],
       "sourceUrls": [
-        "https://www.28hse.com/estate/detail/得寶花園-2083/history/blockno-7/unitid-95573"
+        "https://www.28hse.com/estate/detail/得寶花園-2083/history/blockno-7/unitid-95573",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E4%B9%9D%E9%BE%8D%E7%81%A3-%E5%BE%97%E5%AF%B6%E8%8A%B1%E5%9C%92-NO2026121126121100230202"
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "美聯 Midland"
       ]
     },
     {
@@ -193,6 +199,33 @@
       "hasDiscrepancy": false,
       "sources": [
         "中原 Centadata"
+      ]
+    },
+    {
+      "estateId": "sun-sing-centre",
+      "estate": "新成中心",
+      "district": "西灣河",
+      "phase": null,
+      "date": "2026-12-10",
+      "block": "A",
+      "floor": "22",
+      "unit": "A7",
+      "address": "新成中心 A座 22 A7",
+      "priceHKD": 3560000,
+      "saleableAreaSqft": 291,
+      "saleableHkdPerSqft": 12234,
+      "grossAreaSqft": 339,
+      "transactionKind": "registry",
+      "source": "美聯 Midland",
+      "providerIds": [
+        "NO2026121126121100220472"
+      ],
+      "sourceUrls": [
+        "https://www.midland.com.hk/zh-hk/transaction/%E6%B8%AF%E5%B3%B6-%E8%A5%BF%E7%81%A3%E6%B2%B3-%E6%96%B0%E6%88%90%E4%B8%AD%E5%BF%83-NO2026121126121100220472"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "美聯 Midland"
       ]
     },
     {
@@ -1936,7 +1969,6 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
         "中原 Centadata"
       ]
     },
@@ -2059,7 +2091,6 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
         "中原 Centadata"
       ]
     },
@@ -28054,7 +28085,7 @@
     "tak-bo-garden": 116,
     "metro-town": 86,
     "metro-city": 519,
-    "sun-sing-centre": 61,
+    "sun-sing-centre": 62,
     "hong-wah-court": 118,
     "the-holborn": 105
   },
