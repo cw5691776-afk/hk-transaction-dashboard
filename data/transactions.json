@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T23:11:24+00:00",
+  "generatedAt": "2026-12-17T23:11:35+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -62,14 +62,14 @@
   "sources": {
     "centaline": {
       "status": "ok",
-      "records": 968,
+      "records": 966,
       "latestDate": "2026-12-10",
       "errors": []
     },
     "hse28": {
       "status": "ok",
       "records": 152,
-      "latestDate": "2026-12-15",
+      "latestDate": "2026-12-17",
       "errors": []
     },
     "midland": {
@@ -80,6 +80,87 @@
     }
   },
   "records": [
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "2期",
+      "date": "2026-12-17",
+      "block": "8",
+      "floor": "2",
+      "unit": "H",
+      "address": "8座 2樓 H室",
+      "priceHKD": 6300000,
+      "saleableAreaSqft": 441,
+      "saleableHkdPerSqft": 14286,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "13434"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-14/unitid-13434"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
+    {
+      "estateId": "hong-wah-court",
+      "estate": "康華苑",
+      "district": "藍田",
+      "phase": null,
+      "date": "2026-12-17",
+      "block": null,
+      "floor": "38",
+      "unit": "14",
+      "address": "38樓 14室",
+      "priceHKD": 4000000,
+      "saleableAreaSqft": 423,
+      "saleableHkdPerSqft": 9456,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "403123"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/康華苑-2011/history/blockno-3/unitid-403123"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
+    {
+      "estateId": "hong-wah-court",
+      "estate": "康華苑",
+      "district": "藍田",
+      "phase": null,
+      "date": "2026-12-17",
+      "block": null,
+      "floor": "3",
+      "unit": "5",
+      "address": "3樓 5室",
+      "priceHKD": 3300000,
+      "saleableAreaSqft": 346,
+      "saleableHkdPerSqft": 9538,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "403082"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/康華苑-2011/history/blockno-2/unitid-403082"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
     {
       "estateId": "tak-bo-garden",
       "estate": "得寶花園",
@@ -99,17 +180,20 @@
       "providerIds": [
         "95015",
         "NO2026112526112500460010",
-        "NO2026121526121500390050"
+        "NO2026121526121500390050",
+        "26121500390050"
       ],
       "sourceUrls": [
         "https://www.28hse.com/estate/detail/得寶花園-2083/history/blockno-5/unitid-95015",
         "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E4%B9%9D%E9%BE%8D%E7%81%A3-%E5%BE%97%E5%AF%B6%E8%8A%B1%E5%9C%92-NO2026112526112500460010",
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E4%B9%9D%E9%BE%8D%E7%81%A3-%E5%BE%97%E5%AF%B6%E8%8A%B1%E5%9C%92-NO2026121526121500390050"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E4%B9%9D%E9%BE%8D%E7%81%A3-%E5%BE%97%E5%AF%B6%E8%8A%B1%E5%9C%92-NO2026121526121500390050",
+        "https://hk.centanet.com/findproperty/transaction-detail/得寶花園_26121500390050"
       ],
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -28173,11 +28257,11 @@
     }
   ],
   "estateCounts": {
+    "metro-city": 520,
+    "hong-wah-court": 120,
     "tak-bo-garden": 116,
     "sun-sing-centre": 65,
     "metro-town": 86,
-    "metro-city": 519,
-    "hong-wah-court": 118,
     "the-holborn": 105
   },
   "updateErrors": []
