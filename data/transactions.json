@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T23:11:22+00:00",
+  "generatedAt": "2026-12-19T23:11:16+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -62,7 +62,7 @@
   "sources": {
     "centaline": {
       "status": "ok",
-      "records": 968,
+      "records": 971,
       "latestDate": "2026-12-18",
       "errors": []
     },
@@ -154,16 +154,19 @@
       "source": "28Hse",
       "providerIds": [
         "13434",
-        "NO2026121726121700190208"
+        "NO2026121726121700190208",
+        "26121700190208"
       ],
       "sourceUrls": [
         "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-14/unitid-13434",
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026121726121700190208"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026121726121700190208",
+        "https://hk.centanet.com/findproperty/transaction-detail/新都城-2期_26121700190208"
       ],
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -238,11 +241,13 @@
       "source": "美聯 Midland",
       "providerIds": [
         "NO2026121726121701230049",
-        "26052101960071"
+        "26052101960071",
+        "26121701230049"
       ],
       "sourceUrls": [
         "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E8%97%8D%E7%94%B0-%E5%BA%B7%E8%8F%AF%E8%8B%91-NO2026121726121701230049",
-        "https://hk.centanet.com/findproperty/transaction-detail/康華苑_26052101960071"
+        "https://hk.centanet.com/findproperty/transaction-detail/康華苑_26052101960071",
+        "https://hk.centanet.com/findproperty/transaction-detail/康華苑_26121701230049"
       ],
       "hasDiscrepancy": false,
       "sources": [
@@ -267,14 +272,17 @@
       "transactionKind": "registry",
       "source": "美聯 Midland",
       "providerIds": [
-        "NO2026121726121701230035"
+        "NO2026121726121701230035",
+        "26121701230035"
       ],
       "sourceUrls": [
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E8%97%8D%E7%94%B0-%E5%BA%B7%E8%8F%AF%E8%8B%91-NO2026121726121701230035"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E8%97%8D%E7%94%B0-%E5%BA%B7%E8%8F%AF%E8%8B%91-NO2026121726121701230035",
+        "https://hk.centanet.com/findproperty/transaction-detail/康華苑_26121701230035"
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
