@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T23:11:21+00:00",
+  "generatedAt": "2026-12-21T23:11:26+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -63,13 +63,13 @@
     "centaline": {
       "status": "ok",
       "records": 970,
-      "latestDate": "2026-12-18",
+      "latestDate": "2026-12-21",
       "errors": []
     },
     "hse28": {
       "status": "ok",
       "records": 150,
-      "latestDate": "2026-12-17",
+      "latestDate": "2026-12-21",
       "errors": []
     },
     "midland": {
@@ -80,6 +80,88 @@
     }
   },
   "records": [
+    {
+      "estateId": "the-holborn",
+      "estate": "The Holborn",
+      "district": "西灣河",
+      "phase": null,
+      "date": "2026-12-21",
+      "block": "A",
+      "floor": null,
+      "unit": "A9",
+      "address": "A座 高層 A9室",
+      "priceHKD": 5100000.0,
+      "saleableAreaSqft": 226,
+      "saleableHkdPerSqft": 22566,
+      "grossAreaSqft": null,
+      "transactionKind": "market",
+      "source": "中原 Centadata",
+      "providerIds": [
+        "QS5202612S0070"
+      ],
+      "sourceUrls": [
+        "https://hk.centanet.com/findproperty/transaction-detail/The-Holborn_QS5202612S0070"
+      ],
+      "buildingCode": "A座",
+      "hasDiscrepancy": false,
+      "sources": [
+        "中原 Centadata"
+      ]
+    },
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "2期",
+      "date": "2026-12-21",
+      "block": "7",
+      "floor": "8",
+      "unit": "G",
+      "address": "7座 8樓 G室",
+      "priceHKD": 5000000,
+      "saleableAreaSqft": 363,
+      "saleableHkdPerSqft": 13774,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "13081"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-13/unitid-13081"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
+    {
+      "estateId": "hong-wah-court",
+      "estate": "康華苑",
+      "district": "藍田",
+      "phase": null,
+      "date": "2026-12-21",
+      "block": null,
+      "floor": "23",
+      "unit": "11",
+      "address": "23樓 11室",
+      "priceHKD": 4000000,
+      "saleableAreaSqft": null,
+      "saleableHkdPerSqft": 6957,
+      "grossAreaSqft": 575,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "403360"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/康華苑-2011/history/blockno-3/unitid-403360"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
     {
       "estateId": "metro-city",
       "estate": "新都城",
@@ -28379,12 +28461,12 @@
     }
   ],
   "estateCounts": {
-    "metro-city": 523,
-    "hong-wah-court": 121,
+    "the-holborn": 106,
+    "metro-city": 524,
+    "hong-wah-court": 122,
     "tak-bo-garden": 116,
     "sun-sing-centre": 65,
-    "metro-town": 86,
-    "the-holborn": 105
+    "metro-town": 86
   },
   "updateErrors": []
 }
