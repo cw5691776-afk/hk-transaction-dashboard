@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T23:11:26+00:00",
+  "generatedAt": "2026-12-22T23:11:18+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -69,17 +69,74 @@
     "hse28": {
       "status": "ok",
       "records": 150,
-      "latestDate": "2026-12-21",
+      "latestDate": "2026-12-22",
       "errors": []
     },
     "midland": {
       "status": "ok",
       "records": 60,
-      "latestDate": "2026-12-16",
+      "latestDate": "2026-12-20",
       "errors": []
     }
   },
   "records": [
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "1期",
+      "date": "2026-12-22",
+      "block": "1",
+      "floor": "21",
+      "unit": "F",
+      "address": "1座 21樓 F室",
+      "priceHKD": 5750000,
+      "saleableAreaSqft": 364,
+      "saleableHkdPerSqft": 15797,
+      "grossAreaSqft": 511,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "9136",
+        "NO2026101526101501010357"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-1/blockno-1/unitid-9136",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026101526101501010357"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse",
+        "美聯 Midland"
+      ]
+    },
+    {
+      "estateId": "hong-wah-court",
+      "estate": "康華苑",
+      "district": "藍田",
+      "phase": null,
+      "date": "2026-12-22",
+      "block": null,
+      "floor": "4",
+      "unit": "6",
+      "address": "4樓 6室",
+      "priceHKD": 3900000,
+      "saleableAreaSqft": 423,
+      "saleableHkdPerSqft": 9220,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "402475"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/康華苑-2011/history/blockno-1/unitid-402475"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
     {
       "estateId": "the-holborn",
       "estate": "The Holborn",
@@ -121,18 +178,21 @@
       "priceHKD": 5000000,
       "saleableAreaSqft": 363,
       "saleableHkdPerSqft": 13774,
-      "grossAreaSqft": null,
+      "grossAreaSqft": 516,
       "transactionKind": "registry",
       "source": "28Hse",
       "providerIds": [
-        "13081"
+        "13081",
+        "NO2026122126122100140469"
       ],
       "sourceUrls": [
-        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-13/unitid-13081"
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-13/unitid-13081",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026122126122100140469"
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "美聯 Midland"
       ]
     },
     {
@@ -160,6 +220,60 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse"
+      ]
+    },
+    {
+      "estateId": "hong-wah-court",
+      "estate": "康華苑",
+      "district": "藍田",
+      "phase": null,
+      "date": "2026-12-20",
+      "block": "C",
+      "floor": "22",
+      "unit": "11",
+      "address": "康華苑 C座 (頌康閣) 22 11",
+      "priceHKD": 4000000,
+      "saleableAreaSqft": 423,
+      "saleableHkdPerSqft": 9456,
+      "grossAreaSqft": 575,
+      "transactionKind": "registry",
+      "source": "美聯 Midland",
+      "providerIds": [
+        "NO2026122126122101500298"
+      ],
+      "sourceUrls": [
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E8%97%8D%E7%94%B0-%E5%BA%B7%E8%8F%AF%E8%8B%91-NO2026122126122101500298"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "美聯 Midland"
+      ]
+    },
+    {
+      "estateId": "sun-sing-centre",
+      "estate": "新成中心",
+      "district": "西灣河",
+      "phase": null,
+      "date": "2026-12-20",
+      "block": "B",
+      "floor": "20",
+      "unit": "B2",
+      "address": "新成中心 B座 20 B2",
+      "priceHKD": 3399900,
+      "saleableAreaSqft": 294,
+      "saleableHkdPerSqft": 11570,
+      "grossAreaSqft": 353,
+      "transactionKind": "registry",
+      "source": "美聯 Midland",
+      "providerIds": [
+        "NO2026122126122101240269"
+      ],
+      "sourceUrls": [
+        "https://www.midland.com.hk/zh-hk/transaction/%E6%B8%AF%E5%B3%B6-%E8%A5%BF%E7%81%A3%E6%B2%B3-%E6%96%B0%E6%88%90%E4%B8%AD%E5%BF%83-NO2026122126122101240269"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "美聯 Midland"
       ]
     },
     {
@@ -1343,7 +1457,6 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
         "中原 Centadata"
       ],
       "phase": "2期"
@@ -2085,33 +2198,6 @@
         "中原 Centadata"
       ],
       "phase": "3期"
-    },
-    {
-      "estateId": "metro-city",
-      "estate": "新都城",
-      "district": "將軍澳",
-      "date": "2026-10-14",
-      "block": "1",
-      "floor": "21",
-      "unit": "F",
-      "address": "新都城 1座 21 F",
-      "priceHKD": 5750000,
-      "saleableAreaSqft": 364,
-      "saleableHkdPerSqft": 15797,
-      "grossAreaSqft": 511,
-      "transactionKind": "registry",
-      "source": "美聯 Midland",
-      "providerIds": [
-        "NO2026101526101501010357"
-      ],
-      "sourceUrls": [
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026101526101501010357"
-      ],
-      "hasDiscrepancy": false,
-      "sources": [
-        "美聯 Midland"
-      ],
-      "phase": "1期"
     },
     {
       "estateId": "tak-bo-garden",
@@ -28461,11 +28547,11 @@
     }
   ],
   "estateCounts": {
-    "the-holborn": 106,
     "metro-city": 524,
-    "hong-wah-court": 122,
+    "hong-wah-court": 124,
+    "the-holborn": 106,
+    "sun-sing-centre": 66,
     "tak-bo-garden": 116,
-    "sun-sing-centre": 65,
     "metro-town": 86
   },
   "updateErrors": []
