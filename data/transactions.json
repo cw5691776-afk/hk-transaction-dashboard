@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T23:11:18+00:00",
+  "generatedAt": "2026-12-23T23:11:15+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -62,7 +62,7 @@
   "sources": {
     "centaline": {
       "status": "ok",
-      "records": 970,
+      "records": 974,
       "latestDate": "2026-12-21",
       "errors": []
     },
@@ -75,7 +75,7 @@
     "midland": {
       "status": "ok",
       "records": 60,
-      "latestDate": "2026-12-20",
+      "latestDate": "2026-12-21",
       "errors": []
     }
   },
@@ -98,11 +98,13 @@
       "source": "28Hse",
       "providerIds": [
         "9136",
-        "NO2026101526101501010357"
+        "NO2026101526101501010357",
+        "NO2026122226122200890050"
       ],
       "sourceUrls": [
         "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-1/blockno-1/unitid-9136",
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026101526101501010357"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026101526101501010357",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026122226122200890050"
       ],
       "hasDiscrepancy": false,
       "sources": [
@@ -183,16 +185,19 @@
       "source": "28Hse",
       "providerIds": [
         "13081",
-        "NO2026122126122100140469"
+        "NO2026122126122100140469",
+        "26122100140469"
       ],
       "sourceUrls": [
         "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-13/unitid-13081",
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026122126122100140469"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026122126122100140469",
+        "https://hk.centanet.com/findproperty/transaction-detail/新都城-2期_26122100140469"
       ],
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -227,6 +232,33 @@
       "estate": "康華苑",
       "district": "藍田",
       "phase": null,
+      "date": "2026-12-21",
+      "block": "A",
+      "floor": "3",
+      "unit": "6",
+      "address": "康華苑 A座 (宏康閣) 3 6",
+      "priceHKD": 3900000,
+      "saleableAreaSqft": 423,
+      "saleableHkdPerSqft": 9220,
+      "grossAreaSqft": 575,
+      "transactionKind": "registry",
+      "source": "美聯 Midland",
+      "providerIds": [
+        "NO2026122226122200940102"
+      ],
+      "sourceUrls": [
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E8%97%8D%E7%94%B0-%E5%BA%B7%E8%8F%AF%E8%8B%91-NO2026122226122200940102"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "美聯 Midland"
+      ]
+    },
+    {
+      "estateId": "hong-wah-court",
+      "estate": "康華苑",
+      "district": "藍田",
+      "phase": null,
       "date": "2026-12-20",
       "block": "C",
       "floor": "22",
@@ -239,14 +271,17 @@
       "transactionKind": "registry",
       "source": "美聯 Midland",
       "providerIds": [
-        "NO2026122126122101500298"
+        "NO2026122126122101500298",
+        "26122101500298"
       ],
       "sourceUrls": [
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E8%97%8D%E7%94%B0-%E5%BA%B7%E8%8F%AF%E8%8B%91-NO2026122126122101500298"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E8%97%8D%E7%94%B0-%E5%BA%B7%E8%8F%AF%E8%8B%91-NO2026122126122101500298",
+        "https://hk.centanet.com/findproperty/transaction-detail/康華苑_26122101500298"
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -692,6 +727,34 @@
       "hasDiscrepancy": false,
       "sources": [
         "美聯 Midland"
+      ]
+    },
+    {
+      "estateId": "sun-sing-centre",
+      "estate": "新成中心",
+      "district": "西灣河",
+      "phase": null,
+      "date": "2026-12-10",
+      "block": "B",
+      "floor": "20",
+      "unit": "2",
+      "address": "B座 20樓 2室",
+      "priceHKD": 3399900.0,
+      "saleableAreaSqft": null,
+      "saleableHkdPerSqft": null,
+      "grossAreaSqft": 353,
+      "transactionKind": "registry",
+      "source": "中原 Centadata",
+      "providerIds": [
+        "26122101240269"
+      ],
+      "sourceUrls": [
+        "https://hk.centanet.com/findproperty/transaction-detail/新成中心_26122101240269"
+      ],
+      "buildingCode": null,
+      "hasDiscrepancy": false,
+      "sources": [
+        "中原 Centadata"
       ]
     },
     {
@@ -1256,7 +1319,6 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
         "中原 Centadata"
       ]
     },
@@ -28548,9 +28610,9 @@
   ],
   "estateCounts": {
     "metro-city": 524,
-    "hong-wah-court": 124,
+    "hong-wah-court": 125,
     "the-holborn": 106,
-    "sun-sing-centre": 66,
+    "sun-sing-centre": 67,
     "tak-bo-garden": 116,
     "metro-town": 86
   },
