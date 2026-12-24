@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T23:11:15+00:00",
+  "generatedAt": "2026-12-24T23:11:17+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -62,13 +62,13 @@
   "sources": {
     "centaline": {
       "status": "ok",
-      "records": 974,
-      "latestDate": "2026-12-21",
+      "records": 977,
+      "latestDate": "2026-12-24",
       "errors": []
     },
     "hse28": {
       "status": "ok",
-      "records": 150,
+      "records": 149,
       "latestDate": "2026-12-22",
       "errors": []
     },
@@ -80,6 +80,34 @@
     }
   },
   "records": [
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "2期",
+      "date": "2026-12-24",
+      "block": "10",
+      "floor": null,
+      "unit": "D",
+      "address": "10座 低層 D室",
+      "priceHKD": 6490000.0,
+      "saleableAreaSqft": 441,
+      "saleableHkdPerSqft": 14717,
+      "grossAreaSqft": 617,
+      "transactionKind": "market",
+      "source": "中原 Centadata",
+      "providerIds": [
+        "BFR202612S0191"
+      ],
+      "sourceUrls": [
+        "https://hk.centanet.com/findproperty/transaction-detail/新都城-2期_BFR202612S0191"
+      ],
+      "buildingCode": "10座",
+      "hasDiscrepancy": false,
+      "sources": [
+        "中原 Centadata"
+      ]
+    },
     {
       "estateId": "metro-city",
       "estate": "新都城",
@@ -99,17 +127,20 @@
       "providerIds": [
         "9136",
         "NO2026101526101501010357",
-        "NO2026122226122200890050"
+        "NO2026122226122200890050",
+        "26122200890050"
       ],
       "sourceUrls": [
         "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-1/blockno-1/unitid-9136",
         "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026101526101501010357",
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026122226122200890050"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026122226122200890050",
+        "https://hk.centanet.com/findproperty/transaction-detail/新都城-1期_26122200890050"
       ],
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -244,14 +275,17 @@
       "transactionKind": "registry",
       "source": "美聯 Midland",
       "providerIds": [
-        "NO2026122226122200940102"
+        "NO2026122226122200940102",
+        "26122200940102"
       ],
       "sourceUrls": [
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E8%97%8D%E7%94%B0-%E5%BA%B7%E8%8F%AF%E8%8B%91-NO2026122226122200940102"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E8%97%8D%E7%94%B0-%E5%BA%B7%E8%8F%AF%E8%8B%91-NO2026122226122200940102",
+        "https://hk.centanet.com/findproperty/transaction-detail/康華苑_26122200940102"
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -740,8 +774,8 @@
       "unit": "2",
       "address": "B座 20樓 2室",
       "priceHKD": 3399900.0,
-      "saleableAreaSqft": null,
-      "saleableHkdPerSqft": null,
+      "saleableAreaSqft": 294,
+      "saleableHkdPerSqft": 11564,
       "grossAreaSqft": 353,
       "transactionKind": "registry",
       "source": "中原 Centadata",
@@ -28609,7 +28643,7 @@
     }
   ],
   "estateCounts": {
-    "metro-city": 524,
+    "metro-city": 525,
     "hong-wah-court": 125,
     "the-holborn": 106,
     "sun-sing-centre": 67,
