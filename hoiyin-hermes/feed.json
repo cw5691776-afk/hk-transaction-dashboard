@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T21:41:03.308777+08:00",
+  "generatedAt": "2026-12-25T00:54:13.729475+08:00",
   "timezone": "Asia/Hong_Kong",
   "generator": "hoiyin-updater",
   "baseline": false,
@@ -22,9 +22,9 @@
       "status": "ok",
       "detail": "康樂及文化事務署文化節目開放數據（data.gov.hk）。",
       "fetched": 860,
-      "kept": 405,
+      "kept": 399,
       "error": null,
-      "fetchedAt": "2026-12-24T21:41:03.308777+08:00"
+      "fetchedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "id": "kktix",
@@ -33,7 +33,7 @@
       "fetched": 11,
       "kept": 1,
       "error": null,
-      "fetchedAt": "2026-12-24T21:41:03.308777+08:00"
+      "fetchedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "id": "manual",
@@ -42,7 +42,7 @@
       "fetched": 12,
       "kept": 12,
       "error": null,
-      "fetchedAt": "2026-12-24T21:41:03.308777+08:00"
+      "fetchedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "id": "jsonld",
@@ -51,7 +51,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-24T21:41:03.308777+08:00"
+      "fetchedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "id": "hktb",
@@ -60,7 +60,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-24T21:41:03.308777+08:00"
+      "fetchedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "id": "macpherson",
@@ -96,7 +96,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-24T21:41:03.308777+08:00"
+      "fetchedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "id": "hkticketing",
@@ -105,7 +105,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-24T21:41:03.308777+08:00"
+      "fetchedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "id": "ticketflap",
@@ -114,7 +114,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-24T21:41:03.308777+08:00"
+      "fetchedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "id": "urbtix",
@@ -123,7 +123,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-24T21:41:03.308777+08:00"
+      "fetchedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "id": "westk",
@@ -132,7 +132,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2026-12-24T21:41:03.308777+08:00"
+      "fetchedAt": "2026-12-25T00:54:13.729475+08:00"
     }
   ],
   "events": [
@@ -429,7 +429,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001831001"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001831001"
     },
     {
@@ -593,7 +593,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001831001"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001831001"
     },
     {
@@ -750,7 +750,7 @@
           "registration": false
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://www.kaitaksportspark.com.hk/tc/events-tickets/2026-2027-nbl-regular-season-game"
     },
     {
@@ -777,11 +777,6 @@
         "longitude": null
       },
       "sessions": [
-        {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
         {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
@@ -1022,11 +1017,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -1260,11 +1250,6 @@
         "longitude": null
       },
       "sessions": [
-        {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
         {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
@@ -1510,11 +1495,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -1754,11 +1734,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -1942,11 +1917,6 @@
         "longitude": null
       },
       "sessions": [
-        {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
         {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
@@ -2457,11 +2427,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -2856,11 +2821,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -3040,11 +3000,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -3120,11 +3075,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -3199,11 +3149,6 @@
         "longitude": 114.02289
       },
       "sessions": [
-        {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
         {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
@@ -3284,11 +3229,6 @@
         "longitude": 114.02289
       },
       "sessions": [
-        {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
         {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
@@ -3380,11 +3320,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -3464,11 +3399,6 @@
         "longitude": 114.02289
       },
       "sessions": [
-        {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
         {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
@@ -3550,11 +3480,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -3634,11 +3559,6 @@
         "longitude": 114.02289
       },
       "sessions": [
-        {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
         {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
@@ -3730,11 +3650,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -3815,11 +3730,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -3899,11 +3809,6 @@
         "longitude": 114.02289
       },
       "sessions": [
-        {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
         {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
@@ -3995,11 +3900,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -4090,11 +3990,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -4156,90 +4051,6 @@
       "crossChecked": false
     },
     {
-      "id": "lcsd:189609",
-      "title": {
-        "zh-HK": "上環文娛中心場地伙伴計劃︰「上進文旅劇場系列」進念中華文化玩 + 學《食乜冬冬》節氣飲食工作坊",
-        "en": "Sheung Wan Civic Centre Venue Partnership Scheme: Sheung Wan Zuni Cultural Tourism Theatre - Eat What Dung Dung: Solar Terms Food Workshops"
-      },
-      "presenter": {
-        "zh-HK": "進念 · 二十面體",
-        "en": "Presented by Zuni Icosahedron"
-      },
-      "summary": {
-        "zh-HK": "〈手作好時節〉— 聲畫放映 ╳ 月曆手作 ╳ 正念呼吸 春夏秋冬，究竟「食乜冬冬」好？餐桌如何順應天時，又如何用心品嘗？ 進念・二十面體「上進文旅系列」於上環文娛中心呈獻全新親子體驗《食乜冬冬》，結合沉浸式影音光影、藝術手作、飲食智慧與正念體驗。活動不僅引導孩子學習欣賞和珍惜食物，懂得「怎麼吃」；更帶領大小朋友從玩樂中感受四季更迭，體會「不時不食、順時而食」的時令滋味，將這份千年生活智慧化為溫暖而健康的日常美學！ 創作團隊 創意總監：胡恩威 視藝創意：黎達榮 節氣飲食：林子龍 正念指導：梁冠麗 聲音設計：陳浩峰 監製：簡溢雅 技術總監：周俊彥",
-        "en": "\"Handcrafting the Seasons\"—Screening ╳ Calendar Handcrafting ╳ Mindfulness Spring, summer, autumn, winter—what should we eat for each season? This winter, nature is serving up a feast! How can our dining tables follow the flow of the seasons, and how can we truly savour every bite? Zuni Icosahedron's \"Sheung Wan Zuni Cultural Tourism Theatre Series\" presents a brand-new parent-child experience, \"Eat What Dung Dung\", at the Sheung Wan Civic Centre. Integrating immersive audio-visual light projec…"
-      },
-      "venue": {
-        "id": "lcsd-venue:87810041",
-        "name": {
-          "zh-HK": "上環文娛中心 (演講廳)",
-          "en": "Sheung Wan Civic Centre (Lecture Hall)"
-        },
-        "latitude": 22.28602,
-        "longitude": 114.14967
-      },
-      "sessions": [
-        {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
-          "start": "2026-12-27T11:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-27T14:15:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        }
-      ],
-      "onSale": {
-        "date": "2026-10-30",
-        "start": null,
-        "precision": "date",
-        "raw": "2026-10-30 00:00:00.000"
-      },
-      "price": {
-        "currency": "HKD",
-        "min": 220.0,
-        "max": 220.0,
-        "isFree": false,
-        "label": {
-          "zh-HK": "$220",
-          "en": "$220"
-        }
-      },
-      "ticketUrl": null,
-      "detailUrl": "https://zuniseason.org.hk/en/programme/eat-what-dung-dung-2026-en/",
-      "aboutHtml": null,
-      "sourceUpdatedAt": "2026-12-23 21:18:27.000",
-      "vendor": "unknown",
-      "status": "announced",
-      "statusNote": null,
-      "categories": [
-        "multiarts"
-      ],
-      "categoryCode": "inc4sc7",
-      "age": {
-        "zh-HK": "本節目適合 5 至 8 歲小朋友與家長同行(亦歡迎 8 歲以上兒童參加)",
-        "en": "This program is designed for children aged 5 to 8 accompanied by an adult. Participation by children over the age of 8 is also permitted."
-      },
-      "imageUrl": null,
-      "phone": "2566 9696",
-      "source": {
-        "id": "lcsd",
-        "recordId": "189609",
-        "homepage": "https://www.lcsd.gov.hk/",
-        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
-      },
-      "sources": [
-        "lcsd"
-      ],
-      "crossChecked": false
-    },
-    {
       "id": "lcsd:185459",
       "title": {
         "zh-HK": "社交舞",
@@ -4263,11 +4074,6 @@
         "longitude": 114.02289
       },
       "sessions": [
-        {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
         {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
@@ -4354,11 +4160,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -4444,11 +4245,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
-        {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
           "precision": "date"
@@ -4533,11 +4329,6 @@
         "longitude": 114.02289
       },
       "sessions": [
-        {
-          "start": "2026-12-24T00:00:00+08:00",
-          "end": null,
-          "precision": "date"
-        },
         {
           "start": "2026-12-25T00:00:00+08:00",
           "end": null,
@@ -4629,11 +4420,6 @@
       },
       "sessions": [
         {
-          "start": "2026-12-24T09:00:00+08:00",
-          "end": "2026-12-24T22:00:00+08:00",
-          "precision": "datetime"
-        },
-        {
           "start": "2026-12-25T09:00:00+08:00",
           "end": "2026-12-25T22:00:00+08:00",
           "precision": "datetime"
@@ -4699,85 +4485,6 @@
       "crossChecked": false
     },
     {
-      "id": "lcsd:189485",
-      "title": {
-        "zh-HK": "亞洲精英舞蹈大賽",
-        "en": "Asian Elite Dance Competition (AEDC)"
-      },
-      "presenter": {
-        "zh-HK": "香港青少年舞蹈大賽",
-        "en": "Presented by Hong Kong Youth Dance Cultural Association"
-      },
-      "summary": {
-        "zh-HK": "",
-        "en": ""
-      },
-      "venue": {
-        "id": "lcsd-venue:87310051",
-        "name": {
-          "zh-HK": "元朗劇院 (演藝廳)",
-          "en": "Yuen Long Theatre (Auditorium)"
-        },
-        "latitude": 22.44152,
-        "longitude": 114.02289
-      },
-      "sessions": [
-        {
-          "start": "2026-12-24T09:45:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-24T14:10:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-24T19:10:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        }
-      ],
-      "onSale": null,
-      "price": {
-        "currency": "HKD",
-        "min": 120.0,
-        "max": 120.0,
-        "isFree": false,
-        "label": {
-          "zh-HK": "$120",
-          "en": "$120"
-        }
-      },
-      "ticketUrl": null,
-      "detailUrl": null,
-      "aboutHtml": null,
-      "sourceUpdatedAt": "2026-12-23 21:18:27.000",
-      "vendor": "unknown",
-      "status": "announced",
-      "statusNote": null,
-      "categories": [
-        "dance"
-      ],
-      "categoryCode": "inc4sc3",
-      "age": {
-        "zh-HK": "",
-        "en": ""
-      },
-      "imageUrl": null,
-      "phone": "6146 0184",
-      "source": {
-        "id": "lcsd",
-        "recordId": "189485",
-        "homepage": "https://www.lcsd.gov.hk/",
-        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
-      },
-      "sources": [
-        "lcsd"
-      ],
-      "crossChecked": false
-    },
-    {
       "id": "lcsd:190414",
       "title": {
         "zh-HK": "2026香港國際象棋世界公開賽",
@@ -4801,11 +4508,6 @@
         "longitude": null
       },
       "sessions": [
-        {
-          "start": "2026-12-24T10:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
         {
           "start": "2026-12-25T10:00:00+08:00",
           "end": null,
@@ -4875,297 +4577,6 @@
       "crossChecked": false
     },
     {
-      "id": "lcsd:190688",
-      "title": {
-        "zh-HK": "百老匯之夜2026",
-        "en": "Broadway Express 2026"
-      },
-      "presenter": {
-        "zh-HK": "香港兒童音樂劇團",
-        "en": "Presented by Hong Kong Children's Musical Theatre"
-      },
-      "summary": {
-        "zh-HK": "",
-        "en": ""
-      },
-      "venue": {
-        "id": "lcsd-venue:87710033",
-        "name": {
-          "zh-HK": "西灣河文娛中心 (文娛廳)",
-          "en": "Sai Wan Ho Civic Centre (Cultural Activities Hall)"
-        },
-        "latitude": 22.2818,
-        "longitude": 114.222501
-      },
-      "sessions": [
-        {
-          "start": "2026-12-24T11:45:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-24T16:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-24T20:30:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-27T11:45:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-27T16:30:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-27T20:30:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        }
-      ],
-      "onSale": null,
-      "price": {
-        "currency": "HKD",
-        "min": 160.0,
-        "max": 160.0,
-        "isFree": false,
-        "label": {
-          "zh-HK": "$160",
-          "en": "$160"
-        }
-      },
-      "ticketUrl": null,
-      "detailUrl": "https://www.hkcmt.org",
-      "aboutHtml": null,
-      "sourceUpdatedAt": "2026-12-23 21:18:28.000",
-      "vendor": "unknown",
-      "status": "announced",
-      "statusNote": null,
-      "categories": [
-        "music"
-      ],
-      "categoryCode": "inc4sc1",
-      "age": {
-        "zh-HK": "",
-        "en": ""
-      },
-      "imageUrl": null,
-      "phone": "2566 6677",
-      "source": {
-        "id": "lcsd",
-        "recordId": "190688",
-        "homepage": "https://www.lcsd.gov.hk/",
-        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
-      },
-      "sources": [
-        "lcsd"
-      ],
-      "crossChecked": false
-    },
-    {
-      "id": "lcsd:189474",
-      "title": {
-        "zh-HK": "《名劇名曲與眾同樂》粵劇折子戲及粵曲演唱會",
-        "en": "Cantonese Opera Excerpts and Operatic Songs Concert"
-      },
-      "presenter": {
-        "zh-HK": "許蓓曲藝會",
-        "en": "Presented by Hui Pui Chinese Opera Association"
-      },
-      "summary": {
-        "zh-HK": "",
-        "en": ""
-      },
-      "venue": {
-        "id": "lcsd-venue:87616551",
-        "name": {
-          "zh-HK": "高山劇場 (新翼演藝廳)",
-          "en": "Ko Shan Theatre (New Wing Auditorium)"
-        },
-        "latitude": 22.31368,
-        "longitude": 114.18556
-      },
-      "sessions": [
-        {
-          "start": "2026-12-24T14:15:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        }
-      ],
-      "onSale": null,
-      "price": {
-        "currency": "HKD",
-        "min": 0,
-        "max": 0,
-        "isFree": true,
-        "label": {
-          "zh-HK": "免費節目",
-          "en": "Free Activities"
-        }
-      },
-      "ticketUrl": null,
-      "detailUrl": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=189474",
-      "aboutHtml": null,
-      "sourceUpdatedAt": "2026-12-23 21:18:27.000",
-      "vendor": "lcsd",
-      "status": "announced",
-      "statusNote": null,
-      "categories": [
-        "xiqu"
-      ],
-      "categoryCode": "inc4sc2",
-      "age": {
-        "zh-HK": "只限6歲或以上人士",
-        "en": "Only for age 6 or above"
-      },
-      "imageUrl": null,
-      "phone": "5161 1533",
-      "source": {
-        "id": "lcsd",
-        "recordId": "189474",
-        "homepage": "https://www.lcsd.gov.hk/",
-        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
-      },
-      "sources": [
-        "lcsd"
-      ],
-      "crossChecked": false
-    },
-    {
-      "id": "lcsd:189378",
-      "title": {
-        "zh-HK": "恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅",
-        "en": "Henderson Land Proudly Presents \"The Nutcracker\": A Hong Kong Adventure"
-      },
-      "presenter": {
-        "zh-HK": "香港芭蕾舞團",
-        "en": "Presented by Hong Kong Ballet"
-      },
-      "summary": {
-        "zh-HK": "專屬香港的聖誕歷險之旅！ 今個佳節，柴可夫斯基的熟悉音樂再度響起，女孩跌入奇幻世界，與觀眾一同展開驚喜滿分的夢幻之旅！為了打敗邪惡老鼠王，主角嘉麗與化身王子的胡桃夾子展開連串驚奇歷險，沿途穿梭於二十世紀初的香港地標，甚至坐上天星小輪，從寒冬一路駛至初春！ 港芭年度合家歡聖誕盛事恒基兆業地產榮譽呈獻《胡桃夾子：香港聖誕之旅》連續第六年上演，為大小朋友帶來專屬香港的聖誕歷險之旅。跟着嘉麗從豪華大宅的平安夜派對，一躍至二十世紀初的香港，拜訪奔騰快馬、跳舞點心、艷麗孔雀等一系列繽紛角色，歡慶香港歷史及文化。本土文化與冒險奇想共冶一爐，劇情驚心動魄，舞服及佈景精美絕倫，每場演出都令觀眾感受到冬日的快樂，看得盡興而歸！ 製作於2024年先後獲頒聯合國教科文組織「卓越之星」獎及第十二屆「香港精神獎」文化貢獻獎。 「香港人聖誕必看的芭蕾舞劇！」—《星島頭條》 「一部寫給香港的情書。」—《文匯報》 編舞：衛承天 音樂：柴可夫斯基 佈景及服裝設計：嘉布里埃拉．季列索娃 執行佈景及服裝設計：區宇剛 執行服裝設計：莊惠玲 燈光設計：陳焯華 劇場構作：甄拔濤 皮影戲影像設計：盧榮 現場音樂：香港小交響樂團 指…",
-        "en": "Where holiday dreams come true! This holiday season, as the lights dim, snowflakes swirl, sugarplums prance and Tchaikovsky’s sumptuous score soars, a young girl enters a whole new world that is as unique as it is magical. In order to defeat the sinister Rat King, Clara and the Nutcracker Prince embark on a fantastical Hong Kong adventure filled with local landmarks and traditions and even board a Star Ferry that takes them from winter into spring! This revered Christmas tradition is a timeless…"
-      },
-      "venue": {
-        "id": "lcsd-venue:50110015",
-        "name": {
-          "zh-HK": "香港文化中心 (大劇院)",
-          "en": "Hong Kong Cultural Centre (Grand Theatre)"
-        },
-        "latitude": 22.29386,
-        "longitude": 114.17053
-      },
-      "sessions": [
-        {
-          "start": "2026-12-24T14:30:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-24T19:30:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-25T14:30:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-25T19:30:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-26T14:30:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-26T19:30:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-27T14:30:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        }
-      ],
-      "onSale": {
-        "date": "2026-10-15",
-        "start": null,
-        "precision": "date",
-        "raw": "2026-10-15 00:00:00.000"
-      },
-      "price": {
-        "currency": "HKD",
-        "min": 180.0,
-        "max": 1280.0,
-        "isFree": false,
-        "label": {
-          "zh-HK": "$1,280, $1,080 (Limited VIP tickets 限量貴賓票), $920, $820, $760, $660, $560, $480, $400, $320, $260, $180",
-          "en": "$1,280, $1,080 (Limited VIP tickets 限量貴賓票), $920, $820, $760, $660, $560, $480, $400, $320, $260, $180"
-        }
-      },
-      "ticketUrl": "https://www.urbtix.hk/event-detail/15636",
-      "detailUrl": "https://www.hkballet.com/zh/see-hkb/production/the-nutcracker2026",
-      "aboutHtml": null,
-      "sourceUpdatedAt": "2026-12-23 21:18:26.000",
-      "vendor": "urbtix",
-      "status": "on_sale",
-      "statusNote": {
-        "zh-HK": "由節目資料推斷門票已經發售，不代表仍有餘票。",
-        "en": "Inferred from the listing. This is not a live check of remaining seats."
-      },
-      "categories": [
-        "dance"
-      ],
-      "categoryCode": "inc4sc3",
-      "age": {
-        "zh-HK": "年齡限制： 3 歲或以上",
-        "en": "Age Limit: Ages 3 and above"
-      },
-      "imageUrl": "https://mycos-main-pro-1304240968.cos.ap-hongkong.myqcloud.com/hk-show-admin/5dcb4a8148f06de738850919500809fe.jpg",
-      "phone": "",
-      "source": {
-        "id": "lcsd",
-        "recordId": "189378",
-        "homepage": "https://www.lcsd.gov.hk/",
-        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
-      },
-      "sources": [
-        "lcsd"
-      ],
-      "crossChecked": false,
-      "code": "HU26NUT",
-      "saleArrangements": [
-        {
-          "name": {
-            "zh-HK": "公開發售",
-            "en": "Public sale"
-          },
-          "status": "on_sale",
-          "statusLabel": {
-            "zh-HK": "公開發售",
-            "en": "On sale"
-          },
-          "note": {
-            "zh-HK": "開售日期：2026年10月15日 10:00",
-            "en": ""
-          },
-          "source": "urbtix",
-          "url": "",
-          "start": "2026-10-15T10:00:00+08:00"
-        }
-      ]
-    },
-    {
       "id": "lcsd:188636",
       "title": {
         "zh-HK": "屯門大會堂場地伙伴計劃：《Cinderella聖誕奇緣》音樂劇",
@@ -5189,11 +4600,6 @@
         "longitude": 113.976771
       },
       "sessions": [
-        {
-          "start": "2026-12-24T15:30:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
         {
           "start": "2026-12-25T11:45:00+08:00",
           "end": null,
@@ -5266,588 +4672,6 @@
         "lcsd"
       ],
       "crossChecked": false
-    },
-    {
-      "id": "lcsd:189552",
-      "title": {
-        "zh-HK": "百老匯原版音樂劇《長靴皇后》",
-        "en": "\"Kinky Boots\""
-      },
-      "presenter": {
-        "zh-HK": "北京中演環球藝術製作有限責任公司",
-        "en": "Presented by CPAA Productions Ltd."
-      },
-      "summary": {
-        "zh-HK": "",
-        "en": ""
-      },
-      "venue": {
-        "id": "lcsd-venue:826817417",
-        "name": {
-          "zh-HK": "東九文化中心 (劇院)",
-          "en": "East Kowloon Cultural Centre (The Hall)"
-        },
-        "latitude": 22.32427,
-        "longitude": 114.21494
-      },
-      "sessions": [
-        {
-          "start": "2026-12-24T19:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-25T19:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-26T14:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-26T19:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-27T14:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-27T19:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-29T19:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-30T19:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-31T19:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2027-01-01T14:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2027-01-01T19:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2027-01-02T14:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2027-01-02T19:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2027-01-03T14:00:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        }
-      ],
-      "onSale": {
-        "date": "2026-11-10",
-        "start": null,
-        "precision": "date",
-        "raw": "2026-11-10 00:00:00.000"
-      },
-      "price": {
-        "currency": "HKD",
-        "min": 118.0,
-        "max": 980.0,
-        "isFree": false,
-        "label": {
-          "zh-HK": "$1180, $980, $780, $580",
-          "en": "$1180, $980, $780, $580"
-        }
-      },
-      "ticketUrl": "https://www.urbtix.hk/event-detail/15901",
-      "detailUrl": "https://www.urbtix.hk/event-detail/15901/",
-      "aboutHtml": null,
-      "sourceUpdatedAt": "2026-12-23 21:18:27.000",
-      "vendor": "urbtix",
-      "status": "on_sale",
-      "statusNote": {
-        "zh-HK": "由節目資料推斷門票已經發售，不代表仍有餘票。",
-        "en": "Inferred from the listing. This is not a live check of remaining seats."
-      },
-      "categories": [
-        "theatre"
-      ],
-      "categoryCode": "inc4sc6",
-      "age": {
-        "zh-HK": "",
-        "en": ""
-      },
-      "imageUrl": "https://mycos-main-pro-1304240968.cos.ap-hongkong.myqcloud.com/hk-show-admin/f2b85de41f33bde761644b20f5ab55a3.jpg",
-      "phone": "theatrerocks0327@163.com",
-      "source": {
-        "id": "lcsd",
-        "recordId": "189552",
-        "homepage": "https://www.lcsd.gov.hk/",
-        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
-      },
-      "ticketChannels": [
-        {
-          "id": "urbtix",
-          "name": {
-            "zh-HK": "城市電腦售票網 URBTIX",
-            "en": "URBTIX"
-          },
-          "url": "https://www.urbtix.hk/event-detail/15901/",
-          "note": {
-            "zh-HK": "",
-            "en": ""
-          }
-        }
-      ],
-      "sources": [
-        "lcsd"
-      ],
-      "crossChecked": false,
-      "code": "HU26KBOOTS",
-      "saleArrangements": [
-        {
-          "name": {
-            "zh-HK": "公開發售",
-            "en": "Public sale"
-          },
-          "status": "on_sale",
-          "statusLabel": {
-            "zh-HK": "公開發售",
-            "en": "On sale"
-          },
-          "note": {
-            "zh-HK": "開售日期：2026年11月10日 10:00",
-            "en": ""
-          },
-          "source": "urbtix",
-          "url": "",
-          "start": "2026-11-10T10:00:00+08:00"
-        }
-      ]
-    },
-    {
-      "id": "lcsd:189583",
-      "title": {
-        "zh-HK": "《紂王與妲己》",
-        "en": "Kingdom of Storms"
-      },
-      "presenter": {
-        "zh-HK": "金玉堂劇團",
-        "en": "Presented by Kam Yuk Tong Cantonese Opera Troupe"
-      },
-      "summary": {
-        "zh-HK": "",
-        "en": ""
-      },
-      "venue": {
-        "id": "lcsd-venue:36310035",
-        "name": {
-          "zh-HK": "沙田大會堂 (演奏廳)",
-          "en": "Sha Tin Town Hall (Auditorium)"
-        },
-        "latitude": 22.38136,
-        "longitude": 114.1899
-      },
-      "sessions": [
-        {
-          "start": "2026-12-24T19:15:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        }
-      ],
-      "onSale": null,
-      "price": {
-        "currency": "HKD",
-        "min": 160.0,
-        "max": 400.0,
-        "isFree": false,
-        "label": {
-          "zh-HK": "$400, $340, $280, $220, $160",
-          "en": "$400, $340, $280, $220, $160"
-        }
-      },
-      "ticketUrl": null,
-      "detailUrl": null,
-      "aboutHtml": null,
-      "sourceUpdatedAt": "2026-12-23 21:18:27.000",
-      "vendor": "unknown",
-      "status": "announced",
-      "statusNote": null,
-      "categories": [
-        "xiqu"
-      ],
-      "categoryCode": "inc4sc2",
-      "age": {
-        "zh-HK": "只限6歲或以上人士",
-        "en": "Only for age 6 or above"
-      },
-      "imageUrl": null,
-      "phone": "9773 7324",
-      "source": {
-        "id": "lcsd",
-        "recordId": "189583",
-        "homepage": "https://www.lcsd.gov.hk/",
-        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
-      },
-      "sources": [
-        "lcsd"
-      ],
-      "crossChecked": false
-    },
-    {
-      "id": "lcsd:189640",
-      "title": {
-        "zh-HK": "週年芭蕾舞匯演-足尖叩冬夜",
-        "en": "MYRA Annual Show 2026-Clink in December"
-      },
-      "presenter": {
-        "zh-HK": "MYRA Dance Studio Limited",
-        "en": "Presented by MYRA Dance Studio Limited"
-      },
-      "summary": {
-        "zh-HK": "",
-        "en": ""
-      },
-      "venue": {
-        "id": "lcsd-venue:87810042",
-        "name": {
-          "zh-HK": "上環文娛中心 (劇院)",
-          "en": "Sheung Wan Civic Centre (Theatre)"
-        },
-        "latitude": 22.28602,
-        "longitude": 114.14967
-      },
-      "sessions": [
-        {
-          "start": "2026-12-24T19:30:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        }
-      ],
-      "onSale": null,
-      "price": {
-        "currency": "HKD",
-        "min": 220.0,
-        "max": 220.0,
-        "isFree": false,
-        "label": {
-          "zh-HK": "$220",
-          "en": "$220"
-        }
-      },
-      "ticketUrl": "https://www.urbtix.hk/event-detail/15942",
-      "detailUrl": "https://www.instagram.com/myra_dancestudio/?hl=en",
-      "aboutHtml": null,
-      "sourceUpdatedAt": "2026-12-23 21:18:27.000",
-      "vendor": "unknown",
-      "status": "announced",
-      "statusNote": null,
-      "categories": [
-        "dance"
-      ],
-      "categoryCode": "inc4sc3",
-      "age": {
-        "zh-HK": "不設年齡限制",
-        "en": "No Age Limit"
-      },
-      "imageUrl": "https://mycos-main-pro-1304240968.cos.ap-hongkong.myqcloud.com/hk-show-admin/ffaa16767d638d84c8c52d6ecbe7734a.jpg",
-      "phone": "9417 9071",
-      "source": {
-        "id": "lcsd",
-        "recordId": "189640",
-        "homepage": "https://www.lcsd.gov.hk/",
-        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
-      },
-      "sources": [
-        "lcsd"
-      ],
-      "crossChecked": false,
-      "code": "HU26MYRA",
-      "saleArrangements": [
-        {
-          "name": {
-            "zh-HK": "公開發售",
-            "en": "Public sale"
-          },
-          "status": "on_sale",
-          "statusLabel": {
-            "zh-HK": "公開發售",
-            "en": "On sale"
-          },
-          "note": {
-            "zh-HK": "開售日期：2026年11月11日 10:00",
-            "en": ""
-          },
-          "source": "urbtix",
-          "url": "",
-          "start": "2026-11-11T10:00:00+08:00"
-        }
-      ]
-    },
-    {
-      "id": "lcsd:188468",
-      "title": {
-        "zh-HK": "宏利保險隆重呈獻 About Life 劉德華巡迴演唱會－香港站",
-        "en": "Manulife Proudly Presents About Life Andy Lau The Tour - Hong Kong"
-      },
-      "presenter": {
-        "zh-HK": "映藝文化娛樂有限公司",
-        "en": "Presented by Focus Entertainment Limited"
-      },
-      "summary": {
-        "zh-HK": "",
-        "en": ""
-      },
-      "venue": {
-        "id": "lcsd-venue:1117413",
-        "name": {
-          "zh-HK": "香港體育館 (表演場)",
-          "en": "Hong Kong Coliseum (Arena)"
-        },
-        "latitude": null,
-        "longitude": null
-      },
-      "sessions": [
-        {
-          "start": "2026-12-24T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2026-12-25T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime",
-          "status": "sold_out"
-        },
-        {
-          "start": "2026-12-26T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime",
-          "status": "sold_out"
-        },
-        {
-          "start": "2026-12-28T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime",
-          "status": "sold_out"
-        },
-        {
-          "start": "2026-12-29T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime",
-          "status": "sold_out"
-        },
-        {
-          "start": "2026-12-30T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime",
-          "status": "sold_out"
-        },
-        {
-          "start": "2026-12-31T21:30:00+08:00",
-          "end": null,
-          "precision": "datetime",
-          "status": "sold_out"
-        },
-        {
-          "start": "2027-01-02T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime",
-          "status": "sold_out"
-        },
-        {
-          "start": "2027-01-03T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime",
-          "status": "sold_out"
-        },
-        {
-          "start": "2027-01-04T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime",
-          "status": "sold_out"
-        },
-        {
-          "start": "2027-01-05T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime",
-          "status": "sold_out"
-        },
-        {
-          "start": "2027-01-07T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2027-01-08T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2027-01-09T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        },
-        {
-          "start": "2027-01-10T20:15:00+08:00",
-          "end": null,
-          "precision": "datetime"
-        }
-      ],
-      "price": {
-        "currency": "HKD",
-        "min": 138.0,
-        "max": 980.0,
-        "isFree": false,
-        "label": {
-          "zh-HK": "$1380, $980, $680",
-          "en": "$1380, $980, $680"
-        }
-      },
-      "ticketUrl": "https://www.urbtix.hk/event-detail/15666",
-      "detailUrl": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Ballot_Announcement_HU26ANDY_tc.pdf",
-      "aboutHtml": null,
-      "sourceUpdatedAt": "2026-12-23 21:18:25.000",
-      "vendor": "urbtix",
-      "status": "scheduled",
-      "categories": [
-        "pop"
-      ],
-      "categoryCode": "inc4sc9",
-      "age": {
-        "zh-HK": "不設年齡限制",
-        "en": "No age limit"
-      },
-      "imageUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin/images/official-lcsd-188468.jpg",
-      "phone": "3622 1826",
-      "source": {
-        "id": "lcsd",
-        "recordId": "188468",
-        "homepage": "https://www.lcsd.gov.hk/",
-        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
-      },
-      "ticketChannels": [
-        {
-          "id": "urbtix",
-          "name": {
-            "zh-HK": "城市電腦售票網 URBTIX",
-            "en": "URBTIX"
-          },
-          "url": "https://www.urbtix.hk/event-detail/15666/",
-          "note": {
-            "zh-HK": "",
-            "en": ""
-          }
-        }
-      ],
-      "sources": [
-        "lcsd"
-      ],
-      "crossChecked": false,
-      "saleArrangements": [
-        {
-          "name": {
-            "zh-HK": "網上登記抽籤",
-            "en": "Online ballot registration"
-          },
-          "status": "registration_ended",
-          "statusLabel": {
-            "zh-HK": "已截止",
-            "en": "Closed"
-          },
-          "note": {
-            "zh-HK": "網上登記抽籤將於2026年9月28日（星期一）上午10時開始至2026年9月30日（星期三）晚上8時截止",
-            "en": ""
-          },
-          "source": "lcsd",
-          "url": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Ballot_Announcement_HU26ANDY_tc.pdf",
-          "start": "2026-09-28T10:00:00+08:00",
-          "end": "2026-09-30T20:00:00+08:00",
-          "id": "lcsd-lcsd:188468-1"
-        },
-        {
-          "name": {
-            "zh-HK": "第一批中籤人士購票時段",
-            "en": "First winning-group purchase window"
-          },
-          "status": "ended",
-          "statusLabel": {
-            "zh-HK": "已結束",
-            "en": "Ended"
-          },
-          "note": {
-            "zh-HK": "第一批中籤人士：2026年10月13日（星期二）上午10時至下午8時",
-            "en": ""
-          },
-          "source": "lcsd",
-          "url": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Ballot_Announcement_HU26ANDY_tc.pdf",
-          "start": "2026-10-13T10:00:00+08:00",
-          "end": "2026-10-13T20:00:00+08:00",
-          "id": "lcsd-lcsd:188468-2"
-        },
-        {
-          "name": {
-            "zh-HK": "第二批中籤人士購票時段",
-            "en": "Second winning-group purchase window"
-          },
-          "status": "ended",
-          "statusLabel": {
-            "zh-HK": "已結束",
-            "en": "Ended"
-          },
-          "note": {
-            "zh-HK": "第二批中籤人士：2026年10月16日（星期五）上午10時至下午8時",
-            "en": ""
-          },
-          "source": "lcsd",
-          "url": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Ballot_Announcement_HU26ANDY_tc.pdf",
-          "start": "2026-10-16T10:00:00+08:00",
-          "end": "2026-10-16T20:00:00+08:00",
-          "id": "lcsd-lcsd:188468-3"
-        },
-        {
-          "name": {
-            "zh-HK": "發售尚餘的輪椅座位門票",
-            "en": "Remaining wheelchair-seat sale"
-          },
-          "status": "ended",
-          "statusLabel": {
-            "zh-HK": "已結束",
-            "en": "Ended"
-          },
-          "note": {
-            "zh-HK": "於2026年11月23日至25日（ 星期一至三 ）公開發售",
-            "en": ""
-          },
-          "source": "lcsd",
-          "url": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Ballot_Announcement_HU26ANDY01_tc.pdf",
-          "start": "2026-11-23T10:00:00+08:00",
-          "end": "2026-11-25T20:00:00+08:00",
-          "id": "lcsd-lcsd:188468-4"
-        }
-      ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
-      "saleArrangementSource": "https://www.urbtix.hk/api/internet/performance/basic/list",
-      "code": "HU26ANDY"
     },
     {
       "id": "lcsd:189591",
@@ -5993,6 +4817,124 @@
       "crossChecked": false
     },
     {
+      "id": "lcsd:189378",
+      "title": {
+        "zh-HK": "恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅",
+        "en": "Henderson Land Proudly Presents \"The Nutcracker\": A Hong Kong Adventure"
+      },
+      "presenter": {
+        "zh-HK": "香港芭蕾舞團",
+        "en": "Presented by Hong Kong Ballet"
+      },
+      "summary": {
+        "zh-HK": "專屬香港的聖誕歷險之旅！ 今個佳節，柴可夫斯基的熟悉音樂再度響起，女孩跌入奇幻世界，與觀眾一同展開驚喜滿分的夢幻之旅！為了打敗邪惡老鼠王，主角嘉麗與化身王子的胡桃夾子展開連串驚奇歷險，沿途穿梭於二十世紀初的香港地標，甚至坐上天星小輪，從寒冬一路駛至初春！ 港芭年度合家歡聖誕盛事恒基兆業地產榮譽呈獻《胡桃夾子：香港聖誕之旅》連續第六年上演，為大小朋友帶來專屬香港的聖誕歷險之旅。跟着嘉麗從豪華大宅的平安夜派對，一躍至二十世紀初的香港，拜訪奔騰快馬、跳舞點心、艷麗孔雀等一系列繽紛角色，歡慶香港歷史及文化。本土文化與冒險奇想共冶一爐，劇情驚心動魄，舞服及佈景精美絕倫，每場演出都令觀眾感受到冬日的快樂，看得盡興而歸！ 製作於2024年先後獲頒聯合國教科文組織「卓越之星」獎及第十二屆「香港精神獎」文化貢獻獎。 「香港人聖誕必看的芭蕾舞劇！」—《星島頭條》 「一部寫給香港的情書。」—《文匯報》 編舞：衛承天 音樂：柴可夫斯基 佈景及服裝設計：嘉布里埃拉．季列索娃 執行佈景及服裝設計：區宇剛 執行服裝設計：莊惠玲 燈光設計：陳焯華 劇場構作：甄拔濤 皮影戲影像設計：盧榮 現場音樂：香港小交響樂團 指…",
+        "en": "Where holiday dreams come true! This holiday season, as the lights dim, snowflakes swirl, sugarplums prance and Tchaikovsky’s sumptuous score soars, a young girl enters a whole new world that is as unique as it is magical. In order to defeat the sinister Rat King, Clara and the Nutcracker Prince embark on a fantastical Hong Kong adventure filled with local landmarks and traditions and even board a Star Ferry that takes them from winter into spring! This revered Christmas tradition is a timeless…"
+      },
+      "venue": {
+        "id": "lcsd-venue:50110015",
+        "name": {
+          "zh-HK": "香港文化中心 (大劇院)",
+          "en": "Hong Kong Cultural Centre (Grand Theatre)"
+        },
+        "latitude": 22.29386,
+        "longitude": 114.17053
+      },
+      "sessions": [
+        {
+          "start": "2026-12-25T14:30:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-25T19:30:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-26T14:30:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-26T19:30:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-27T14:30:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        }
+      ],
+      "onSale": {
+        "date": "2026-10-15",
+        "start": null,
+        "precision": "date",
+        "raw": "2026-10-15 00:00:00.000"
+      },
+      "price": {
+        "currency": "HKD",
+        "min": 180.0,
+        "max": 1280.0,
+        "isFree": false,
+        "label": {
+          "zh-HK": "$1,280, $1,080 (Limited VIP tickets 限量貴賓票), $920, $820, $760, $660, $560, $480, $400, $320, $260, $180",
+          "en": "$1,280, $1,080 (Limited VIP tickets 限量貴賓票), $920, $820, $760, $660, $560, $480, $400, $320, $260, $180"
+        }
+      },
+      "ticketUrl": "https://www.urbtix.hk/event-detail/15636",
+      "detailUrl": "https://www.hkballet.com/zh/see-hkb/production/the-nutcracker2026",
+      "aboutHtml": null,
+      "sourceUpdatedAt": "2026-12-23 21:18:26.000",
+      "vendor": "urbtix",
+      "status": "on_sale",
+      "statusNote": {
+        "zh-HK": "由節目資料推斷門票已經發售，不代表仍有餘票。",
+        "en": "Inferred from the listing. This is not a live check of remaining seats."
+      },
+      "categories": [
+        "dance"
+      ],
+      "categoryCode": "inc4sc3",
+      "age": {
+        "zh-HK": "年齡限制： 3 歲或以上",
+        "en": "Age Limit: Ages 3 and above"
+      },
+      "imageUrl": "https://mycos-main-pro-1304240968.cos.ap-hongkong.myqcloud.com/hk-show-admin/5dcb4a8148f06de738850919500809fe.jpg",
+      "phone": "",
+      "source": {
+        "id": "lcsd",
+        "recordId": "189378",
+        "homepage": "https://www.lcsd.gov.hk/",
+        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
+      },
+      "sources": [
+        "lcsd"
+      ],
+      "crossChecked": false,
+      "code": "HU26NUT",
+      "saleArrangements": [
+        {
+          "name": {
+            "zh-HK": "公開發售",
+            "en": "Public sale"
+          },
+          "status": "on_sale",
+          "statusLabel": {
+            "zh-HK": "公開發售",
+            "en": "On sale"
+          },
+          "note": {
+            "zh-HK": "開售日期：2026年10月15日 10:00",
+            "en": ""
+          },
+          "source": "urbtix",
+          "url": "",
+          "start": "2026-10-15T10:00:00+08:00"
+        }
+      ]
+    },
+    {
       "id": "lcsd:188475",
       "title": {
         "zh-HK": "屯門大會堂場地伙伴計劃：《好姐賣粉果》",
@@ -6082,6 +5024,157 @@
             "en": "URBTIX"
           },
           "url": "https://www.urbtix.hk/event-detail/15694/",
+          "note": {
+            "zh-HK": "",
+            "en": ""
+          }
+        }
+      ],
+      "sources": [
+        "lcsd"
+      ],
+      "crossChecked": false
+    },
+    {
+      "id": "lcsd:189552",
+      "title": {
+        "zh-HK": "百老匯原版音樂劇《長靴皇后》",
+        "en": "\"Kinky Boots\""
+      },
+      "presenter": {
+        "zh-HK": "北京中演環球藝術製作有限責任公司",
+        "en": "Presented by CPAA Productions Ltd."
+      },
+      "summary": {
+        "zh-HK": "",
+        "en": ""
+      },
+      "venue": {
+        "id": "lcsd-venue:826817417",
+        "name": {
+          "zh-HK": "東九文化中心 (劇院)",
+          "en": "East Kowloon Cultural Centre (The Hall)"
+        },
+        "latitude": 22.32427,
+        "longitude": 114.21494
+      },
+      "sessions": [
+        {
+          "start": "2026-12-25T19:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-26T14:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-26T19:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-27T14:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-27T19:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-29T19:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-30T19:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-31T19:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2027-01-01T14:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2027-01-01T19:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2027-01-02T14:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2027-01-02T19:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2027-01-03T14:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        }
+      ],
+      "onSale": {
+        "date": "2026-11-10",
+        "start": null,
+        "precision": "date",
+        "raw": "2026-11-10 00:00:00.000"
+      },
+      "price": {
+        "currency": "HKD",
+        "min": 118.0,
+        "max": 980.0,
+        "isFree": false,
+        "label": {
+          "zh-HK": "$1180, $980, $780, $580",
+          "en": "$1180, $980, $780, $580"
+        }
+      },
+      "ticketUrl": "https://www.urbtix.hk/event-detail/15901/",
+      "detailUrl": "https://www.urbtix.hk/event-detail/15901/",
+      "aboutHtml": null,
+      "sourceUpdatedAt": "2026-12-23 21:18:27.000",
+      "vendor": "urbtix",
+      "status": "on_sale",
+      "statusNote": {
+        "zh-HK": "由節目資料推斷門票已經發售，不代表仍有餘票。",
+        "en": "Inferred from the listing. This is not a live check of remaining seats."
+      },
+      "categories": [
+        "theatre"
+      ],
+      "categoryCode": "inc4sc6",
+      "age": {
+        "zh-HK": "",
+        "en": ""
+      },
+      "imageUrl": null,
+      "phone": "theatrerocks0327@163.com",
+      "source": {
+        "id": "lcsd",
+        "recordId": "189552",
+        "homepage": "https://www.lcsd.gov.hk/",
+        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
+      },
+      "ticketChannels": [
+        {
+          "id": "urbtix",
+          "name": {
+            "zh-HK": "城市電腦售票網 URBTIX",
+            "en": "URBTIX"
+          },
+          "url": "https://www.urbtix.hk/event-detail/15901/",
           "note": {
             "zh-HK": "",
             "en": ""
@@ -6397,6 +5490,247 @@
           "start": "2026-12-01T10:00:00+08:00"
         }
       ]
+    },
+    {
+      "id": "lcsd:188468",
+      "title": {
+        "zh-HK": "宏利保險隆重呈獻 About Life 劉德華巡迴演唱會－香港站",
+        "en": "Manulife Proudly Presents About Life Andy Lau The Tour - Hong Kong"
+      },
+      "presenter": {
+        "zh-HK": "映藝文化娛樂有限公司",
+        "en": "Presented by Focus Entertainment Limited"
+      },
+      "summary": {
+        "zh-HK": "",
+        "en": ""
+      },
+      "venue": {
+        "id": "lcsd-venue:1117413",
+        "name": {
+          "zh-HK": "香港體育館 (表演場)",
+          "en": "Hong Kong Coliseum (Arena)"
+        },
+        "latitude": null,
+        "longitude": null
+      },
+      "sessions": [
+        {
+          "start": "2026-12-25T20:15:00+08:00",
+          "end": null,
+          "precision": "datetime",
+          "status": "sold_out"
+        },
+        {
+          "start": "2026-12-26T20:15:00+08:00",
+          "end": null,
+          "precision": "datetime",
+          "status": "sold_out"
+        },
+        {
+          "start": "2026-12-28T20:15:00+08:00",
+          "end": null,
+          "precision": "datetime",
+          "status": "sold_out"
+        },
+        {
+          "start": "2026-12-29T20:15:00+08:00",
+          "end": null,
+          "precision": "datetime",
+          "status": "sold_out"
+        },
+        {
+          "start": "2026-12-30T20:15:00+08:00",
+          "end": null,
+          "precision": "datetime",
+          "status": "sold_out"
+        },
+        {
+          "start": "2026-12-31T21:30:00+08:00",
+          "end": null,
+          "precision": "datetime",
+          "status": "sold_out"
+        },
+        {
+          "start": "2027-01-02T20:15:00+08:00",
+          "end": null,
+          "precision": "datetime",
+          "status": "sold_out"
+        },
+        {
+          "start": "2027-01-03T20:15:00+08:00",
+          "end": null,
+          "precision": "datetime",
+          "status": "sold_out"
+        },
+        {
+          "start": "2027-01-04T20:15:00+08:00",
+          "end": null,
+          "precision": "datetime",
+          "status": "sold_out"
+        },
+        {
+          "start": "2027-01-05T20:15:00+08:00",
+          "end": null,
+          "precision": "datetime",
+          "status": "sold_out"
+        },
+        {
+          "start": "2027-01-07T20:15:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2027-01-08T20:15:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2027-01-09T20:15:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2027-01-10T20:15:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        }
+      ],
+      "price": {
+        "currency": "HKD",
+        "min": 138.0,
+        "max": 980.0,
+        "isFree": false,
+        "label": {
+          "zh-HK": "$1380, $980, $680",
+          "en": "$1380, $980, $680"
+        }
+      },
+      "ticketUrl": "https://www.urbtix.hk/event-detail/15666",
+      "detailUrl": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Ballot_Announcement_HU26ANDY_tc.pdf",
+      "aboutHtml": null,
+      "sourceUpdatedAt": "2026-12-23 21:18:25.000",
+      "vendor": "urbtix",
+      "status": "scheduled",
+      "categories": [
+        "pop"
+      ],
+      "categoryCode": "inc4sc9",
+      "age": {
+        "zh-HK": "不設年齡限制",
+        "en": "No age limit"
+      },
+      "imageUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/hoiyin/images/official-lcsd-188468.jpg",
+      "phone": "3622 1826",
+      "source": {
+        "id": "lcsd",
+        "recordId": "188468",
+        "homepage": "https://www.lcsd.gov.hk/",
+        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
+      },
+      "ticketChannels": [
+        {
+          "id": "urbtix",
+          "name": {
+            "zh-HK": "城市電腦售票網 URBTIX",
+            "en": "URBTIX"
+          },
+          "url": "https://www.urbtix.hk/event-detail/15666/",
+          "note": {
+            "zh-HK": "",
+            "en": ""
+          }
+        }
+      ],
+      "sources": [
+        "lcsd"
+      ],
+      "crossChecked": false,
+      "saleArrangements": [
+        {
+          "name": {
+            "zh-HK": "網上登記抽籤",
+            "en": "Online ballot registration"
+          },
+          "status": "registration_ended",
+          "statusLabel": {
+            "zh-HK": "已截止",
+            "en": "Closed"
+          },
+          "note": {
+            "zh-HK": "網上登記抽籤將於2026年9月28日（星期一）上午10時開始至2026年9月30日（星期三）晚上8時截止",
+            "en": ""
+          },
+          "source": "lcsd",
+          "url": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Ballot_Announcement_HU26ANDY_tc.pdf",
+          "start": "2026-09-28T10:00:00+08:00",
+          "end": "2026-09-30T20:00:00+08:00",
+          "id": "lcsd-lcsd:188468-1"
+        },
+        {
+          "name": {
+            "zh-HK": "第一批中籤人士購票時段",
+            "en": "First winning-group purchase window"
+          },
+          "status": "ended",
+          "statusLabel": {
+            "zh-HK": "已結束",
+            "en": "Ended"
+          },
+          "note": {
+            "zh-HK": "第一批中籤人士：2026年10月13日（星期二）上午10時至下午8時",
+            "en": ""
+          },
+          "source": "lcsd",
+          "url": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Ballot_Announcement_HU26ANDY_tc.pdf",
+          "start": "2026-10-13T10:00:00+08:00",
+          "end": "2026-10-13T20:00:00+08:00",
+          "id": "lcsd-lcsd:188468-2"
+        },
+        {
+          "name": {
+            "zh-HK": "第二批中籤人士購票時段",
+            "en": "Second winning-group purchase window"
+          },
+          "status": "ended",
+          "statusLabel": {
+            "zh-HK": "已結束",
+            "en": "Ended"
+          },
+          "note": {
+            "zh-HK": "第二批中籤人士：2026年10月16日（星期五）上午10時至下午8時",
+            "en": ""
+          },
+          "source": "lcsd",
+          "url": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Ballot_Announcement_HU26ANDY_tc.pdf",
+          "start": "2026-10-16T10:00:00+08:00",
+          "end": "2026-10-16T20:00:00+08:00",
+          "id": "lcsd-lcsd:188468-3"
+        },
+        {
+          "name": {
+            "zh-HK": "發售尚餘的輪椅座位門票",
+            "en": "Remaining wheelchair-seat sale"
+          },
+          "status": "ended",
+          "statusLabel": {
+            "zh-HK": "已結束",
+            "en": "Ended"
+          },
+          "note": {
+            "zh-HK": "於2026年11月23日至25日（ 星期一至三 ）公開發售",
+            "en": ""
+          },
+          "source": "lcsd",
+          "url": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Ballot_Announcement_HU26ANDY01_tc.pdf",
+          "start": "2026-11-23T10:00:00+08:00",
+          "end": "2026-11-25T20:00:00+08:00",
+          "id": "lcsd-lcsd:188468-4"
+        }
+      ],
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
+      "saleArrangementSource": "https://www.urbtix.hk/api/internet/performance/basic/list",
+      "code": "HU26ANDY"
     },
     {
       "id": "macstadium:mvt4i881",
@@ -7471,6 +6805,164 @@
       "source": {
         "id": "lcsd",
         "recordId": "192251",
+        "homepage": "https://www.lcsd.gov.hk/",
+        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
+      },
+      "sources": [
+        "lcsd"
+      ],
+      "crossChecked": false
+    },
+    {
+      "id": "lcsd:189609",
+      "title": {
+        "zh-HK": "上環文娛中心場地伙伴計劃︰「上進文旅劇場系列」進念中華文化玩 + 學《食乜冬冬》節氣飲食工作坊",
+        "en": "Sheung Wan Civic Centre Venue Partnership Scheme: Sheung Wan Zuni Cultural Tourism Theatre - Eat What Dung Dung: Solar Terms Food Workshops"
+      },
+      "presenter": {
+        "zh-HK": "進念 · 二十面體",
+        "en": "Presented by Zuni Icosahedron"
+      },
+      "summary": {
+        "zh-HK": "〈手作好時節〉— 聲畫放映 ╳ 月曆手作 ╳ 正念呼吸 春夏秋冬，究竟「食乜冬冬」好？餐桌如何順應天時，又如何用心品嘗？ 進念・二十面體「上進文旅系列」於上環文娛中心呈獻全新親子體驗《食乜冬冬》，結合沉浸式影音光影、藝術手作、飲食智慧與正念體驗。活動不僅引導孩子學習欣賞和珍惜食物，懂得「怎麼吃」；更帶領大小朋友從玩樂中感受四季更迭，體會「不時不食、順時而食」的時令滋味，將這份千年生活智慧化為溫暖而健康的日常美學！ 創作團隊 創意總監：胡恩威 視藝創意：黎達榮 節氣飲食：林子龍 正念指導：梁冠麗 聲音設計：陳浩峰 監製：簡溢雅 技術總監：周俊彥",
+        "en": "\"Handcrafting the Seasons\"—Screening ╳ Calendar Handcrafting ╳ Mindfulness Spring, summer, autumn, winter—what should we eat for each season? This winter, nature is serving up a feast! How can our dining tables follow the flow of the seasons, and how can we truly savour every bite? Zuni Icosahedron's \"Sheung Wan Zuni Cultural Tourism Theatre Series\" presents a brand-new parent-child experience, \"Eat What Dung Dung\", at the Sheung Wan Civic Centre. Integrating immersive audio-visual light projec…"
+      },
+      "venue": {
+        "id": "lcsd-venue:87810041",
+        "name": {
+          "zh-HK": "上環文娛中心 (演講廳)",
+          "en": "Sheung Wan Civic Centre (Lecture Hall)"
+        },
+        "latitude": 22.28602,
+        "longitude": 114.14967
+      },
+      "sessions": [
+        {
+          "start": "2026-12-27T11:00:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-27T14:15:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        }
+      ],
+      "onSale": {
+        "date": "2026-10-30",
+        "start": null,
+        "precision": "date",
+        "raw": "2026-10-30 00:00:00.000"
+      },
+      "price": {
+        "currency": "HKD",
+        "min": 220.0,
+        "max": 220.0,
+        "isFree": false,
+        "label": {
+          "zh-HK": "$220",
+          "en": "$220"
+        }
+      },
+      "ticketUrl": null,
+      "detailUrl": "https://zuniseason.org.hk/en/programme/eat-what-dung-dung-2026-en/",
+      "aboutHtml": null,
+      "sourceUpdatedAt": "2026-12-23 21:18:27.000",
+      "vendor": "unknown",
+      "status": "announced",
+      "statusNote": null,
+      "categories": [
+        "multiarts"
+      ],
+      "categoryCode": "inc4sc7",
+      "age": {
+        "zh-HK": "本節目適合 5 至 8 歲小朋友與家長同行(亦歡迎 8 歲以上兒童參加)",
+        "en": "This program is designed for children aged 5 to 8 accompanied by an adult. Participation by children over the age of 8 is also permitted."
+      },
+      "imageUrl": null,
+      "phone": "2566 9696",
+      "source": {
+        "id": "lcsd",
+        "recordId": "189609",
+        "homepage": "https://www.lcsd.gov.hk/",
+        "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
+      },
+      "sources": [
+        "lcsd"
+      ],
+      "crossChecked": false
+    },
+    {
+      "id": "lcsd:190688",
+      "title": {
+        "zh-HK": "百老匯之夜2026",
+        "en": "Broadway Express 2026"
+      },
+      "presenter": {
+        "zh-HK": "香港兒童音樂劇團",
+        "en": "Presented by Hong Kong Children's Musical Theatre"
+      },
+      "summary": {
+        "zh-HK": "",
+        "en": ""
+      },
+      "venue": {
+        "id": "lcsd-venue:87710033",
+        "name": {
+          "zh-HK": "西灣河文娛中心 (文娛廳)",
+          "en": "Sai Wan Ho Civic Centre (Cultural Activities Hall)"
+        },
+        "latitude": 22.2818,
+        "longitude": 114.222501
+      },
+      "sessions": [
+        {
+          "start": "2026-12-27T11:45:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-27T16:30:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        },
+        {
+          "start": "2026-12-27T20:30:00+08:00",
+          "end": null,
+          "precision": "datetime"
+        }
+      ],
+      "onSale": null,
+      "price": {
+        "currency": "HKD",
+        "min": 160.0,
+        "max": 160.0,
+        "isFree": false,
+        "label": {
+          "zh-HK": "$160",
+          "en": "$160"
+        }
+      },
+      "ticketUrl": null,
+      "detailUrl": "https://www.hkcmt.org",
+      "aboutHtml": null,
+      "sourceUpdatedAt": "2026-12-23 21:18:28.000",
+      "vendor": "unknown",
+      "status": "announced",
+      "statusNote": null,
+      "categories": [
+        "music"
+      ],
+      "categoryCode": "inc4sc1",
+      "age": {
+        "zh-HK": "",
+        "en": ""
+      },
+      "imageUrl": null,
+      "phone": "2566 6677",
+      "source": {
+        "id": "lcsd",
+        "recordId": "190688",
         "homepage": "https://www.lcsd.gov.hk/",
         "dataset": "https://data.gov.hk/en-data/dataset/hk-lcsd-event-event-cultural"
       },
@@ -10374,7 +9866,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001647003"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001647003",
       "saleArrangementNote": {
         "zh-HK": "是次門票發售不論票價及場次，每次交易可購買單場同票價最多 6 張門票；且同一筆交易內只供選購同場次及同票價的最多 6 張門票。"
@@ -10550,7 +10042,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001647003"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001647003",
       "saleArrangementNote": {
         "zh-HK": "是次門票發售不論票價及場次，每次交易可購買單場同票價最多 6 張門票；且同一筆交易內只供選購同場次及同票價的最多 6 張門票。"
@@ -23887,7 +23379,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690065"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690065",
       "saleArrangementNote": {
         "zh-HK": "*不論票價及場次，每次交易可購買單場同票價最多6張門票；且同一筆交易內只供選購同場次及同票價的最多 6 張門票。"
@@ -24435,7 +23927,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690065"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690065",
       "saleArrangementNote": {
         "zh-HK": "*不論票價及場次，每次交易可購買單場同票價最多6張門票；且同一筆交易內只供選購同場次及同票價的最多 6 張門票。"
@@ -25265,7 +24757,7 @@
           "id": "lcsd-lcsd:190535-4"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://www.urbtix.hk/api/internet/performance/basic/list"
     },
     {
@@ -29858,7 +29350,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001719001"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001719001"
     },
     {
@@ -30013,7 +29505,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001719001"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001719001"
     },
     {
@@ -30082,7 +29574,7 @@
           "en": "$680, $580, $480*, $380*, $280*"
         }
       },
-      "ticketUrl": "https://www.urbtix.hk/event-detail/15904",
+      "ticketUrl": "https://www.urbtix.hk/",
       "detailUrl": "https://www.ekcc.hk/zh-hk/events/2027/dance-drama-wing-chun.html",
       "aboutHtml": null,
       "sourceUpdatedAt": "2026-12-23 21:18:27.000",
@@ -30100,7 +29592,7 @@
         "zh-HK": "適合6歲或以上觀眾欣賞。",
         "en": "Recommended for ages 6 or above."
       },
-      "imageUrl": "https://mycos-main-pro-1304240968.cos.ap-hongkong.myqcloud.com/hk-show-admin/a3b89c9b7f7c7ba0eb1a30120f88dac5.jpg",
+      "imageUrl": null,
       "phone": "3166 2800",
       "source": {
         "id": "lcsd",
@@ -30111,28 +29603,7 @@
       "sources": [
         "lcsd"
       ],
-      "crossChecked": false,
-      "code": "LC27WCEK",
-      "saleArrangements": [
-        {
-          "name": {
-            "zh-HK": "公開發售",
-            "en": "Public sale"
-          },
-          "status": "on_sale",
-          "statusLabel": {
-            "zh-HK": "公開發售",
-            "en": "On sale"
-          },
-          "note": {
-            "zh-HK": "開售日期：2026年12月01日 10:00",
-            "en": ""
-          },
-          "source": "urbtix",
-          "url": "",
-          "start": "2026-12-01T10:00:00+08:00"
-        }
-      ]
+      "crossChecked": false
     },
     {
       "id": "lcsd:190480",
@@ -32254,7 +31725,7 @@
           "id": "lcsd-lcsd:190409-2"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://www.urbtix.hk/api/internet/performance/basic/list",
       "statusNote": {
         "zh-HK": "主辦方官方公布：原定三場（2月6至8日）已於2026年11月24日公售時售罄，加場兩場（2月9、10日）亦已於11月30日公售當日售罄。",
@@ -32448,7 +31919,8 @@
         {
           "start": "2027-02-14T15:00:00+08:00",
           "end": null,
-          "precision": "datetime"
+          "precision": "datetime",
+          "status": "sold_out"
         }
       ],
       "onSale": {
@@ -32510,7 +31982,8 @@
       "sources": [
         "lcsd"
       ],
-      "crossChecked": false
+      "crossChecked": false,
+      "saleArrangementSource": "https://www.urbtix.hk/api/internet/performance/basic/list"
     },
     {
       "id": "lcsd:190667",
@@ -33154,7 +32627,7 @@
           "start": "2026-12-11T10:00:00+08:00"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Announcement_HU27LNS_tc.pdf",
       "code": "HU27LNS"
     },
@@ -34145,7 +33618,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001297002"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001297002",
       "saleArrangementNote": {
         "zh-HK": "是次門票發售每註冊賬戶不論銷售階段最多可購買每場次 ４ 張門票；且同一筆交易內只供選購同場次及同票價的最多 ４ 張門票。"
@@ -35999,7 +35472,7 @@
           "registration": false
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://www.kaitaksportspark.com.hk/tc/events-tickets/cathay-hsbc-hong-kong-sevens-2027"
     },
     {
@@ -36196,7 +35669,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001845001"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001845001"
     },
     {
@@ -36337,7 +35810,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001845001"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001845001"
     },
     {
@@ -36522,7 +35995,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001587007"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://g-assets.maitix.com/50000001587007/hkt.hkticketing.com_ItemDetail_pro_Project_m_50000001587007_1.json"
     },
     {
@@ -36822,7 +36295,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001701057"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001701057",
       "finished": true,
       "endedAt": "2026-12-20"
@@ -36967,7 +36440,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690023"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690023",
       "finished": true,
       "endedAt": "2026-12-13"
@@ -37482,7 +36955,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001506002"
         }
       ],
-      "saleArrangementUpdatedAt": "2026-12-24T21:41:03.308777+08:00",
+      "saleArrangementUpdatedAt": "2026-12-25T00:54:13.729475+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001506002",
       "saleArrangementNote": {
         "zh-HK": "*每註冊賬戶最多可購買 4 張門票；且同一筆交易內只供選購同場次及同票價的最多 4 張門票。"
@@ -37639,12 +37112,361 @@
       "also": [
         "schedule"
       ],
-      "eventId": "kaitak:169",
+      "eventId": "lcsd:188445",
       "summary": {
-        "zh-HK": "演出時間有變：Merry Balloon Hong Kong 2026",
-        "en": "Schedule changed: Merry Balloon Hong Kong 2026"
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──東區社區演藝計劃」《鼓滿樂東區2.0》鼓藝培訓計劃──流行木箱鼓樂班",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Eastern District\" — “Fun Drumming in the East 2.0” Drum Music Project — Cajón Workshops"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:188469",
+      "summary": {
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──東區社區演藝計劃」《鼓滿樂東區2.0》鼓藝培訓計劃──長者鼓樂培訓班",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Eastern District\" — “Fun Drumming in the East 2.0” Drum Music Project — Chinese Drum Training Workshop for Elderly"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:188440",
+      "summary": {
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──東區社區演藝計劃」《鼓滿樂東區2.0》鼓藝培訓計劃──少年鼓樂團培訓班",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Eastern District\" — “Fun Drumming in the East 2.0” Drum Music Project — Chinese Drum Training Workshop for Youth"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:188443",
+      "summary": {
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──東區社區演藝計劃」《鼓滿樂東區2.0》鼓藝培訓計劃──故事創作工作坊",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Eastern District\" — “Fun Drumming in the East 2.0” Drum Music Project — Creative Story Writing Workshop"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:189379",
+      "summary": {
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──觀塘社區演藝計劃」《兒童及青少年粵劇培訓》── 中國舞排演班",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Kwun Tong\" — \"Cantonese Opera for Youngsters\" — Chinese Dance Workshop"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:190332",
+      "summary": {
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──西貢社區演藝計劃」《琴聲貢聚》口琴計劃──口琴進階班(下期)：青少年及成人班(1)及(2)",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Sai Kung\" — \"Harmonious Music Project in Sai Kung\" Harmonica Project — Advanced Harmonica Class (Phase II) for Teenagers and Adults (1) & (2)"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:184397",
+      "summary": {
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──南區社區演藝計劃」《用身體＿說故事》戲劇藝術培訓計劃──「以身體說故事」工作坊",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Southern District\" — \"Body_Story\" – Dramatic Arts Training Project — “Trace of Being” Workshop"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:191541",
+      "summary": {
+        "zh-HK": "演出時間有變：《A Mythology of Measurement》",
+        "en": "Schedule changed: A Mythology of Measurement"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185448",
+      "summary": {
+        "zh-HK": "演出時間有變：肚皮舞演出課",
+        "en": "Schedule changed: Belly Dance Performance Class"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185450",
+      "summary": {
+        "zh-HK": "演出時間有變：粵劇培訓班",
+        "en": "Schedule changed: Cantonese Opera Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185458",
+      "summary": {
+        "zh-HK": "演出時間有變：粵劇基本功及身段訓練班",
+        "en": "Schedule changed: Cantonese Opera Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185453",
+      "summary": {
+        "zh-HK": "演出時間有變：粵劇訓練班",
+        "en": "Schedule changed: Cantonese Opera Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185485",
+      "summary": {
+        "zh-HK": "演出時間有變：粵劇、粵曲班",
+        "en": "Schedule changed: Cantonese Operatic Songs & Cantonese Opera Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185488",
+      "summary": {
+        "zh-HK": "演出時間有變：仙樂粵曲班",
+        "en": "Schedule changed: Cantonese Operatic Songs Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185492",
+      "summary": {
+        "zh-HK": "演出時間有變：戲曲深造班",
+        "en": "Schedule changed: Cantonese Operatic Songs Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185491",
+      "summary": {
+        "zh-HK": "演出時間有變：粵曲訓練課程",
+        "en": "Schedule changed: Cantonese Operatic Songs Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185472",
+      "summary": {
+        "zh-HK": "演出時間有變：中國舞班",
+        "en": "Schedule changed: Chinese Dance Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185489",
+      "summary": {
+        "zh-HK": "演出時間有變：集體舞班",
+        "en": "Schedule changed: Dance Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185501",
+      "summary": {
+        "zh-HK": "演出時間有變：舞蹈訓練班",
+        "en": "Schedule changed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185522",
+      "summary": {
+        "zh-HK": "演出時間有變：舞蹈訓練班",
+        "en": "Schedule changed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185532",
+      "summary": {
+        "zh-HK": "演出時間有變：推廣古箏藝術工作坊",
+        "en": "Schedule changed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185459",
+      "summary": {
+        "zh-HK": "演出時間有變：社交舞",
+        "en": "Schedule changed: Social Dance"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185497",
+      "summary": {
+        "zh-HK": "演出時間有變：教授粵曲唱法",
+        "en": "Schedule changed: Teaching of Cantonese Opera Singing Technique"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185455",
+      "summary": {
+        "zh-HK": "演出時間有變：伸展舞蹈",
+        "en": "Schedule changed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185454",
+      "summary": {
+        "zh-HK": "演出時間有變：伸展舞蹈",
+        "en": "Schedule changed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:189600",
+      "summary": {
+        "zh-HK": "演出時間有變：大埔公共圖書館：冬日藝賞閱讀角",
+        "en": "Schedule changed: Tai Po Public Library: Winter Art Vibes Reading Corner"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:190414",
+      "summary": {
+        "zh-HK": "演出時間有變：2026香港國際象棋世界公開賽",
+        "en": "Schedule changed: Hong Kong International Open Chess Chamionship 2026"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:188636",
+      "summary": {
+        "zh-HK": "演出時間有變：屯門大會堂場地伙伴計劃：《Cinderella聖誕奇緣》音樂劇",
+        "en": "Schedule changed: Tuen Mun Town Hall Venue Partnership Scheme : \"Cinderella's Enchanted Christmas\""
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:189378",
+      "summary": {
+        "zh-HK": "演出時間有變：恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅",
+        "en": "Schedule changed: Henderson Land Proudly Presents \"The Nutcracker\": A Hong Kong Adventure"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule",
+        "ticket_url"
+      ],
+      "eventId": "lcsd:189552",
+      "summary": {
+        "zh-HK": "演出時間有變：百老匯原版音樂劇《長靴皇后》",
+        "en": "Schedule changed: \"Kinky Boots\""
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "schedule",
@@ -37656,19 +37478,31 @@
         "zh-HK": "演出時間有變：宏利保險隆重呈獻 About Life 劉德華巡迴演唱會－香港站",
         "en": "Schedule changed: Manulife Proudly Presents About Life Andy Lau The Tour - Hong Kong"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
-      "type": "ticket_url",
+      "type": "schedule",
       "also": [
-        "ticket_url"
+        "schedule"
       ],
-      "eventId": "lcsd:192167",
+      "eventId": "lcsd:189609",
       "summary": {
-        "zh-HK": "官方購票連結有變：胡司令與掌門人",
-        "en": "Official ticket link changed: Commander Hu and the Maestros"
+        "zh-HK": "演出時間有變：上環文娛中心場地伙伴計劃︰「上進文旅劇場系列」進念中華文化玩 + 學《食乜冬冬》節氣飲食工作坊",
+        "en": "Schedule changed: Sheung Wan Civic Centre Venue Partnership Scheme: Sheung Wan Zuni Cultural Tourism Theatre - Eat What Dung Dung: Solar Terms Food Workshops"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:190688",
+      "summary": {
+        "zh-HK": "演出時間有變：百老匯之夜2026",
+        "en": "Schedule changed: Broadway Express 2026"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "ticket_url",
@@ -37680,7 +37514,7 @@
         "zh-HK": "官方購票連結有變：「再遇灣區．精品巡禮」系列：深圳歌劇舞劇院—舞劇《詠春》",
         "en": "Official ticket link changed: “Encore! GBA Premium Arts” Series: Dance Drama \"Wing Chun\" by Shenzhen Opera and Dance Theatre"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "schedule",
@@ -37692,7 +37526,7 @@
         "zh-HK": "演出時間有變：香港文化中心場地伙伴計劃：賽馬會齊奏音樂夢計劃： 賽馬會音樂巨匠系列： 指揮大師杜達美： 羅密歐與茱麗葉",
         "en": "Schedule changed: Hong Kong Cultural Centre Venue Partnership Scheme: Jockey Club TUTTI Programme: Jockey Club Masters Series: Gustavo Dudamel: Romeo & Juliet"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37704,7 +37538,7 @@
         "zh-HK": "節目唔再出現喺公開資料：粵劇訓練班",
         "en": "No longer in the public feed: Cantonese Opera Training Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37716,7 +37550,7 @@
         "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
         "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37728,7 +37562,7 @@
         "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
         "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37740,7 +37574,7 @@
         "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
         "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37752,7 +37586,7 @@
         "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
         "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37764,7 +37598,7 @@
         "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
         "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37776,7 +37610,7 @@
         "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
         "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37788,7 +37622,7 @@
         "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
         "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37800,7 +37634,7 @@
         "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
         "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37812,7 +37646,7 @@
         "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
         "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37824,7 +37658,7 @@
         "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
         "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37836,7 +37670,7 @@
         "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
         "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37848,7 +37682,7 @@
         "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
         "en": "No longer in the public feed: Gu Zheng Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37860,7 +37694,7 @@
         "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
         "en": "No longer in the public feed: Gu Zheng Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37872,7 +37706,7 @@
         "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
         "en": "No longer in the public feed: Gu Zheng Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37884,7 +37718,7 @@
         "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
         "en": "No longer in the public feed: Gu Zheng Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37896,7 +37730,7 @@
         "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
         "en": "No longer in the public feed: Gu Zheng Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37908,7 +37742,7 @@
         "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
         "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37920,7 +37754,7 @@
         "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
         "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37932,7 +37766,7 @@
         "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
         "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37944,7 +37778,7 @@
         "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
         "en": "No longer in the public feed: Various Dance Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37956,7 +37790,7 @@
         "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
         "en": "No longer in the public feed: Various Dance Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -37968,31 +37802,7 @@
         "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
         "en": "No longer in the public feed: Various Dance Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185466",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185467",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -38004,7 +37814,7 @@
         "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
         "en": "No longer in the public feed: Various Dance Classes"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -38016,7 +37826,7 @@
         "zh-HK": "節目唔再出現喺公開資料：芭蕾舞練習",
         "en": "No longer in the public feed: Ballet Practice"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -38028,7 +37838,7 @@
         "zh-HK": "節目唔再出現喺公開資料：MINHO CONCERT <MEAN : of feral> in HONG KONG",
         "en": "No longer in the public feed: MINHO CONCERT <MEAN : of feral> in HONG KONG"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -38040,7 +37850,7 @@
         "zh-HK": "節目唔再出現喺公開資料：《The Elements Live Concert 2027》",
         "en": "No longer in the public feed: Multi"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -38052,7 +37862,7 @@
         "zh-HK": "節目唔再出現喺公開資料：樂信呈獻 林子祥 葉蒨文 白頭到老《WE ARE ONE》 ENCORE - HONG KONG",
         "en": "No longer in the public feed: Lam Sally"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -38064,7 +37874,7 @@
         "zh-HK": "節目唔再出現喺公開資料：《朱咪咪「又嚟開」慈善演唱會》",
         "en": "No longer in the public feed: Mimi Chu"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -38076,7 +37886,7 @@
         "zh-HK": "節目唔再出現喺公開資料：《 SEASON 4 Live Concert 四季共弦演唱會 》",
         "en": "No longer in the public feed: Multi"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -38088,7 +37898,7 @@
         "zh-HK": "節目唔再出現喺公開資料：BTS WORLD TOUR 'ARIRANG' IN HONG KONG",
         "en": "No longer in the public feed: BTS WORLD TOUR 'ARIRANG' IN HONG KONG"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     },
     {
       "type": "removed",
@@ -38100,7 +37910,7 @@
         "zh-HK": "節目唔再出現喺公開資料：Bruno Mars - The Romantic Tour",
         "en": "No longer in the public feed: Bruno Mars - The Romantic Tour"
       },
-      "detectedAt": "2026-12-24T21:41:03.308777+08:00"
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
     }
   ],
   "recentChanges": [
@@ -38109,6 +37919,811 @@
       "also": [
         "schedule"
       ],
+      "eventId": "lcsd:188445",
+      "summary": {
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──東區社區演藝計劃」《鼓滿樂東區2.0》鼓藝培訓計劃──流行木箱鼓樂班",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Eastern District\" — “Fun Drumming in the East 2.0” Drum Music Project — Cajón Workshops"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:188469",
+      "summary": {
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──東區社區演藝計劃」《鼓滿樂東區2.0》鼓藝培訓計劃──長者鼓樂培訓班",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Eastern District\" — “Fun Drumming in the East 2.0” Drum Music Project — Chinese Drum Training Workshop for Elderly"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:188440",
+      "summary": {
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──東區社區演藝計劃」《鼓滿樂東區2.0》鼓藝培訓計劃──少年鼓樂團培訓班",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Eastern District\" — “Fun Drumming in the East 2.0” Drum Music Project — Chinese Drum Training Workshop for Youth"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:188443",
+      "summary": {
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──東區社區演藝計劃」《鼓滿樂東區2.0》鼓藝培訓計劃──故事創作工作坊",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Eastern District\" — “Fun Drumming in the East 2.0” Drum Music Project — Creative Story Writing Workshop"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:189379",
+      "summary": {
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──觀塘社區演藝計劃」《兒童及青少年粵劇培訓》── 中國舞排演班",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Kwun Tong\" — \"Cantonese Opera for Youngsters\" — Chinese Dance Workshop"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:190332",
+      "summary": {
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──西貢社區演藝計劃」《琴聲貢聚》口琴計劃──口琴進階班(下期)：青少年及成人班(1)及(2)",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Sai Kung\" — \"Harmonious Music Project in Sai Kung\" Harmonica Project — Advanced Harmonica Class (Phase II) for Teenagers and Adults (1) & (2)"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:184397",
+      "summary": {
+        "zh-HK": "演出時間有變：2026-27年度「十八有藝──南區社區演藝計劃」《用身體＿說故事》戲劇藝術培訓計劃──「以身體說故事」工作坊",
+        "en": "Schedule changed: 2026-27 \"18dART — Community Arts Scheme in Southern District\" — \"Body_Story\" – Dramatic Arts Training Project — “Trace of Being” Workshop"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:191541",
+      "summary": {
+        "zh-HK": "演出時間有變：《A Mythology of Measurement》",
+        "en": "Schedule changed: A Mythology of Measurement"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185448",
+      "summary": {
+        "zh-HK": "演出時間有變：肚皮舞演出課",
+        "en": "Schedule changed: Belly Dance Performance Class"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185450",
+      "summary": {
+        "zh-HK": "演出時間有變：粵劇培訓班",
+        "en": "Schedule changed: Cantonese Opera Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185458",
+      "summary": {
+        "zh-HK": "演出時間有變：粵劇基本功及身段訓練班",
+        "en": "Schedule changed: Cantonese Opera Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185453",
+      "summary": {
+        "zh-HK": "演出時間有變：粵劇訓練班",
+        "en": "Schedule changed: Cantonese Opera Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185485",
+      "summary": {
+        "zh-HK": "演出時間有變：粵劇、粵曲班",
+        "en": "Schedule changed: Cantonese Operatic Songs & Cantonese Opera Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185488",
+      "summary": {
+        "zh-HK": "演出時間有變：仙樂粵曲班",
+        "en": "Schedule changed: Cantonese Operatic Songs Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185492",
+      "summary": {
+        "zh-HK": "演出時間有變：戲曲深造班",
+        "en": "Schedule changed: Cantonese Operatic Songs Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185491",
+      "summary": {
+        "zh-HK": "演出時間有變：粵曲訓練課程",
+        "en": "Schedule changed: Cantonese Operatic Songs Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185472",
+      "summary": {
+        "zh-HK": "演出時間有變：中國舞班",
+        "en": "Schedule changed: Chinese Dance Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185489",
+      "summary": {
+        "zh-HK": "演出時間有變：集體舞班",
+        "en": "Schedule changed: Dance Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185501",
+      "summary": {
+        "zh-HK": "演出時間有變：舞蹈訓練班",
+        "en": "Schedule changed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185522",
+      "summary": {
+        "zh-HK": "演出時間有變：舞蹈訓練班",
+        "en": "Schedule changed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185532",
+      "summary": {
+        "zh-HK": "演出時間有變：推廣古箏藝術工作坊",
+        "en": "Schedule changed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185459",
+      "summary": {
+        "zh-HK": "演出時間有變：社交舞",
+        "en": "Schedule changed: Social Dance"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185497",
+      "summary": {
+        "zh-HK": "演出時間有變：教授粵曲唱法",
+        "en": "Schedule changed: Teaching of Cantonese Opera Singing Technique"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185455",
+      "summary": {
+        "zh-HK": "演出時間有變：伸展舞蹈",
+        "en": "Schedule changed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:185454",
+      "summary": {
+        "zh-HK": "演出時間有變：伸展舞蹈",
+        "en": "Schedule changed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:189600",
+      "summary": {
+        "zh-HK": "演出時間有變：大埔公共圖書館：冬日藝賞閱讀角",
+        "en": "Schedule changed: Tai Po Public Library: Winter Art Vibes Reading Corner"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:190414",
+      "summary": {
+        "zh-HK": "演出時間有變：2026香港國際象棋世界公開賽",
+        "en": "Schedule changed: Hong Kong International Open Chess Chamionship 2026"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:188636",
+      "summary": {
+        "zh-HK": "演出時間有變：屯門大會堂場地伙伴計劃：《Cinderella聖誕奇緣》音樂劇",
+        "en": "Schedule changed: Tuen Mun Town Hall Venue Partnership Scheme : \"Cinderella's Enchanted Christmas\""
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:189378",
+      "summary": {
+        "zh-HK": "演出時間有變：恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅",
+        "en": "Schedule changed: Henderson Land Proudly Presents \"The Nutcracker\": A Hong Kong Adventure"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule",
+        "ticket_url"
+      ],
+      "eventId": "lcsd:189552",
+      "summary": {
+        "zh-HK": "演出時間有變：百老匯原版音樂劇《長靴皇后》",
+        "en": "Schedule changed: \"Kinky Boots\""
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:188468",
+      "summary": {
+        "zh-HK": "演出時間有變：宏利保險隆重呈獻 About Life 劉德華巡迴演唱會－香港站",
+        "en": "Schedule changed: Manulife Proudly Presents About Life Andy Lau The Tour - Hong Kong"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:189609",
+      "summary": {
+        "zh-HK": "演出時間有變：上環文娛中心場地伙伴計劃︰「上進文旅劇場系列」進念中華文化玩 + 學《食乜冬冬》節氣飲食工作坊",
+        "en": "Schedule changed: Sheung Wan Civic Centre Venue Partnership Scheme: Sheung Wan Zuni Cultural Tourism Theatre - Eat What Dung Dung: Solar Terms Food Workshops"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:190688",
+      "summary": {
+        "zh-HK": "演出時間有變：百老匯之夜2026",
+        "en": "Schedule changed: Broadway Express 2026"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "ticket_url",
+      "also": [
+        "ticket_url"
+      ],
+      "eventId": "lcsd:190594",
+      "summary": {
+        "zh-HK": "官方購票連結有變：「再遇灣區．精品巡禮」系列：深圳歌劇舞劇院—舞劇《詠春》",
+        "en": "Official ticket link changed: “Encore! GBA Premium Arts” Series: Dance Drama \"Wing Chun\" by Shenzhen Opera and Dance Theatre"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
+      "eventId": "lcsd:190501",
+      "summary": {
+        "zh-HK": "演出時間有變：香港文化中心場地伙伴計劃：賽馬會齊奏音樂夢計劃： 賽馬會音樂巨匠系列： 指揮大師杜達美： 羅密歐與茱麗葉",
+        "en": "Schedule changed: Hong Kong Cultural Centre Venue Partnership Scheme: Jockey Club TUTTI Programme: Jockey Club Masters Series: Gustavo Dudamel: Romeo & Juliet"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185452",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：粵劇訓練班",
+        "en": "No longer in the public feed: Cantonese Opera Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185500",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185519",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185520",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185460",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185499",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185463",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185478",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185480",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185479",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185464",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185502",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185533",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185534",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185537",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185535",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185536",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
+        "en": "No longer in the public feed: Gu Zheng Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185498",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
+        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185496",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
+        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185494",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
+        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185456",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185483",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185484",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:185465",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:190404",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：芭蕾舞練習",
+        "en": "No longer in the public feed: Ballet Practice"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "macstadium:mxhede11",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：MINHO CONCERT <MEAN : of feral> in HONG KONG",
+        "en": "No longer in the public feed: MINHO CONCERT <MEAN : of feral> in HONG KONG"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "patotix:92",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：《The Elements Live Concert 2027》",
+        "en": "No longer in the public feed: Multi"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "patotix:91",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：樂信呈獻 林子祥 葉蒨文 白頭到老《WE ARE ONE》 ENCORE - HONG KONG",
+        "en": "No longer in the public feed: Lam Sally"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "patotix:90",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：《朱咪咪「又嚟開」慈善演唱會》",
+        "en": "No longer in the public feed: Mimi Chu"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "patotix:89",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：《 SEASON 4 Live Concert 四季共弦演唱會 》",
+        "en": "No longer in the public feed: Multi"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "kaitak:136",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：BTS WORLD TOUR 'ARIRANG' IN HONG KONG",
+        "en": "No longer in the public feed: BTS WORLD TOUR 'ARIRANG' IN HONG KONG"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "kaitak:155",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：Bruno Mars - The Romantic Tour",
+        "en": "No longer in the public feed: Bruno Mars - The Romantic Tour"
+      },
+      "detectedAt": "2026-12-25T00:54:13.729475+08:00"
+    },
+    {
+      "type": "schedule",
+      "also": [
+        "schedule"
+      ],
       "eventId": "kaitak:169",
       "summary": {
         "zh-HK": "演出時間有變：Merry Balloon Hong Kong 2026",
@@ -39699,812 +40314,6 @@
         "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
       },
       "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185496",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
-        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185494",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
-        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185456",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185483",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185484",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185466",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185467",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185465",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:190404",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：芭蕾舞練習",
-        "en": "No longer in the public feed: Ballet Practice"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "macstadium:mxhede11",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：MINHO CONCERT <MEAN : of feral> in HONG KONG",
-        "en": "No longer in the public feed: MINHO CONCERT <MEAN : of feral> in HONG KONG"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "patotix:92",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：《The Elements Live Concert 2027》",
-        "en": "No longer in the public feed: Multi"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "patotix:91",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：樂信呈獻 林子祥 葉蒨文 白頭到老《WE ARE ONE》 ENCORE - HONG KONG",
-        "en": "No longer in the public feed: Lam Sally"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "patotix:90",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：《朱咪咪「又嚟開」慈善演唱會》",
-        "en": "No longer in the public feed: Mimi Chu"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "patotix:89",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：《 SEASON 4 Live Concert 四季共弦演唱會 》",
-        "en": "No longer in the public feed: Multi"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "kaitak:136",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：BTS WORLD TOUR 'ARIRANG' IN HONG KONG",
-        "en": "No longer in the public feed: BTS WORLD TOUR 'ARIRANG' IN HONG KONG"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "kaitak:155",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：Bruno Mars - The Romantic Tour",
-        "en": "No longer in the public feed: Bruno Mars - The Romantic Tour"
-      },
-      "detectedAt": "2026-12-24T11:58:34.188562+08:00"
-    },
-    {
-      "type": "schedule",
-      "also": [
-        "schedule"
-      ],
-      "eventId": "lcsd:190409",
-      "summary": {
-        "zh-HK": "演出時間有變：保誠保險呈獻張家輝大娛樂騷",
-        "en": "Schedule changed: THE CHACHAFAI SHOW"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185452",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：粵劇訓練班",
-        "en": "No longer in the public feed: Cantonese Opera Training Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185500",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185519",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185520",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185460",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185499",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185463",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185478",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185480",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185479",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185464",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185502",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185533",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
-        "en": "No longer in the public feed: Gu Zheng Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185534",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
-        "en": "No longer in the public feed: Gu Zheng Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185537",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
-        "en": "No longer in the public feed: Gu Zheng Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185535",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
-        "en": "No longer in the public feed: Gu Zheng Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185536",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：推廣古箏藝術工作坊",
-        "en": "No longer in the public feed: Gu Zheng Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185498",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
-        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185496",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
-        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185494",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：教授粵曲唱法",
-        "en": "No longer in the public feed: Teaching of Cantonese Opera Singing Technique"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185456",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185483",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185484",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：伸展舞蹈",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185466",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185467",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185465",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Various Dance Classes"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:190404",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：芭蕾舞練習",
-        "en": "No longer in the public feed: Ballet Practice"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "macstadium:mxhede11",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：MINHO CONCERT <MEAN : of feral> in HONG KONG",
-        "en": "No longer in the public feed: MINHO CONCERT <MEAN : of feral> in HONG KONG"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "patotix:92",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：《The Elements Live Concert 2027》",
-        "en": "No longer in the public feed: Multi"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "patotix:91",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：樂信呈獻 林子祥 葉蒨文 白頭到老《WE ARE ONE》 ENCORE - HONG KONG",
-        "en": "No longer in the public feed: Lam Sally"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "patotix:90",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：《朱咪咪「又嚟開」慈善演唱會》",
-        "en": "No longer in the public feed: Mimi Chu"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "patotix:89",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：《 SEASON 4 Live Concert 四季共弦演唱會 》",
-        "en": "No longer in the public feed: Multi"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "kaitak:136",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：BTS WORLD TOUR 'ARIRANG' IN HONG KONG",
-        "en": "No longer in the public feed: BTS WORLD TOUR 'ARIRANG' IN HONG KONG"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "kaitak:155",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：Bruno Mars - The Romantic Tour",
-        "en": "No longer in the public feed: Bruno Mars - The Romantic Tour"
-      },
-      "detectedAt": "2026-12-24T08:46:33.755263+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192251",
-      "summary": {
-        "zh-HK": "新節目：2026-27年度「十八有藝 ── 屯門社區演藝計劃」《屯門2 — 浮世鏽跡》戲劇計劃──社區巡迴表演",
-        "en": "New listing: 2026-27 \"18dART — Tuen Mun Community Arts Scheme\" — “Tuen Mun 2 - Traces of the Floating World” Theatre Project — Touring Performances"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192178",
-      "summary": {
-        "zh-HK": "新節目：荃灣大會堂場地伙伴計劃：演戲家族經典劇目讀劇展演《美麗的1天》（階段三）",
-        "en": "New listing: Tsuen Wan Town Hall Venue Partnership Scheme: Classic Production Musical in Reading - \"A Beautiful Day\" #3"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "ticket_url",
-      "also": [
-        "ticket_url"
-      ],
-      "eventId": "lcsd:190582",
-      "summary": {
-        "zh-HK": "官方購票連結有變：草田合唱團68周年音樂會",
-        "en": "Official ticket link changed: 68th Anniversary Concert"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192179",
-      "summary": {
-        "zh-HK": "新節目：《博物館系列：來自文物的聲音》音樂會",
-        "en": "New listing: Museum Series: The Sounds from Cultural Relics"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "ticket_url",
-      "also": [
-        "ticket_url"
-      ],
-      "eventId": "lcsd:192167",
-      "summary": {
-        "zh-HK": "官方購票連結有變：胡司令與掌門人",
-        "en": "Official ticket link changed: Commander Hu and the Maestros"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192180",
-      "summary": {
-        "zh-HK": "新節目：2026-27年度 「十八有藝──灣仔社區演藝計劃」《Let's Jazz! Let's Jam!》爵士共樂培訓計劃──計劃總結音樂會",
-        "en": "New listing: 2026-27 \"18dART — Community Arts Scheme in Wan Chai\" — \"Let's Jazz! Let's Jam!\" Community Outreach Programme — \"Let's Jam!\" Showcase Concert"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "updated",
-      "also": [
-        "updated"
-      ],
-      "eventId": "lcsd:192175",
-      "summary": {
-        "zh-HK": "節目資料有更新：一桌兩椅慈善基金《說說唱唱之唱南音，說香江》",
-        "en": "Listing updated: Stories of Hong Kong in Nanyin by One Table Two Chairs Charitable Foundation"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:190512",
-      "summary": {
-        "zh-HK": "新節目：學生音樂會暨《蝶夢流光》",
-        "en": "New listing: Student Recital & \"Butterfly's Dream\""
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "status",
-      "also": [
-        "status",
-        "price",
-        "ticket_url"
-      ],
-      "eventId": "lcsd:190611",
-      "summary": {
-        "zh-HK": "狀態有變：《歲月如舞 ‧ 始於一目》（發售中）",
-        "en": "Status changed: \"Fleeting Moments - The dialogue begins with the GAZE\" (on_sale)"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192177",
-      "summary": {
-        "zh-HK": "新節目：荃灣大會堂場地伙伴計劃 ：演戲家族巡演劇目讀劇會《當家貓遇上貓》及《石排灣 邊個夠我奸》（階段三）",
-        "en": "New listing: Tsuen Wan Town Hall Venue Partnership Scheme: Touring Production Musical in Reading “Lost in Austin” & “Evildoer of Aberdeen” #3"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "schedule",
-      "also": [
-        "schedule"
-      ],
-      "eventId": "lcsd:190409",
-      "summary": {
-        "zh-HK": "演出時間有變：保誠保險呈獻張家輝大娛樂騷",
-        "en": "Schedule changed: THE CHACHAFAI SHOW"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185452",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：粵劇訓練班",
-        "en": "No longer in the public feed: Cantonese Opera Training Classes"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185500",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185519",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185520",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
-    },
-    {
-      "type": "removed",
-      "also": [
-        "removed"
-      ],
-      "eventId": "lcsd:185460",
-      "summary": {
-        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
-        "en": "No longer in the public feed: Dance Training Classes"
-      },
-      "detectedAt": "2026-12-24T05:34:08.396882+08:00"
     }
   ],
   "latestNews": [
@@ -40534,15 +40343,6 @@
       "firstSeenAt": "2026-12-23T00:21:09.349387+08:00",
       "announcementFirstSeenAt": null,
       "ticketUpdateFirstSeenAt": "2026-12-23T00:21:09.349387+08:00"
-    },
-    {
-      "eventId": "kaitak:186",
-      "kinds": [
-        "ticket_update"
-      ],
-      "firstSeenAt": "2026-12-21T16:47:14.668937+08:00",
-      "announcementFirstSeenAt": null,
-      "ticketUpdateFirstSeenAt": "2026-12-21T16:47:14.668937+08:00"
     }
   ],
   "notifications": [
