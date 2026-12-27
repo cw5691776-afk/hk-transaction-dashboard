@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T23:11:16+00:00",
+  "generatedAt": "2026-12-27T23:11:13+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -62,14 +62,14 @@
   "sources": {
     "centaline": {
       "status": "ok",
-      "records": 976,
+      "records": 975,
       "latestDate": "2026-12-24",
       "errors": []
     },
     "hse28": {
       "status": "ok",
-      "records": 149,
-      "latestDate": "2026-12-22",
+      "records": 150,
+      "latestDate": "2026-12-24",
       "errors": []
     },
     "midland": {
@@ -80,6 +80,33 @@
     }
   },
   "records": [
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "2期",
+      "date": "2026-12-24",
+      "block": "5",
+      "floor": "21",
+      "unit": "F",
+      "address": "5座 21樓 F室",
+      "priceHKD": 9730000,
+      "saleableAreaSqft": 713,
+      "saleableHkdPerSqft": 13647,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "12368"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-11/unitid-12368"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
+      ]
+    },
     {
       "estateId": "metro-city",
       "estate": "新都城",
@@ -106,6 +133,33 @@
       "hasDiscrepancy": false,
       "sources": [
         "中原 Centadata"
+      ]
+    },
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "2期",
+      "date": "2026-12-24",
+      "block": "11",
+      "floor": "29",
+      "unit": "D",
+      "address": "11座 29樓 D室",
+      "priceHKD": 6000000,
+      "saleableAreaSqft": 441,
+      "saleableHkdPerSqft": 13605,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "14126"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-17/unitid-14126"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse"
       ]
     },
     {
@@ -28643,7 +28697,7 @@
     }
   ],
   "estateCounts": {
-    "metro-city": 525,
+    "metro-city": 527,
     "hong-wah-court": 125,
     "the-holborn": 106,
     "sun-sing-centre": 67,
