@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-27T23:11:13+00:00",
+  "generatedAt": "2026-12-28T23:11:00+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -61,10 +61,12 @@
   ],
   "sources": {
     "centaline": {
-      "status": "ok",
-      "records": 975,
-      "latestDate": "2026-12-24",
-      "errors": []
+      "status": "warning",
+      "records": 480,
+      "latestDate": "2026-12-21",
+      "errors": [
+        "metro-city: HTTP Error 502: Bad Gateway"
+      ]
     },
     "hse28": {
       "status": "ok",
@@ -75,7 +77,7 @@
     "midland": {
       "status": "ok",
       "records": 60,
-      "latestDate": "2026-12-21",
+      "latestDate": "2026-12-23",
       "errors": []
     }
   },
@@ -93,18 +95,21 @@
       "priceHKD": 9730000,
       "saleableAreaSqft": 713,
       "saleableHkdPerSqft": 13647,
-      "grossAreaSqft": null,
+      "grossAreaSqft": 992,
       "transactionKind": "registry",
       "source": "28Hse",
       "providerIds": [
-        "12368"
+        "12368",
+        "NO2026122426122400640032"
       ],
       "sourceUrls": [
-        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-11/unitid-12368"
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-11/unitid-12368",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026122426122400640032"
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "美聯 Midland"
       ]
     },
     {
@@ -148,18 +153,21 @@
       "priceHKD": 6000000,
       "saleableAreaSqft": 441,
       "saleableHkdPerSqft": 13605,
-      "grossAreaSqft": null,
+      "grossAreaSqft": 617,
       "transactionKind": "registry",
       "source": "28Hse",
       "providerIds": [
-        "14126"
+        "14126",
+        "NO2026122426122401980032"
       ],
       "sourceUrls": [
-        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-17/unitid-14126"
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-17/unitid-14126",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026122426122401980032"
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "美聯 Midland"
       ]
     },
     {
@@ -193,8 +201,7 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
-        "中原 Centadata"
+        "美聯 Midland"
       ]
     },
     {
@@ -281,8 +288,7 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
-        "中原 Centadata"
+        "美聯 Midland"
       ]
     },
     {
@@ -484,8 +490,7 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
-        "中原 Centadata"
+        "美聯 Midland"
       ]
     },
     {
@@ -874,8 +879,7 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
-        "中原 Centadata"
+        "美聯 Midland"
       ]
     },
     {
@@ -961,8 +965,7 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
-        "中原 Centadata"
+        "美聯 Midland"
       ]
     },
     {
@@ -994,8 +997,7 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
-        "中原 Centadata"
+        "美聯 Midland"
       ]
     },
     {
@@ -1054,9 +1056,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "美聯 Midland",
-        "中原 Centadata"
+        "28Hse"
       ]
     },
     {
@@ -1088,8 +1088,7 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
-        "中原 Centadata"
+        "美聯 Midland"
       ]
     },
     {
@@ -1406,8 +1405,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ]
     },
     {
@@ -1463,8 +1461,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "美聯 Midland",
-        "中原 Centadata"
+        "美聯 Midland"
       ]
     },
     {
@@ -1606,8 +1603,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "2期"
     },
@@ -1720,8 +1716,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "2期"
     },
@@ -1981,8 +1976,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "2期"
     },
@@ -2099,8 +2093,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "2期"
     },
@@ -2131,8 +2124,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "2期"
     },
@@ -2163,8 +2155,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "2期"
     },
@@ -2195,8 +2186,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "1期"
     },
@@ -2344,8 +2334,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "3期"
     },
@@ -2438,8 +2427,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "3期"
     },
@@ -2496,8 +2484,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "2期"
     },
@@ -2639,8 +2626,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "3期"
     },
@@ -2669,8 +2655,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "3期"
     },
@@ -2821,8 +2806,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "1期"
     },
@@ -2967,8 +2951,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "1期"
     },
@@ -2997,8 +2980,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "1期"
     },
@@ -3059,8 +3041,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "2期"
     },
@@ -3118,8 +3099,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "2期"
     },
@@ -3148,8 +3128,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "2期"
     },
@@ -3178,8 +3157,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "2期"
     },
@@ -3208,8 +3186,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "1期"
     },
@@ -3433,8 +3410,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "3期"
     },
@@ -3463,8 +3439,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "2期"
     },
@@ -3635,8 +3610,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "3期"
     },
@@ -3723,8 +3697,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "3期"
     },
@@ -3753,8 +3726,7 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse",
-        "中原 Centadata"
+        "28Hse"
       ],
       "phase": "2期"
     },
@@ -28704,5 +28676,7 @@
     "tak-bo-garden": 116,
     "metro-town": 86
   },
-  "updateErrors": []
+  "updateErrors": [
+    "centaline: metro-city: HTTP Error 502: Bad Gateway"
+  ]
 }

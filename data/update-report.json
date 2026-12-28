@@ -1,12 +1,14 @@
 {
-  "ok": true,
-  "generatedAt": "2026-12-27T23:11:13+00:00",
+  "ok": false,
+  "generatedAt": "2026-12-28T23:11:00+00:00",
   "sources": {
     "centaline": {
-      "status": "ok",
-      "records": 975,
-      "latestDate": "2026-12-24",
-      "errors": []
+      "status": "warning",
+      "records": 480,
+      "latestDate": "2026-12-21",
+      "errors": [
+        "metro-city: HTTP Error 502: Bad Gateway"
+      ]
     },
     "hse28": {
       "status": "ok",
@@ -17,11 +19,13 @@
     "midland": {
       "status": "ok",
       "records": 60,
-      "latestDate": "2026-12-21",
+      "latestDate": "2026-12-23",
       "errors": []
     }
   },
-  "errors": [],
+  "errors": [
+    "centaline: metro-city: HTTP Error 502: Bad Gateway"
+  ],
   "recordCount": 1027,
   "action": "published"
 }
