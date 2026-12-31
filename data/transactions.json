@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-28T23:11:00+00:00",
+  "generatedAt": "2026-12-31T02:55:27+00:00",
   "timezone": "Asia/Hong_Kong",
   "estates": [
     {
@@ -61,27 +61,201 @@
   ],
   "sources": {
     "centaline": {
-      "status": "warning",
-      "records": 480,
-      "latestDate": "2026-12-21",
-      "errors": [
-        "metro-city: HTTP Error 502: Bad Gateway"
-      ]
+      "status": "ok",
+      "records": 978,
+      "latestDate": "2026-12-31",
+      "errors": []
     },
     "hse28": {
       "status": "ok",
-      "records": 150,
-      "latestDate": "2026-12-24",
+      "records": 151,
+      "latestDate": "2026-12-30",
       "errors": []
     },
     "midland": {
       "status": "ok",
       "records": 60,
-      "latestDate": "2026-12-23",
+      "latestDate": "2026-12-29",
       "errors": []
     }
   },
   "records": [
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "2期",
+      "date": "2026-12-31",
+      "block": "9",
+      "floor": null,
+      "unit": "A",
+      "address": "9座 中層 A室",
+      "priceHKD": 7750000.0,
+      "saleableAreaSqft": 538,
+      "saleableHkdPerSqft": 14405,
+      "grossAreaSqft": 750,
+      "transactionKind": "market",
+      "source": "中原 Centadata",
+      "providerIds": [
+        "KMO2202612S0085"
+      ],
+      "sourceUrls": [
+        "https://hk.centanet.com/findproperty/transaction-detail/新都城-2期_KMO2202612S0085"
+      ],
+      "buildingCode": "9座",
+      "hasDiscrepancy": false,
+      "sources": [
+        "中原 Centadata"
+      ]
+    },
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "2期",
+      "date": "2026-12-31",
+      "block": "2",
+      "floor": null,
+      "unit": "C",
+      "address": "2座 高層 C室",
+      "priceHKD": 5900000.0,
+      "saleableAreaSqft": 363,
+      "saleableHkdPerSqft": 16253,
+      "grossAreaSqft": 515,
+      "transactionKind": "market",
+      "source": "中原 Centadata",
+      "providerIds": [
+        "GVN202612S0258"
+      ],
+      "sourceUrls": [
+        "https://hk.centanet.com/findproperty/transaction-detail/新都城-2期_GVN202612S0258"
+      ],
+      "buildingCode": "2座",
+      "hasDiscrepancy": false,
+      "sources": [
+        "中原 Centadata"
+      ]
+    },
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "2期",
+      "date": "2026-12-30",
+      "block": "3",
+      "floor": "24",
+      "unit": "G",
+      "address": "3座 24樓 G室",
+      "priceHKD": 6000000,
+      "saleableAreaSqft": 363,
+      "saleableHkdPerSqft": 16529,
+      "grossAreaSqft": 516,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "11737",
+        "NO2026123026123001600026"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-9/unitid-11737",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026123026123001600026"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse",
+        "美聯 Midland"
+      ]
+    },
+    {
+      "estateId": "tak-bo-garden",
+      "estate": "得寶花園",
+      "district": "九龍灣",
+      "phase": null,
+      "date": "2026-12-30",
+      "block": "F",
+      "floor": "7",
+      "unit": "F6",
+      "address": "F座 7樓 F6室",
+      "priceHKD": 3488000,
+      "saleableAreaSqft": 282,
+      "saleableHkdPerSqft": 12369,
+      "grossAreaSqft": 397,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "95359",
+        "NO2026123026123001340015"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/得寶花園-2083/history/blockno-6/unitid-95359",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E4%B9%9D%E9%BE%8D%E7%81%A3-%E5%BE%97%E5%AF%B6%E8%8A%B1%E5%9C%92-NO2026123026123001340015"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse",
+        "美聯 Midland"
+      ]
+    },
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
+      "phase": "2期",
+      "date": "2026-12-29",
+      "block": "5",
+      "floor": "16",
+      "unit": "H",
+      "address": "5座 16樓 H室",
+      "priceHKD": 10330000,
+      "saleableAreaSqft": 721,
+      "saleableHkdPerSqft": 14327,
+      "grossAreaSqft": 1007,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "12410",
+        "NO2026122926122900250405",
+        "26122900250405"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-11/unitid-12410",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026122926122900250405",
+        "https://hk.centanet.com/findproperty/transaction-detail/新都城-2期_26122900250405"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse",
+        "美聯 Midland",
+        "中原 Centadata"
+      ]
+    },
+    {
+      "estateId": "the-holborn",
+      "estate": "The Holborn",
+      "district": "西灣河",
+      "phase": null,
+      "date": "2026-12-28",
+      "block": "A",
+      "floor": "29",
+      "unit": "A9",
+      "address": "The Holborn A座 29 A9",
+      "priceHKD": 5100000,
+      "saleableAreaSqft": 226,
+      "saleableHkdPerSqft": 22566,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "美聯 Midland",
+      "providerIds": [
+        "NO2026122926122900140030"
+      ],
+      "sourceUrls": [
+        "https://www.midland.com.hk/zh-hk/transaction/%E6%B8%AF%E5%B3%B6-%E8%A5%BF%E7%81%A3%E6%B2%B3-The-Holborn-NO2026122926122900140030"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "美聯 Midland"
+      ]
+    },
     {
       "estateId": "metro-city",
       "estate": "新都城",
@@ -100,16 +274,19 @@
       "source": "28Hse",
       "providerIds": [
         "12368",
-        "NO2026122426122400640032"
+        "NO2026122426122400640032",
+        "26122400640032"
       ],
       "sourceUrls": [
         "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-11/unitid-12368",
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026122426122400640032"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026122426122400640032",
+        "https://hk.centanet.com/findproperty/transaction-detail/新都城-2期_26122400640032"
       ],
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -158,16 +335,19 @@
       "source": "28Hse",
       "providerIds": [
         "14126",
-        "NO2026122426122401980032"
+        "NO2026122426122401980032",
+        "26122401980032"
       ],
       "sourceUrls": [
         "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-2/blockno-17/unitid-14126",
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026122426122401980032"
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-NO2026122426122401980032",
+        "https://hk.centanet.com/findproperty/transaction-detail/新都城-2期_26122401980032"
       ],
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -201,7 +381,8 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -288,7 +469,8 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -490,7 +672,8 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -879,7 +1062,8 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -965,7 +1149,8 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "美聯 Midland",
+        "中原 Centadata"
       ]
     },
     {
@@ -997,7 +1182,7 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "中原 Centadata"
       ]
     },
     {
@@ -1056,7 +1241,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ]
     },
     {
@@ -1088,7 +1274,7 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland"
+        "中原 Centadata"
       ]
     },
     {
@@ -1381,6 +1567,38 @@
       "estateId": "metro-city",
       "estate": "新都城",
       "district": "將軍澳",
+      "phase": "1期",
+      "date": "2026-11-24",
+      "block": "5",
+      "floor": "31",
+      "unit": "G",
+      "address": "5座 31樓 G室",
+      "priceHKD": 10200000,
+      "saleableAreaSqft": 701,
+      "saleableHkdPerSqft": 14551,
+      "grossAreaSqft": 909,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "10425",
+        "I20261100474",
+        "26112401830722"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-1/blockno-5/unitid-10425",
+        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-I20261100474",
+        "https://hk.centanet.com/findproperty/transaction-detail/新都城-1期_26112401830722"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse",
+        "中原 Centadata"
+      ]
+    },
+    {
+      "estateId": "metro-city",
+      "estate": "新都城",
+      "district": "將軍澳",
       "phase": "3期",
       "date": "2026-11-24",
       "block": "4",
@@ -1405,63 +1623,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
-      ]
-    },
-    {
-      "estateId": "metro-city",
-      "estate": "新都城",
-      "district": "將軍澳",
-      "phase": "1期",
-      "date": "2026-11-24",
-      "block": "5",
-      "floor": "31",
-      "unit": "G",
-      "address": "5座 31樓 G室",
-      "priceHKD": 1020,
-      "saleableAreaSqft": 701,
-      "saleableHkdPerSqft": 14551,
-      "grossAreaSqft": null,
-      "transactionKind": "registry",
-      "source": "28Hse",
-      "providerIds": [
-        "10425"
-      ],
-      "sourceUrls": [
-        "https://www.28hse.com/estate/detail/新都城-4000/history/stateno-1/blockno-5/unitid-10425"
-      ],
-      "hasDiscrepancy": false,
-      "sources": [
-        "28Hse"
-      ]
-    },
-    {
-      "estateId": "metro-city",
-      "estate": "新都城",
-      "district": "將軍澳",
-      "phase": "1期",
-      "date": "2026-11-23",
-      "block": "5",
-      "floor": "31",
-      "unit": "G",
-      "address": "新都城 5座 31 G",
-      "priceHKD": 10200000,
-      "saleableAreaSqft": 701,
-      "saleableHkdPerSqft": 14551,
-      "grossAreaSqft": 909,
-      "transactionKind": "registry",
-      "source": "美聯 Midland",
-      "providerIds": [
-        "I20261100474",
-        "26112401830722"
-      ],
-      "sourceUrls": [
-        "https://www.midland.com.hk/zh-hk/transaction/%E4%B9%9D%E9%BE%8D-%E5%AF%B6%E7%90%B3-%E6%96%B0%E9%83%BD%E5%9F%8E-I20261100474",
-        "https://hk.centanet.com/findproperty/transaction-detail/新都城-1期_26112401830722"
-      ],
-      "hasDiscrepancy": false,
-      "sources": [
-        "美聯 Midland"
+        "28Hse",
+        "中原 Centadata"
       ]
     },
     {
@@ -1603,7 +1766,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "2期"
     },
@@ -1716,7 +1880,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "2期"
     },
@@ -1976,7 +2141,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "2期"
     },
@@ -2093,7 +2259,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "2期"
     },
@@ -2124,7 +2291,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "2期"
     },
@@ -2155,7 +2323,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "2期"
     },
@@ -2186,7 +2355,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "1期"
     },
@@ -2334,7 +2504,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "3期"
     },
@@ -2398,7 +2569,6 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
         "中原 Centadata"
       ]
     },
@@ -2427,7 +2597,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "3期"
     },
@@ -2484,7 +2655,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "2期"
     },
@@ -2626,7 +2798,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "3期"
     },
@@ -2655,7 +2828,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "3期"
     },
@@ -2806,7 +2980,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "1期"
     },
@@ -2951,7 +3126,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "1期"
     },
@@ -2980,7 +3156,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "1期"
     },
@@ -3041,7 +3218,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "2期"
     },
@@ -3099,7 +3277,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "2期"
     },
@@ -3128,7 +3307,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "2期"
     },
@@ -3157,7 +3337,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "2期"
     },
@@ -3186,7 +3367,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "1期"
     },
@@ -3410,7 +3592,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "3期"
     },
@@ -3439,7 +3622,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "2期"
     },
@@ -3610,7 +3794,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "3期"
     },
@@ -3697,7 +3882,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "3期"
     },
@@ -3726,7 +3912,8 @@
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ],
       "phase": "2期"
     },
@@ -3904,6 +4091,39 @@
       ]
     },
     {
+      "estateId": "the-holborn",
+      "estate": "The Holborn",
+      "district": "西灣河",
+      "phase": null,
+      "date": "2026-08-20",
+      "block": "A",
+      "floor": "22",
+      "unit": "A1",
+      "address": "22樓 A1室",
+      "priceHKD": 11000000,
+      "saleableAreaSqft": 452,
+      "saleableHkdPerSqft": 24336,
+      "grossAreaSqft": null,
+      "transactionKind": "registry",
+      "source": "28Hse",
+      "providerIds": [
+        "545969",
+        "I20260702257",
+        "26082000300047"
+      ],
+      "sourceUrls": [
+        "https://www.28hse.com/estate/detail/The-Holborn-23699/history/blockno-1/unitid-545969",
+        "https://www.midland.com.hk/zh-hk/transaction/%E6%B8%AF%E5%B3%B6-%E8%A5%BF%E7%81%A3%E6%B2%B3-The-Holborn-I20260702257",
+        "https://hk.centanet.com/findproperty/transaction-detail/The-Holborn_26082000300047"
+      ],
+      "hasDiscrepancy": false,
+      "sources": [
+        "28Hse",
+        "美聯 Midland",
+        "中原 Centadata"
+      ]
+    },
+    {
       "estateId": "metro-city",
       "estate": "新都城",
       "district": "將軍澳",
@@ -3930,61 +4150,6 @@
         "中原 Centadata"
       ],
       "phase": "2期"
-    },
-    {
-      "estateId": "the-holborn",
-      "estate": "The Holborn",
-      "district": "西灣河",
-      "date": "2026-08-20",
-      "block": null,
-      "floor": "22",
-      "unit": "A1",
-      "address": "The Holborn 22樓 A1室",
-      "priceHKD": 1100,
-      "saleableAreaSqft": 452,
-      "saleableHkdPerSqft": 24336,
-      "grossAreaSqft": null,
-      "transactionKind": "registry",
-      "source": "28Hse",
-      "providerIds": [
-        "545969"
-      ],
-      "sourceUrls": [
-        "https://www.28hse.com/estate/detail/The-Holborn-23699/history/blockno-1/unitid-545969"
-      ],
-      "hasDiscrepancy": false,
-      "sources": [
-        "28Hse"
-      ]
-    },
-    {
-      "estateId": "the-holborn",
-      "estate": "The Holborn",
-      "district": "西灣河",
-      "date": "2026-08-19",
-      "block": "A",
-      "floor": "22",
-      "unit": "A1",
-      "address": "The Holborn A座 22 A1",
-      "priceHKD": 11000000,
-      "saleableAreaSqft": 452,
-      "saleableHkdPerSqft": 24336,
-      "grossAreaSqft": null,
-      "transactionKind": "registry",
-      "source": "美聯 Midland",
-      "providerIds": [
-        "I20260702257",
-        "26082000300047"
-      ],
-      "sourceUrls": [
-        "https://www.midland.com.hk/zh-hk/transaction/%E6%B8%AF%E5%B3%B6-%E8%A5%BF%E7%81%A3%E6%B2%B3-The-Holborn-I20260702257",
-        "https://hk.centanet.com/findproperty/transaction-detail/The-Holborn_26082000300047"
-      ],
-      "hasDiscrepancy": false,
-      "sources": [
-        "美聯 Midland",
-        "中原 Centadata"
-      ]
     },
     {
       "estateId": "metro-city",
@@ -4847,7 +5012,6 @@
       "hasDiscrepancy": false,
       "sources": [
         "28Hse",
-        "美聯 Midland",
         "中原 Centadata"
       ]
     },
@@ -20521,26 +20685,30 @@
       "estateId": "the-holborn",
       "estate": "The Holborn",
       "district": "西灣河",
+      "phase": null,
       "date": "2024-11-14",
-      "block": null,
+      "block": "A",
       "floor": "32",
       "unit": "A1",
       "address": "The Holborn 32樓 SA1室",
-      "priceHKD": 1730,
+      "priceHKD": 17300000,
       "saleableAreaSqft": 574,
       "saleableHkdPerSqft": 30139,
       "grossAreaSqft": null,
       "transactionKind": "registry",
       "source": "28Hse",
       "providerIds": [
-        "545805"
+        "545805",
+        "24111400350033"
       ],
       "sourceUrls": [
-        "https://www.28hse.com/estate/detail/The-Holborn-23699/history/blockno-1/unitid-545805"
+        "https://www.28hse.com/estate/detail/The-Holborn-23699/history/blockno-1/unitid-545805",
+        "https://hk.centanet.com/findproperty/transaction-detail/The-Holborn_24111400350033"
       ],
       "hasDiscrepancy": false,
       "sources": [
-        "28Hse"
+        "28Hse",
+        "中原 Centadata"
       ]
     },
     {
@@ -20792,33 +20960,6 @@
         "中原 Centadata"
       ],
       "phase": "2期"
-    },
-    {
-      "estateId": "the-holborn",
-      "estate": "The Holborn",
-      "district": "西灣河",
-      "date": "2024-10-28",
-      "block": "A",
-      "floor": "32",
-      "unit": "A1",
-      "address": "A座 32樓 SA1室",
-      "priceHKD": 17300000.0,
-      "saleableAreaSqft": 574,
-      "saleableHkdPerSqft": 30139,
-      "grossAreaSqft": null,
-      "transactionKind": "registry",
-      "source": "中原 Centadata",
-      "providerIds": [
-        "24111400350033"
-      ],
-      "sourceUrls": [
-        "https://hk.centanet.com/findproperty/transaction-detail/The-Holborn_24111400350033"
-      ],
-      "buildingCode": null,
-      "hasDiscrepancy": false,
-      "sources": [
-        "中原 Centadata"
-      ]
     },
     {
       "estateId": "metro-city",
@@ -28669,14 +28810,12 @@
     }
   ],
   "estateCounts": {
-    "metro-city": 527,
+    "metro-city": 530,
+    "tak-bo-garden": 117,
+    "the-holborn": 105,
     "hong-wah-court": 125,
-    "the-holborn": 106,
     "sun-sing-centre": 67,
-    "tak-bo-garden": 116,
     "metro-town": 86
   },
-  "updateErrors": [
-    "centaline: metro-city: HTTP Error 502: Bad Gateway"
-  ]
+  "updateErrors": []
 }

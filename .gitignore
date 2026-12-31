@@ -1,3 +1,10 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Headless Chrome profile for the 28Hse fetcher: holds session cookies and
+# must never be committed. The live profile lives outside the repo at
+# ~/.config/hk-transaction-dashboard/chrome-profile, but ignore it here too in
+# case anyone points the fetcher at a repo-local directory.
+chrome-profile/
+*.cookies

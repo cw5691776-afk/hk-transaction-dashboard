@@ -22,6 +22,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import hse28_browser  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG_PATH = ROOT / "config" / "estates.json"
 DATA_DIR = ROOT / "data"
@@ -234,6 +237,13 @@ def record_key(record: dict[str, Any]) -> str:
 
 
 def same_unit(a: dict[str, Any], b: dict[str, Any]) -> bool:
+    # A shared provider id identifies the same physical flat outright, no
+    # matter how the address fields were parsed: 28Hse's unit id is stable,
+    # while our own unit label can be mis-read ("SA1室" read as "A1").
+    a_ids = {str(i) for i in (a.get("providerIds") or []) if i}
+    b_ids = {str(i) for i in (b.get("providerIds") or []) if i}
+    if a_ids and b_ids and (a_ids & b_ids):
+        return True
     if normalize_text(a.get("estate") or "") != normalize_text(b.get("estate") or ""):
         return False
     # Estates with several phases (e.g. 新都城) reuse block numbers across
@@ -304,6 +314,86 @@ def date_close(a: str | None, b: str | None, days: int = 3) -> bool:
     return abs((da - db).days) <= days
 
 
+def _unit_key(record: dict[str, Any]) -> tuple:
+    """Identity of a physical unit, ignoring price.
+
+    Used to spot a stale row that describes the same flat as a freshly
+    fetched one but carries an unusable value (e.g. a mis-parsed price).
+
+    28Hse gives every flat a stable unit id, which is the only identifier
+    that survives a bad parse: the block/floor/unit fields can themselves be
+    mis-read (e.g. "SA1室" read as "A1"), while the id never changes. So
+    prefer the provider id and fall back to the positional fields.
+    """
+    provider_ids = [str(i) for i in (record.get("providerIds") or []) if i]
+    if provider_ids:
+        return (record.get("estateId"), "id", *sorted(provider_ids))
+    return (
+        record.get("estateId"),
+        "pos",
+        normalize_text(record.get("phase") or ""),
+        normalize_unit(record.get("block")),
+        normalize_unit(record.get("floor")),
+        normalize_unit(record.get("unit")),
+    )
+
+
+def implausible_price(record: dict[str, Any]) -> bool:
+    """True when a price was mis-parsed and cannot be a real transaction.
+
+    The signal is the price per saleable square foot: a flat in these
+    estates is never worth less than roughly HK$1,000 per saleable sqft.
+    A value of a few dollars per sqft means the parser mis-read the money
+    field (for example "$1,033 萬元" read as "$1,033").
+
+    The threshold is deliberately conservative. A genuinely odd-looking row
+    (say a cheap studio reported at a few hundred dollars per sqft) may be
+    the provider's own data quirk rather than our bug, so it is left alone:
+    this function must only catch values we know we mis-parsed.
+    """
+    price = record.get("priceHKD")
+    if not price:
+        return False
+    area = record.get("saleableAreaSqft")
+    if not area:
+        return False
+    return price / area < 100
+
+
+def repair_stale_records(
+    previous_records: list[dict[str, Any]], fresh_records: list[dict[str, Any]]
+) -> list[dict[str, Any]]:
+    """Drop stale rows that a fresh fetch supersedes.
+
+    The previous dataset is merged in to keep history, but a row whose value
+    was mis-parsed must not survive once the corrected row has been fetched.
+    Such a row is replaced by the fresh one rather than kept alongside it.
+    """
+    fresh_by_unit: dict[tuple, list[dict[str, Any]]] = {}
+    for record in fresh_records:
+        key = _unit_key(record)
+        if all(key):
+            fresh_by_unit.setdefault(key, []).append(record)
+
+    if not fresh_by_unit:
+        return previous_records
+
+    kept: list[dict[str, Any]] = []
+    repaired = 0
+    for record in previous_records:
+        key = _unit_key(record)
+        replacements = fresh_by_unit.get(key) if all(key) else None
+        if replacements and implausible_price(record):
+            # A fresh, correctly parsed row for the same flat exists: drop
+            # the stale one instead of carrying the bad value forward.
+            repaired += 1
+            continue
+        kept.append(record)
+    if repaired:
+        print(f"    dropped {repaired} stale row(s) superseded by fresh fetch", file=sys.stderr)
+    return kept
+
+
 def merge_provenance(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Merge overlapping provider records while preserving every source."""
     merged: list[dict[str, Any]] = []
@@ -324,13 +414,21 @@ def merge_provenance(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
             b_block = normalize_unit(record.get("block"))
             a_flat = normalize_unit(candidate.get("unit"))
             b_flat = normalize_unit(record.get("unit"))
+            # A shared provider id means both rows describe the same flat, so
+            # the flat label cannot be used to tell them apart: it may read
+            # "A1" on one side and "SA1" on the other purely because one of
+            # them was parsed badly.
+            shared_id = bool(
+                {str(i) for i in (candidate.get("providerIds") or []) if i}
+                & {str(i) for i in (record.get("providerIds") or []) if i}
+            )
             identifiers_complete = bool(a_floor and b_floor and a_block and b_block and a_flat and b_flat)
             if not identifiers_complete:
                 # Require exact agreement on every identifier both sides do
                 # provide, plus price/area agreement, before merging.
                 if a_block and b_block and a_block != b_block:
                     continue
-                if a_flat and b_flat and a_flat != b_flat:
+                if a_flat and b_flat and a_flat != b_flat and not shared_id:
                     continue
                 if a_floor and b_floor and a_floor != b_floor:
                     continue
@@ -491,6 +589,81 @@ def hse28_records(estate: dict[str, Any], max_pages: int = 4) -> list[dict[str, 
     return records
 
 
+def hse28_records_browser(estate: dict[str, Any], max_pages: int = 4) -> list[dict[str, Any]]:
+    """28Hse fetch via headless Chrome.
+
+    28Hse's bot wall rejects plain HTTP clients outright, so this path is the
+    only one that works. See scripts/hse28_browser.py for the details.
+    """
+    estate_id = estate.get("hse28", {}).get("estate_id")
+    if not estate_id:
+        return []
+    slug = f"{urllib.parse.quote(estate['name'])}-{estate_id}"
+    url = f"{HSE28_BASE}/{slug}/transaction"
+    page_urls = [
+        url if page_number == 1 else f"{url}/page-{page_number}"
+        for page_number in range(1, max_pages + 1)
+    ]
+    pages = hse28_browser.fetch_pages(page_urls)
+    records: list[dict[str, Any]] = []
+    for page_url, page in pages.items():
+        if not page:
+            continue
+        if hse28_browser.is_bot_wall(page):
+            print(
+                f"    hse28 bot wall served for {estate['name']} ({page_url})",
+                file=sys.stderr,
+            )
+            continue
+        records.extend(_hse28_parse_page(page, estate, url))
+    return records
+
+
+def hse28_records_all(estates: list[dict[str, Any]], max_pages: int = 4) -> list[dict[str, Any]]:
+    """Fetch 28Hse for every estate in one headless browser session.
+
+    One session for all pages is much faster than one per estate and makes
+    the bot wall far less likely to notice the traffic pattern.
+    """
+    page_plan: list[tuple[str, str]] = []  # (page_url, base url)
+    for estate in estates:
+        estate_id = estate.get("hse28", {}).get("estate_id")
+        if not estate_id:
+            continue
+        slug = f"{urllib.parse.quote(estate['name'])}-{estate_id}"
+        url = f"{HSE28_BASE}/{slug}/transaction"
+        for page_number in range(1, max_pages + 1):
+            page_url = url if page_number == 1 else f"{url}/page-{page_number}"
+            page_plan.append((page_url, url))
+
+    if not page_plan:
+        return []
+
+    fetched = hse28_browser.fetch_pages([page_url for page_url, _ in page_plan])
+    by_estate: dict[str, list[dict[str, Any]]] = {}
+    for (page_url, base_url), page in zip(page_plan, [fetched.get(p, "") for p, _ in page_plan]):
+        if not page:
+            continue
+        if hse28_browser.is_bot_wall(page):
+            print(f"    hse28 bot wall served for {page_url}", file=sys.stderr)
+            continue
+        for estate in estates:
+            estate_id = estate.get("hse28", {}).get("estate_id")
+            if not estate_id:
+                continue
+            slug = f"{urllib.parse.quote(estate['name'])}-{estate_id}"
+            if page_url.startswith(f"{HSE28_BASE}/{slug}/"):
+                by_estate.setdefault(estate["id"], []).extend(
+                    _hse28_parse_page(page, estate, base_url)
+                )
+                break
+
+    records: list[dict[str, Any]] = []
+    for estate in estates:
+        records.extend(by_estate.get(estate["id"], []))
+    return records
+
+
 def _hse28_parse_page(page: str, estate: dict[str, Any], url: str) -> list[dict[str, Any]]:
     records: list[dict[str, Any]] = []
     # 28Hse renders each deal as a table row with unit-id.
@@ -506,9 +679,12 @@ def _hse28_parse_page(page: str, estate: dict[str, Any], url: str) -> list[dict[
             continue
         date = date_match.group(1)
         kind = "registry" if "註冊處成交" in text else ("market" if "市場成交" in text else "unknown")
-        price_match = re.search(r"\$\s*[0-9]+(?:\.[0-9]+)?\s*萬", text)
+        # 28Hse writes prices like "$1,033 萬元": the thousands separator must
+        # be allowed inside the number, otherwise the 萬 form never matches and
+        # the fallback grabs "$1,033" (i.e. 1,033 dollars instead of 10.33M).
+        price_match = re.search(r"\$\s*[0-9][0-9,]*(?:\.[0-9]+)?\s*萬", text)
         if not price_match:
-            price_match = re.search(r"\$\s*[0-9,]+", text)
+            price_match = re.search(r"\$\s*[0-9][0-9,]*(?:\.[0-9]+)?", text)
         area_match = re.search(r"(實|建)\s*([0-9]+)\s*呎", text)
         unit_price_match = re.search(r"@\s*\$?\s*([0-9,]+)", text)
         address_match = re.search(
@@ -543,7 +719,11 @@ def _hse28_parse_page(page: str, estate: dict[str, Any], url: str) -> list[dict[
             # Blocks can be lettered (C座) or numbered (2座, 10座).
             block_match = re.search(r"(?:第)?([A-Z0-9]{1,3})\s*座", address, re.I)
             floor_match = re.search(r"([0-9]{1,2})\s*(?:樓|層)", address)
-            unit_match = re.search(r"([A-Z]?[0-9]{0,3})\s*(?:室|房)", address, re.I)
+            # A flat can carry more than one letter before the number, e.g.
+            # "SA1室" or "B12室"; a single-letter pattern would read "SA1" as
+            # "A1" and merge two different flats. Numeric-only units ("5室")
+            # are also common, so the digits-alone form must still match.
+            unit_match = re.search(r"([A-Z]{1,2}[0-9]{0,3}|[0-9]{1,3}|[A-Z])\s*(?:室|房)", address, re.I)
             if block_match:
                 block_name = block_match.group(1).upper()
             if floor_match:
@@ -664,7 +844,7 @@ def main() -> int:
 
     adapters = {
         "centaline": centaline_records,
-        "hse28": hse28_records,
+        "hse28": hse28_records_browser,
     }
     midland_token: str | None = None
     if "midland" in enabled:
@@ -679,12 +859,19 @@ def main() -> int:
             continue
         provider_records: list[dict[str, Any]] = []
         provider_errors: list[str] = []
-        for estate in estates:
+        if provider == "hse28":
+            # One headless browser session covers every 28Hse page.
             try:
-                provider_records.extend(adapter(estate))
-                time.sleep(0.8)
-            except Exception as exc:  # one estate/source failure must not kill the job
-                provider_errors.append(f"{estate['id']}: {exc}")
+                provider_records.extend(hse28_records_all(estates))
+            except Exception as exc:
+                provider_errors.append(str(exc))
+        else:
+            for estate in estates:
+                try:
+                    provider_records.extend(adapter(estate))
+                    time.sleep(0.8)
+                except Exception as exc:  # one estate/source failure must not kill the job
+                    provider_errors.append(f"{estate['id']}: {exc}")
         all_records.extend(provider_records)
         source_status[provider] = {
             "status": "ok" if provider_records and not provider_errors else ("warning" if provider_records else "failed"),
@@ -715,6 +902,15 @@ def main() -> int:
 
     previous = load_json(DATASET_PATH, {})
     previous_records = previous.get("records", []) if isinstance(previous, dict) else []
+    # A freshly fetched row supersedes a stale one describing the same flat
+    # whose value was mis-parsed; keep it out of the merge so the corrected
+    # value replaces it instead of appearing alongside it.
+    previous_records = repair_stale_records(previous_records, all_records)
+    # Re-consolidate the carried-over history on its own: earlier merges were
+    # decided with the old rules, so two rows that describe the same flat can
+    # still be sitting side by side. Merging the previous records with
+    # themselves collapses those leftovers.
+    previous_records = merge_provenance(previous_records)
     combined = merge_provenance(previous_records + all_records)
 
     by_estate: dict[str, list[dict[str, Any]]] = {}
