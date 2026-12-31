@@ -60,7 +60,10 @@
   .fp-modal-head strong{font-size:16px}
   .fp-modal-head span{font-size:12.5px;color:var(--muted)}
   .fp-modal-grid{overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px;padding:18px;align-content:start}
-  .fp-modal-view{flex:1;overflow:auto;display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px;background:#f8fafc}
+  /* display:grid beats the hidden attribute, so the gallery has to be
+     hidden explicitly or it keeps squeezing the drawing. */
+  .fp-modal-grid[hidden]{display:none}
+  .fp-modal-view{flex:1;overflow:auto;display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px;background:#f8fafc;min-height:0}
   .fp-modal-view[hidden]{display:none}
   .fp-modal-view img{max-width:100%;max-height:calc(94vh - 120px);width:auto;height:auto;background:#fff;object-fit:contain;border:1px solid var(--line);border-radius:6px;box-shadow:0 2px 12px rgba(15,23,42,.12)}
   .fp-modal-view.zoomed{overflow:auto;align-items:flex-start}
