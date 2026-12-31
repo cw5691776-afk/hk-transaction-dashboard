@@ -48,17 +48,25 @@
   .fp-info .fp-title{font-weight:600;display:block}
   .fp-info .fp-sub{color:var(--muted);font-size:11.5px;display:block;margin-top:2px}
   .fp-info .fp-src{color:var(--muted);font-size:11px;margin-top:3px;display:block}
-  .fp-modal{position:fixed;inset:0;background:rgba(15,23,42,.82);display:flex;align-items:center;justify-content:center;z-index:50;padding:24px}
+  /* Inside the modal the drawings are the main event, so the cards are
+     larger and the labels are set bigger to match. */
+  .fp-modal-grid .fp-thumb{aspect-ratio:auto;height:250px}
+  .fp-modal-grid .fp-info{padding:10px 12px;font-size:15px}
+  .fp-modal-grid .fp-info .fp-src{font-size:12.5px}
+  .fp-modal{position:fixed;inset:0;background:rgba(15,23,42,.82);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
   .fp-modal[hidden]{display:none}
-  .fp-modal-box{position:relative;background:#fff;border-radius:12px;max-width:min(1000px,94vw);max-height:88vh;display:flex;flex-direction:column;overflow:hidden}
+  .fp-modal-box{position:relative;background:#fff;border-radius:12px;width:min(1600px,98vw);max-height:94vh;display:flex;flex-direction:column;overflow:hidden}
   .fp-modal-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line)}
   .fp-modal-head strong{font-size:16px}
   .fp-modal-head span{font-size:12.5px;color:var(--muted)}
-  .fp-modal-grid{overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;padding:16px}
-  .fp-modal-view{flex:1;overflow:auto;display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px}
+  .fp-modal-grid{overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px;padding:18px;align-content:start}
+  .fp-modal-view{flex:1;overflow:auto;display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px;background:#f8fafc}
   .fp-modal-view[hidden]{display:none}
-  .fp-modal-view img{max-width:100%;background:#fff;object-fit:contain}
-  .fp-back{align-self:flex-start;font-size:13px;padding:5px 12px;border:1px solid var(--line);border-radius:7px;background:#fff;cursor:pointer}
+  .fp-modal-view img{max-width:100%;max-height:calc(94vh - 120px);width:auto;height:auto;background:#fff;object-fit:contain;border:1px solid var(--line);border-radius:6px;box-shadow:0 2px 12px rgba(15,23,42,.12)}
+  .fp-modal-view.zoomed{overflow:auto;align-items:flex-start}
+  .fp-modal-view.zoomed img{max-width:none;max-height:none;cursor:zoom-out}
+  .fp-back{align-self:flex-start;font-size:13px;padding:5px 12px;border:1px solid var(--line);border-radius:7px;background:#fff;cursor:pointer;position:sticky;top:0;z-index:1}
+  .fp-hint{font-size:12.5px;color:var(--muted)}
   .fp-modal .fp-close{position:absolute;top:8px;right:12px;color:var(--muted);font-size:28px;line-height:1;background:none;border:none;cursor:pointer;z-index:2}
   .fp-modal .fp-close:hover{color:var(--accent)}
   .jump{display:flex;gap:8px;flex-wrap:wrap;margin:9px 0 11px}
@@ -329,7 +337,7 @@ function openFpModal(estateId,phase,block){
         <button class="fp-close" aria-label="關閉">&times;</button>
         <div class="fp-modal-head"><strong id="fpModalTitle"></strong><span id="fpModalMeta"></span></div>
         <div class="fp-modal-grid" id="fpModalGrid"></div>
-        <div class="fp-modal-view" id="fpModalView" hidden><img id="fpModalImg" alt="平面圖"><button class="fp-back">← 返回列表</button></div>
+        <div class="fp-modal-view" id="fpModalView" hidden><img id="fpModalImg" alt="平面圖"><div class="fp-hint">點擊圖片可放大／縮小查看細節</div><button class="fp-back">← 返回列表</button></div>
       </div>`;
     document.body.appendChild(modal);
     modal.addEventListener("click",e=>{
@@ -337,6 +345,12 @@ function openFpModal(estateId,phase,block){
       if(e.target.classList.contains("fp-back")){
         document.getElementById("fpModalView").hidden=true;
         document.getElementById("fpModalGrid").hidden=false;
+        document.getElementById("fpModalView").classList.remove("zoomed");
+      }
+      // Clicking the drawing itself toggles a full-size view, which is what
+      // makes the small labels on a floor plan readable.
+      if(e.target.id==="fpModalImg"){
+        document.getElementById("fpModalView").classList.toggle("zoomed");
       }
     });
   }
@@ -359,6 +373,7 @@ function openFpModal(estateId,phase,block){
     card.querySelector(".fp-thumb").addEventListener("click",()=>{
       document.getElementById("fpModalImg").src=p.imageUrl;
       document.getElementById("fpModalImg").alt=p.title||"平面圖";
+      document.getElementById("fpModalView").classList.remove("zoomed");
       document.getElementById("fpModalGrid").hidden=true;
       document.getElementById("fpModalView").hidden=false;
     });
