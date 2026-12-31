@@ -346,10 +346,20 @@ def main() -> int:
         except json.JSONDecodeError:
             manual_plans = []
     known_images = {plan.get("imageUrl") for plan in unique}
+    seen_sitemap: set[tuple[str, str]] = set()
     for plan in manual_plans:
-        if plan.get("imageUrl") not in known_images:
-            unique.append(plan)
-            known_images.add(plan.get("imageUrl"))
+        # A site map is filed against every block, so the same image appears
+        # several times on purpose; key those on estate and block instead of
+        # on the image alone, or all but the first would be dropped.
+        if plan.get("kind") == "SITEMAP":
+            key = (str(plan.get("estateId") or ""), str(plan.get("block") or ""))
+            if key in seen_sitemap:
+                continue
+            seen_sitemap.add(key)
+        elif plan.get("imageUrl") in known_images:
+            continue
+        unique.append(plan)
+        known_images.add(plan.get("imageUrl"))
 
     by_estate: dict[str, int] = {}
     blocks_by_estate: dict[str, set[str]] = {}
