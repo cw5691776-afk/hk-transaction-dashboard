@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-20T07:26:13+00:00",
- "planCount": 136,
+ "generatedAt": "2026-12-31T03:37:19+00:00",
+ "planCount": 137,
  "estateCounts": {
-  "得寶花園": 19,
+  "得寶花園": 20,
   "康華苑": 13,
   "新成中心": 6,
   "The Holborn": 18,
@@ -18,6 +18,23 @@
   "都會軒": 2
  },
  "plans": [
+  {
+   "provider": "美聯 Midland",
+   "estateId": "tak-bo-garden",
+   "estate": "得寶花園",
+   "phase": null,
+   "phaseId": null,
+   "block": "A",
+   "blockId": "B000002651",
+   "floorFrom": null,
+   "floorTo": null,
+   "floorDesc": "-",
+   "title": "A座",
+   "kind": "BUILDING",
+   "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240628&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F651%2FBB000002651_2.jpg",
+   "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240628&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F651%2FBB000002651_2.jpg",
+   "sourceUrl": "https://www.midland.com.hk/zh-hk/estate/E00515"
+  },
   {
    "provider": "美聯 Midland",
    "estateId": "tak-bo-garden",
@@ -50,23 +67,6 @@
    "kind": "BUILDING",
    "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100704241018&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F651%2FBB000002651_4.jpg",
    "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100704241018&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F651%2FBB000002651_4.jpg",
-   "sourceUrl": "https://www.midland.com.hk/zh-hk/estate/E00515"
-  },
-  {
-   "provider": "美聯 Midland",
-   "estateId": "tak-bo-garden",
-   "estate": "得寶花園",
-   "phase": null,
-   "phaseId": null,
-   "block": "A",
-   "blockId": "B000002651",
-   "floorFrom": null,
-   "floorTo": null,
-   "floorDesc": "-",
-   "title": "A座",
-   "kind": "BUILDING",
-   "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240628&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F651%2FBB000002651_2.jpg",
-   "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240628&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F651%2FBB000002651_2.jpg",
    "sourceUrl": "https://www.midland.com.hk/zh-hk/estate/E00515"
   },
   {
@@ -111,23 +111,6 @@
    "phaseId": null,
    "block": "C",
    "blockId": "B000002654",
-   "floorFrom": "6",
-   "floorTo": "40",
-   "floorDesc": "6/F-40/F",
-   "title": "C座 6/F-40/F",
-   "kind": "BUILDING",
-   "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100704241050&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F654%2FBB000002654_2.jpg",
-   "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100704241050&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F654%2FBB000002654_2.jpg",
-   "sourceUrl": "https://www.midland.com.hk/zh-hk/estate/E00515"
-  },
-  {
-   "provider": "美聯 Midland",
-   "estateId": "tak-bo-garden",
-   "estate": "得寶花園",
-   "phase": null,
-   "phaseId": null,
-   "block": "C",
-   "blockId": "B000002654",
    "floorFrom": null,
    "floorTo": null,
    "floorDesc": "-",
@@ -143,15 +126,15 @@
    "estate": "得寶花園",
    "phase": null,
    "phaseId": null,
-   "block": "D",
-   "blockId": "B000002655",
+   "block": "C",
+   "blockId": "B000002654",
    "floorFrom": "6",
    "floorTo": "40",
    "floorDesc": "6/F-40/F",
-   "title": "D座 6/F-40/F",
+   "title": "C座 6/F-40/F",
    "kind": "BUILDING",
-   "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100703241025&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F655%2FBB000002655_2.jpg",
-   "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100703241025&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F655%2FBB000002655_2.jpg",
+   "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100704241050&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F654%2FBB000002654_2.jpg",
+   "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100704241050&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F654%2FBB000002654_2.jpg",
    "sourceUrl": "https://www.midland.com.hk/zh-hk/estate/E00515"
   },
   {
@@ -169,6 +152,23 @@
    "kind": "BUILDING",
    "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240618&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F655%2FBB000002655_1.jpg",
    "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240618&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F655%2FBB000002655_1.jpg",
+   "sourceUrl": "https://www.midland.com.hk/zh-hk/estate/E00515"
+  },
+  {
+   "provider": "美聯 Midland",
+   "estateId": "tak-bo-garden",
+   "estate": "得寶花園",
+   "phase": null,
+   "phaseId": null,
+   "block": "D",
+   "blockId": "B000002655",
+   "floorFrom": "6",
+   "floorTo": "40",
+   "floorDesc": "6/F-40/F",
+   "title": "D座 6/F-40/F",
+   "kind": "BUILDING",
+   "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100703241025&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F655%2FBB000002655_2.jpg",
+   "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100703241025&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F655%2FBB000002655_2.jpg",
    "sourceUrl": "https://www.midland.com.hk/zh-hk/estate/E00515"
   },
   {
@@ -252,8 +252,8 @@
    "floorDesc": "-",
    "title": "G座",
    "kind": "BUILDING",
-   "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240614&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F657%2FBB000002657_1.jpg",
-   "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240614&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F657%2FBB000002657_1.jpg",
+   "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240654&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F657%2FBB000002657_2.jpg",
+   "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240654&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F657%2FBB000002657_2.jpg",
    "sourceUrl": "https://www.midland.com.hk/zh-hk/estate/E00515"
   },
   {
@@ -315,13 +315,13 @@
    "phaseId": null,
    "block": "F",
    "blockId": "B000003261",
-   "floorFrom": "6",
-   "floorTo": "33",
-   "floorDesc": "6/F-33/F",
-   "title": "F座 6/F-33/F",
+   "floorFrom": null,
+   "floorTo": null,
+   "floorDesc": "-",
+   "title": "F座",
    "kind": "BUILDING",
-   "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100704241018&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F261%2FBB000003261_2.jpg",
-   "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100704241018&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F261%2FBB000003261_2.jpg",
+   "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240632&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F261%2FBB000003261_1.jpg",
+   "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240632&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F261%2FBB000003261_1.jpg",
    "sourceUrl": "https://www.midland.com.hk/zh-hk/estate/E00515"
   },
   {
@@ -332,13 +332,13 @@
    "phaseId": null,
    "block": "F",
    "blockId": "B000003261",
-   "floorFrom": null,
-   "floorTo": null,
-   "floorDesc": "-",
-   "title": "F座",
+   "floorFrom": "6",
+   "floorTo": "33",
+   "floorDesc": "6/F-33/F",
+   "title": "F座 6/F-33/F",
    "kind": "BUILDING",
-   "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240632&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F261%2FBB000003261_1.jpg",
-   "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2009063006240632&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F261%2FBB000003261_1.jpg",
+   "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100704241018&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F261%2FBB000003261_2.jpg",
+   "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016100704241018&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F261%2FBB000003261_2.jpg",
    "sourceUrl": "https://www.midland.com.hk/zh-hk/estate/E00515"
   },
   {
@@ -2329,6 +2329,23 @@
    "imageUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016093006240911&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F299%2FBB000053299_7.jpg",
    "thumbnailUrl": "https://wm-cdn.midland.com.hk/img_wm_revamp.php?wm=mr&v=2016093006240911&src=http%3A%2F%2Fimg.midland.com.hk%2Ffloorplan_db%2Fbuilding%2F299%2FBB000053299_7.jpg",
    "sourceUrl": "https://www.midland.com.hk/zh-hk/estate/E000000517"
+  },
+  {
+   "provider": "富誠地產 Fullmark",
+   "estateId": "tak-bo-garden",
+   "estate": "得寶花園",
+   "phase": null,
+   "phaseId": null,
+   "block": null,
+   "blockId": null,
+   "floorFrom": null,
+   "floorTo": null,
+   "floorDesc": "-",
+   "title": "屋苑位置圖（全部座數）",
+   "kind": "SITEMAP",
+   "imageUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/images/floorplans/tak-bo-garden-site-map.jpg",
+   "thumbnailUrl": "https://cw5691776-afk.github.io/hk-transaction-dashboard/images/floorplans/tak-bo-garden-site-map-thumb.jpg",
+   "sourceUrl": "https://www.fullmark.hk/admin/floorplan_images/afa31896.jpg"
   }
  ],
  "errors": []

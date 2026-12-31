@@ -336,6 +336,21 @@ def main() -> int:
         seen_drawing.add(drawing_key)
         unique.append(plan)
 
+    # Manually supplied plans (site maps, hand-picked drawings) live in a
+    # separate file so a rebuild of the scraped set cannot drop them.
+    manual_path = DATA_DIR / "floorplans-manual.json"
+    manual_plans: list[dict] = []
+    if manual_path.exists():
+        try:
+            manual_plans = json.loads(manual_path.read_text(encoding="utf-8")).get("plans", [])
+        except json.JSONDecodeError:
+            manual_plans = []
+    known_images = {plan.get("imageUrl") for plan in unique}
+    for plan in manual_plans:
+        if plan.get("imageUrl") not in known_images:
+            unique.append(plan)
+            known_images.add(plan.get("imageUrl"))
+
     by_estate: dict[str, int] = {}
     blocks_by_estate: dict[str, set[str]] = {}
     for plan in unique:
