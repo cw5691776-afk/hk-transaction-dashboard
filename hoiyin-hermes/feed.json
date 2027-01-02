@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T10:34:24.153136+08:00",
+  "generatedAt": "2027-01-02T14:08:15.088336+08:00",
   "timezone": "Asia/Hong_Kong",
   "generator": "hoiyin-updater",
   "baseline": false,
@@ -24,7 +24,7 @@
       "fetched": 681,
       "kept": 457,
       "error": null,
-      "fetchedAt": "2027-01-02T10:34:24.153136+08:00"
+      "fetchedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "id": "kktix",
@@ -33,7 +33,7 @@
       "fetched": 11,
       "kept": 1,
       "error": null,
-      "fetchedAt": "2027-01-02T10:34:24.153136+08:00"
+      "fetchedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "id": "manual",
@@ -42,7 +42,7 @@
       "fetched": 12,
       "kept": 12,
       "error": null,
-      "fetchedAt": "2027-01-02T10:34:24.153136+08:00"
+      "fetchedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "id": "jsonld",
@@ -51,7 +51,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2027-01-02T10:34:24.153136+08:00"
+      "fetchedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "id": "hktb",
@@ -60,7 +60,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2027-01-02T10:34:24.153136+08:00"
+      "fetchedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "id": "macpherson",
@@ -96,7 +96,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2027-01-02T10:34:24.153136+08:00"
+      "fetchedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "id": "hkticketing",
@@ -105,7 +105,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2027-01-02T10:34:24.153136+08:00"
+      "fetchedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "id": "ticketflap",
@@ -114,7 +114,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2027-01-02T10:34:24.153136+08:00"
+      "fetchedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "id": "urbtix",
@@ -123,7 +123,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2027-01-02T10:34:24.153136+08:00"
+      "fetchedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "id": "westk",
@@ -132,7 +132,7 @@
       "fetched": 0,
       "kept": 0,
       "error": null,
-      "fetchedAt": "2027-01-02T10:34:24.153136+08:00"
+      "fetchedAt": "2027-01-02T14:08:15.088336+08:00"
     }
   ],
   "events": [
@@ -429,7 +429,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001831001"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001831001"
     },
     {
@@ -606,7 +606,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001883003"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001883003"
     },
     {
@@ -9387,7 +9387,7 @@
           "id": "lcsd-lcsd:188468-4"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Ballot_Announcement_HU26ANDY_tc.pdf"
     },
     {
@@ -20847,38 +20847,32 @@
         {
           "start": "2027-01-18T19:30:00",
           "end": "2027-01-18T19:30:00",
-          "precision": "datetime",
-          "status": "sold_out"
+          "precision": "datetime"
         },
         {
           "start": "2027-01-19T19:30:00",
           "end": "2027-01-19T19:30:00",
-          "precision": "datetime",
-          "status": "sold_out"
+          "precision": "datetime"
         },
         {
           "start": "2027-01-20T19:30:00",
           "end": "2027-01-20T19:30:00",
-          "precision": "datetime",
-          "status": "sold_out"
+          "precision": "datetime"
         },
         {
           "start": "2027-01-22T19:30:00",
           "end": "2027-01-22T19:30:00",
-          "precision": "datetime",
-          "status": "sold_out"
+          "precision": "datetime"
         },
         {
           "start": "2027-01-23T19:30:00",
           "end": "2027-01-23T19:30:00",
-          "precision": "datetime",
-          "status": "sold_out"
+          "precision": "datetime"
         },
         {
           "start": "2027-01-24T19:30:00",
           "end": "2027-01-24T19:30:00",
-          "precision": "datetime",
-          "status": "sold_out"
+          "precision": "datetime"
         }
       ],
       "onSale": {
@@ -20897,7 +20891,7 @@
           "en": "HK$680 / 980 / 1,280 / 1,680"
         }
       },
-      "ticketUrl": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690065",
+      "ticketUrl": null,
       "detailUrl": "https://www.kaitaksportspark.com.hk/tc/events-tickets/prudential-presents-aura-tour-joey-yung",
       "aboutHtml": "<p>等足7年！容祖兒明年1月登陸啟德主場館開騷<br>全新演唱會命名《AURA》<br>二十多年台上台下互相照亮　共同成就今日的《AURA》</p>\n<p>《保誠保險呈獻AURA容祖兒演唱會》<br>主辦：EEG 英皇娛樂<br>冠名贊助：保誠保險<br>優先訂票：中銀銀聯信用卡、港澳銀聯信用卡及內地銀聯信用卡借記卡&nbsp;<br>率先發售：Trip.com Group<br>贊助：英皇鐘錶珠寶、英皇金融、國泰、百老滙、OASIS<br>麥麥支持：麥當勞&nbsp;<br>容光綻放：叱咤903&nbsp;<br>票務平台：快達票 HK Ticketing、大麥<br>場地：啟德體育園</p>\n<p>【演唱會詳情】<br>日期：2027年1月18、19、22至24日<br>時間：19:30<br>地點：啟德主場館<br>票價^：HK$ 1,680 / 1,280 / 980 / 680<br>^票價不包括顧客服務費。</p>\n<p>【優先訂票】<br>11月9日12:00 - 中銀銀聯信用卡<br>11月10日12:00 - 港澳銀聯信用卡及內地銀聯信用卡借記卡</p>\n<p>【率先發售】<br>11月12日12:00 - Trip.com Group</p>\n<p>【公開發售】<br>11月13日12:00 - 快達票HK Ticketing、大麥</p>\n<p>【1月19及24日加場門票公開發售】<br>11月18日12:00 - 快達票HK Ticketing、大麥</p>\n<p>【1月20日終極加場門票公開發售】<br>11月25日12:00 - 快達票HK Ticketing、大麥</p>",
       "sourceUpdatedAt": null,
@@ -20923,103 +20917,7 @@
       "sources": [
         "kaitak"
       ],
-      "crossChecked": false,
-      "saleArrangements": [
-        {
-          "name": {
-            "zh-HK": "中銀銀聯信用卡優先訂票（帶銀聯標識的港澳及內地中國銀行信用卡）",
-            "en": "BOC UnionPay Credit Card Priority Booking（Hong Kong, Macau and Mainland BOC Credit Card with UnionPay logo"
-          },
-          "status": "sold_out",
-          "start": "2026-11-09T12:00:00+08:00",
-          "end": "2026-11-09T23:59:00+08:00",
-          "note": {
-            "zh-HK": "優先訂票票價：\n標準門票 (地面座位)：HK$1680\n標準門票 (看台座位)：HK$1680 / HK$1280 / HK$980 / HK$680\n部分視線受阻(看台座位)： HK$680\n*不論票價及場次，每次交易可購買單場同票價最多4張門票；且同一筆交易內只供選購同場次及同票價的最多 4 張門票。\n(按此細閱此優先訂票的條款及細則)",
-            "en": "Priority Booking Ticket Price:\nStandard (Seat on Floor):HK$1680\nStandard (Seat on Riser): HK$1680 / HK$1280 / HK$980 / HK$680\nRestricted View (Seat on Riser): HK$680\n*Each transaction is limited to purchase a maximum of 4 tickets in same ticket category and same show.\n(Click HERE for detailed Term and Condition of the BOC UnionPay Priority Booking)"
-          },
-          "statusLabel": {
-            "zh-HK": "已售罄",
-            "en": "Sold out"
-          },
-          "id": "hkt-50000001690065-1",
-          "source": "hkticketing",
-          "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690065"
-        },
-        {
-          "name": {
-            "zh-HK": "銀聯卡UnionPay Card優先訂票（港澳銀聯信用卡及內地銀聯信用卡/借記卡）",
-            "en": "UnionPay Card Priority Booking（Hong Kong and Macau UnionPay Credit Cards and Mainland UnionPay Credit and Debit Cards）"
-          },
-          "status": "sold_out",
-          "start": "2026-11-10T12:00:00+08:00",
-          "end": "2026-11-10T23:59:00+08:00",
-          "note": {
-            "zh-HK": "優先訂票票價：\n標準門票 (地面座位)：HK$1680\n標準門票 (看台座位)：HK$1680 / HK$1280 / HK$980 / HK$680\n部分視線受阻(看台座位)： HK$680\n*不論票價及場次，每次交易可購買單場同票價最多4張門票；且同一筆交易內只供選購同場次及同票價的最多 4 張門票。\n(按此細閱此優先訂票的條款及細則)",
-            "en": "Priority Booking Ticket Price:\nStandard (Seat on Floor):HK$1680\nStandard (Seat on Riser): HK$1680 / HK$1280 / HK$980 / HK$680\nRestricted View (Seat on Riser): HK$680\n*Each transaction is limited to purchase a maximum of 4 tickets in same ticket category and same show.\n(Click HERE for detailed Term and Condition of the UnionPay Card Priority Booking)"
-          },
-          "statusLabel": {
-            "zh-HK": "已售罄",
-            "en": "Sold out"
-          },
-          "id": "hkt-50000001690065-2",
-          "source": "hkticketing",
-          "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690065"
-        },
-        {
-          "name": {
-            "zh-HK": "公開發售",
-            "en": "General Public Sale"
-          },
-          "status": "sold_out",
-          "start": "2026-11-13T12:00:00+08:00",
-          "end": null,
-          "windows": [
-            {
-              "label": {
-                "zh-HK": "2026年11月13日 (星期五) 中午12時 [已售罄]",
-                "en": "2026年11月13日 (星期五) 中午12時 [已售罄]"
-              },
-              "status": "sold_out",
-              "start": "2026-11-13T12:00:00+08:00",
-              "end": null
-            },
-            {
-              "label": {
-                "zh-HK": "2026年11月18日 (星期三) 中午12時 (加場場次 1月19日及1月24日) [已售罄]",
-                "en": "2026年11月18日 (星期三) 中午12時 (加場場次 1月19日及1月24日) [已售罄]"
-              },
-              "status": "sold_out",
-              "start": "2026-11-18T12:00:00+08:00",
-              "end": null
-            },
-            {
-              "label": {
-                "zh-HK": "2026年11月25日 (星期三) 中午12時 (加場場次 1月20日) [已售罄]",
-                "en": "2026年11月25日 (星期三) 中午12時 (加場場次 1月20日) [已售罄]"
-              },
-              "status": "sold_out",
-              "start": "2026-11-25T12:00:00+08:00",
-              "end": null
-            }
-          ],
-          "note": {
-            "zh-HK": "",
-            "en": "*Each transaction is limited to purchase a maximum of 6 tickets in same ticket category and same show."
-          },
-          "statusLabel": {
-            "zh-HK": "已售罄",
-            "en": "Sold out"
-          },
-          "id": "hkt-50000001690065-3",
-          "source": "hkticketing",
-          "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690065"
-        }
-      ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
-      "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690065",
-      "saleArrangementNote": {
-        "zh-HK": "*不論票價及場次，每次交易可購買單場同票價最多6張門票；且同一筆交易內只供選購同場次及同票價的最多 6 張門票。"
-      }
+      "crossChecked": false
     },
     {
       "id": "lcsd:190584",
@@ -21563,7 +21461,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690065"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690065",
       "saleArrangementNote": {
         "zh-HK": "*不論票價及場次，每次交易可購買單場同票價最多6張門票；且同一筆交易內只供選購同場次及同票價的最多 6 張門票。"
@@ -22389,7 +22287,7 @@
           "id": "lcsd-lcsd:190535-4"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Announcement_HU27GT_tc.pdf"
     },
     {
@@ -27574,7 +27472,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001719001"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001719001"
     },
     {
@@ -27729,7 +27627,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001719001"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001719001"
     },
     {
@@ -31729,7 +31627,7 @@
           "id": "lcsd-lcsd:190409-2"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Announcement_HU27CKF_tc2.pdf",
       "statusNote": {
         "zh-HK": "主辦方官方公布：原定三場（2月6至8日）已於2026年11月24日公售時售罄，加場兩場（2月9、10日）亦已於11月30日公售當日售罄。",
@@ -39436,7 +39334,7 @@
           "id": "lcsd-lcsd:191462-1"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://www.lcsd.gov.hk/en/hkc/common/images/2026/Announcement_HU27LNS_tc.pdf"
     },
     {
@@ -42934,7 +42832,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001297002"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001297002",
       "saleArrangementNote": {
         "zh-HK": "是次門票發售每註冊賬戶不論銷售階段最多可購買每場次 ４ 張門票；且同一筆交易內只供選購同場次及同票價的最多 ４ 張門票。"
@@ -44966,7 +44864,7 @@
           "registration": false
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://www.kaitaksportspark.com.hk/tc/events-tickets/cathay-hsbc-hong-kong-sevens-2027"
     },
     {
@@ -45163,7 +45061,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001845001"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001845001"
     },
     {
@@ -45304,7 +45202,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001845001"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001845001"
     },
     {
@@ -45490,7 +45388,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001587007"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://g-assets.maitix.com/50000001587007/hkt.hkticketing.com_ItemDetail_pro_Project_m_50000001587007_1.json"
     },
     {
@@ -45828,7 +45726,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001647003"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001647003",
       "saleArrangementNote": {
         "zh-HK": "是次門票發售不論票價及場次，每次交易可購買單場同票價最多 6 張門票；且同一筆交易內只供選購同場次及同票價的最多 6 張門票。"
@@ -45997,7 +45895,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001831001"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001831001",
       "finished": true,
       "endedAt": "2026-12-27"
@@ -46281,7 +46179,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001701057"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001701057",
       "finished": true,
       "endedAt": "2026-12-20"
@@ -46426,7 +46324,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690023"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001690023",
       "finished": true,
       "endedAt": "2026-12-13"
@@ -46941,7 +46839,7 @@
           "url": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001506002"
         }
       ],
-      "saleArrangementUpdatedAt": "2027-01-02T10:34:24.153136+08:00",
+      "saleArrangementUpdatedAt": "2027-01-02T14:08:15.088336+08:00",
       "saleArrangementSource": "https://hkt.hkticketing.com/#/allEvents/detail?projectId=50000001506002",
       "saleArrangementNote": {
         "zh-HK": "*每註冊賬戶最多可購買 4 張門票；且同一筆交易內只供選購同場次及同票價的最多 4 張門票。"
@@ -47023,78 +46921,6 @@
   ],
   "changes": [
     {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192218",
-      "summary": {
-        "zh-HK": "新節目：芭蕾舞班",
-        "en": "New listing: Ballet Classes"
-      },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192182",
-      "summary": {
-        "zh-HK": "新節目：小蜜蜂兒童畫班",
-        "en": "New listing: Bee's Drawing Classes"
-      },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192205",
-      "summary": {
-        "zh-HK": "新節目：舞蹈訓練班",
-        "en": "New listing: Dance Training Classes"
-      },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192202",
-      "summary": {
-        "zh-HK": "新節目：舞蹈訓練班",
-        "en": "New listing: Dance Training Classes"
-      },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192243",
-      "summary": {
-        "zh-HK": "新節目：舞蹈訓練班",
-        "en": "New listing: Dance Training Classes"
-      },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
-    },
-    {
-      "type": "schedule",
-      "also": [
-        "schedule"
-      ],
-      "eventId": "lcsd:188468",
-      "summary": {
-        "zh-HK": "演出時間有變：宏利保險隆重呈獻 About Life 劉德華巡迴演唱會－香港站",
-        "en": "Schedule changed: Manulife Proudly Presents About Life Andy Lau The Tour - Hong Kong"
-      },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
-    },
-    {
       "type": "schedule",
       "also": [
         "schedule",
@@ -47105,43 +46931,91 @@
         "zh-HK": "演出時間有變：保誠保險呈獻 AURA 容祖兒演唱會",
         "en": "Schedule changed: 保誠保險呈獻 AURA 容祖兒演唱會"
       },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
-      "type": "schedule",
+      "type": "removed",
       "also": [
-        "schedule"
+        "removed"
       ],
-      "eventId": "lcsd:190535",
+      "eventId": "lcsd:192203",
       "summary": {
-        "zh-HK": "演出時間有變：OnLux 呈獻 湯令山 Coliseum 演唱會2027",
-        "en": "Schedule changed: OnLux presents Gareth. T Coliseum Live 2027"
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
-      "type": "new",
+      "type": "removed",
       "also": [
-        "new"
+        "removed"
       ],
-      "eventId": "lcsd:192601",
+      "eventId": "lcsd:192239",
       "summary": {
-        "zh-HK": "新節目：時光列車 Sing a Song",
-        "en": "New listing: 時光列車 Sing a Song"
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
-      "type": "new",
+      "type": "removed",
       "also": [
-        "new"
+        "removed"
       ],
-      "eventId": "lcsd:192542",
+      "eventId": "lcsd:192224",
       "summary": {
-        "zh-HK": "新節目：《關公月下釋貂蟬》",
-        "en": "New listing: Guan Yu's Moonlit Release of Du Sim"
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
       },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:192240",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:192204",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:192206",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:192207",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "type": "removed",
@@ -47153,7 +47027,7 @@
         "zh-HK": "節目唔再出現喺公開資料：MINHO CONCERT <MEAN : of feral> in HONG KONG",
         "en": "No longer in the public feed: MINHO CONCERT <MEAN : of feral> in HONG KONG"
       },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "type": "removed",
@@ -47165,7 +47039,7 @@
         "zh-HK": "節目唔再出現喺公開資料：《The Elements Live Concert 2027》",
         "en": "No longer in the public feed: Multi"
       },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "type": "removed",
@@ -47177,7 +47051,7 @@
         "zh-HK": "節目唔再出現喺公開資料：樂信呈獻 林子祥 葉蒨文 白頭到老《WE ARE ONE》 ENCORE - HONG KONG",
         "en": "No longer in the public feed: Lam Sally"
       },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "type": "removed",
@@ -47189,7 +47063,7 @@
         "zh-HK": "節目唔再出現喺公開資料：《朱咪咪「又嚟開」慈善演唱會》",
         "en": "No longer in the public feed: Mimi Chu"
       },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "type": "removed",
@@ -47201,7 +47075,7 @@
         "zh-HK": "節目唔再出現喺公開資料：《 SEASON 4 Live Concert 四季共弦演唱會 》",
         "en": "No longer in the public feed: Multi"
       },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "type": "removed",
@@ -47213,7 +47087,7 @@
         "zh-HK": "節目唔再出現喺公開資料：BTS WORLD TOUR 'ARIRANG' IN HONG KONG",
         "en": "No longer in the public feed: BTS WORLD TOUR 'ARIRANG' IN HONG KONG"
       },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "type": "removed",
@@ -47225,10 +47099,191 @@
         "zh-HK": "節目唔再出現喺公開資料：Bruno Mars - The Romantic Tour",
         "en": "No longer in the public feed: Bruno Mars - The Romantic Tour"
       },
-      "detectedAt": "2027-01-02T10:34:24.153136+08:00"
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
     }
   ],
   "recentChanges": [
+    {
+      "type": "schedule",
+      "also": [
+        "schedule",
+        "ticket_url"
+      ],
+      "eventId": "kaitak:165",
+      "summary": {
+        "zh-HK": "演出時間有變：保誠保險呈獻 AURA 容祖兒演唱會",
+        "en": "Schedule changed: 保誠保險呈獻 AURA 容祖兒演唱會"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:192203",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:192239",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:192224",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:192240",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Dance Training Classes"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:192204",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:192206",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "lcsd:192207",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：舞蹈訓練班",
+        "en": "No longer in the public feed: Various Dance Classes"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "macstadium:mxhede11",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：MINHO CONCERT <MEAN : of feral> in HONG KONG",
+        "en": "No longer in the public feed: MINHO CONCERT <MEAN : of feral> in HONG KONG"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "patotix:92",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：《The Elements Live Concert 2027》",
+        "en": "No longer in the public feed: Multi"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "patotix:91",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：樂信呈獻 林子祥 葉蒨文 白頭到老《WE ARE ONE》 ENCORE - HONG KONG",
+        "en": "No longer in the public feed: Lam Sally"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "patotix:90",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：《朱咪咪「又嚟開」慈善演唱會》",
+        "en": "No longer in the public feed: Mimi Chu"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "patotix:89",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：《 SEASON 4 Live Concert 四季共弦演唱會 》",
+        "en": "No longer in the public feed: Multi"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "kaitak:136",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：BTS WORLD TOUR 'ARIRANG' IN HONG KONG",
+        "en": "No longer in the public feed: BTS WORLD TOUR 'ARIRANG' IN HONG KONG"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
+    {
+      "type": "removed",
+      "also": [
+        "removed"
+      ],
+      "eventId": "kaitak:155",
+      "summary": {
+        "zh-HK": "節目唔再出現喺公開資料：Bruno Mars - The Romantic Tour",
+        "en": "No longer in the public feed: Bruno Mars - The Romantic Tour"
+      },
+      "detectedAt": "2027-01-02T14:08:15.088336+08:00"
+    },
     {
       "type": "new",
       "also": [
@@ -49455,186 +49510,6 @@
         "en": "New listing: \"PEONY ‧ DREAM, LOVE BEYOND DEATH\""
       },
       "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192519",
-      "summary": {
-        "zh-HK": "新節目：名曲粵韻獻知音",
-        "en": "New listing: Cantonese Operatic Songs Concert"
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192429",
-      "summary": {
-        "zh-HK": "新節目：雛星融匯振梨園《經典名劇雙中篇》",
-        "en": "New listing: Cantonese Opera Excerpts"
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192570",
-      "summary": {
-        "zh-HK": "新節目：第10屆名門音樂演奏會",
-        "en": "New listing: 10th Royal Music Concert"
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "updated",
-      "also": [
-        "updated"
-      ],
-      "eventId": "lcsd:190668",
-      "summary": {
-        "zh-HK": "節目資料有更新：第五十五屆香港藝術節：傑登 · 伊積 – 祖高與蒙特利爾交響樂團",
-        "en": "Listing updated: The 55th Hong Kong Arts Festival: Jaeden Izik – Dzurko with the Orchestre symphonique de Montréal"
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192554",
-      "summary": {
-        "zh-HK": "新節目：2027香港藝術節–九龍倉集團榮譽贊助深空同遊：《世外》",
-        "en": "New listing: 2027 Hong Kong Arts Festival - The Wharf Group Proudly Sponsors Deep Space Hong Kong: \"Another World\""
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192574",
-      "summary": {
-        "zh-HK": "新節目：2027香港藝術節–九龍倉集團榮譽贊助深空同遊：《全民遊樂場》",
-        "en": "New listing: 2027 Hong Kong Arts Festival - The Wharf Group Proudly Sponsors Deep Space Hong Kong: \"Game On\""
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192557",
-      "summary": {
-        "zh-HK": "新節目：2027香港藝術節–九龍倉集團榮譽贊助深空同遊：《島與群島》",
-        "en": "New listing: 2027 Hong Kong Arts Festival - The Wharf Group Proudly Sponsors Deep Space Hong Kong: \"Island & Islands\""
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192556",
-      "summary": {
-        "zh-HK": "新節目：2027香港藝術節–九龍倉集團榮譽贊助深空同遊：《文明深觀》",
-        "en": "New listing: 2027 Hong Kong Arts Festival - The Wharf Group Proudly Sponsors Deep Space Hong Kong: \"Masterpieces & Monuments\""
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192555",
-      "summary": {
-        "zh-HK": "新節目：2027香港藝術節–九龍倉集團榮譽贊助深空同遊：《自然之境》",
-        "en": "New listing: 2027 Hong Kong Arts Festival - The Wharf Group Proudly Sponsors Deep Space Hong Kong: \"Wonders of Natural Science\""
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192430",
-      "summary": {
-        "zh-HK": "新節目：《玉樹紅梅展新姿（五）》粵劇折子戲",
-        "en": "New listing: Cantonese Opera Excerpts"
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192490",
-      "summary": {
-        "zh-HK": "新節目：得勝讚美樂飄揚 生命凱歌高聲唱 2027聯合頌讚會",
-        "en": "New listing: Joint Choir Praise"
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192448",
-      "summary": {
-        "zh-HK": "新節目：《名曲名劇賀元宵》粵劇折子戲及粵曲演唱會",
-        "en": "New listing: Cantonese Opera Excerpts and Operatic Songs Concert"
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192520",
-      "summary": {
-        "zh-HK": "新節目：香江群星迎春金曲夜",
-        "en": "New listing: Variety Show"
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192505",
-      "summary": {
-        "zh-HK": "新節目：屯門兒童合唱團45周年音樂會「致敬大師 - 感恩傳承」",
-        "en": "New listing: TMCC 45th Annual Concert - Salute to Masters"
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
-    },
-    {
-      "type": "new",
-      "also": [
-        "new"
-      ],
-      "eventId": "lcsd:192449",
-      "summary": {
-        "zh-HK": "新節目：《雄藝弦韻展繽紛》粵曲演唱會",
-        "en": "New listing: Cantonese Operatic Songs Concert"
-      },
-      "detectedAt": "2027-01-01T10:37:56.563556+08:00"
     }
   ],
   "latestNews": [
@@ -49643,9 +49518,9 @@
       "kinds": [
         "ticket_update"
       ],
-      "firstSeenAt": "2027-01-02T10:34:24.153136+08:00",
+      "firstSeenAt": "2027-01-02T14:08:15.088336+08:00",
       "announcementFirstSeenAt": null,
-      "ticketUpdateFirstSeenAt": "2027-01-02T10:34:24.153136+08:00"
+      "ticketUpdateFirstSeenAt": "2027-01-02T14:08:15.088336+08:00"
     },
     {
       "eventId": "lcsd:191462",
